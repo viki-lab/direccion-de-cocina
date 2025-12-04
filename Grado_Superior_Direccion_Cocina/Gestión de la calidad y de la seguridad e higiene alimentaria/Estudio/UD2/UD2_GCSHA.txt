@@ -1,0 +1,1452 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+CONTROL DE LA APLICACIÓN DE 
+LAS NORMAS DE CALIDAD  
+ 
+ 
+ 
+MÓDULO PROFESIONAL:  
+GESTIÓN DE LA CALIDAD Y DE LA SEGURIDAD 
+E HIGIENE ALIMENTARIA  
+ 
+ 
+ 
+  2 
+ 
+2 Índice  
+ 
+RESUMEN INTRODUCTORIO ................................ ................................ ................................ ..........  3 
+INTRODUCCIÓN  ................................ ................................ ................................ .............................  3 
+CASO INTRODUCTORIO  ................................ ................................ ................................ .................  4 
+1. ANÁLISIS DE LAS HERRAMIENTAS Y TÉCNICAS DE LA CALIDAD EN LAS EMPRESAS DE 
+RESTAURACIÓN  ................................ ................................ ................................ .............................  5 
+1.1 Introducción a las herramientas y técnicas de calidad. Técnicas grupales  .........................  6 
+1.2 Herramientas de organización  ................................ ................................ ..........................  10 
+1.3 Herramientas de planificación  ................................ ................................ ..........................  12 
+1.4 Herramientas estadísticas. Datos. Proceso y medición  ................................ ....................  16 
+1.4.1 Hoja de recogida de datos  ................................ ................................ ..........................  16 
+1.4.2 Histograma  ................................ ................................ ................................ .................  18 
+1.4.3 Diagrama de Pareto ................................ ................................ ................................ .... 20 
+1.4.4 Diagrama de Is hikawa  ................................ ................................ ................................  21 
+1.4.5 Diagrama de dispersión  ................................ ................................ ..............................  21 
+1.4.6 Análisis por estratificación  ................................ ................................ .........................  24 
+1.4.7 Gráficos de control  ................................ ................................ ................................ ..... 24 
+1.4.8 Diagrama de flujos  ................................ ................................ ................................ ..... 25 
+1.5 La autoevaluación  ................................ ................................ ................................ .............  26 
+1.6 La retro alimentación. Acciones de mejora  ................................ ................................ .......  29 
+2. MODELOS DE SISTEMAS DE CALIDAD EN LAS EMPRESAS DE RESTAURACIÓN  .......................  31 
+3. PLAN DE CALIDAD EN LAS EMPRESAS DE RESTAURACIÓN  ................................ .....................  36 
+3.1 Establecimiento de un Plan de calidad  ................................ ................................ .............  36 
+3.2 Fases para implementar un Plan de calidad  ................................ ................................ ..... 37 
+4. LAS CERTIFICACIONES. MARCAS Y SELLOS DE CALIDAD. EJEMPLOS MÁS SIGNIFICATI VOS .... 39 
+RESUMEN FINAL  ................................ ................................ ................................ ..........................  43 
+ 
+  
+ 
+3 RESUMEN INTRODUCTORIO  
+ 
+En la siguiente unidad trataremos sobre el control de la aplicación de las normas de calidad 
+aplicado a la Gestión de la calidad y seguridad e higiene alimentarias.  Haremos un análisis 
+sobre las herramientas y técnicas de calidad en el sector de la restauración, por medio de las 
+herramientas de organización, planificación y herramientas estadísticas.  
+ 
+Estudiaremos cómo funciona la autoevaluación y retroalimentación en cuanto a la calidad del 
+establecimiento. Describiremos los diferent es modelos de sistemas de calidad y la 
+implementación de planes y certificaciones de calidad en empresas de restauración.  
+ 
+Seguidamente, profundizaremos en el plan de calidad, especificando las fases para 
+implementarlo. Finalmente, identificaremos las dife rentes certificaciones, marcas y sellos que 
+garantizan la calidad, reconoceremos los más significativos y veremos los pasos necesarios 
+para obtener dichas certificaciones.  
+ 
+INTRODUCCIÓN  
+ 
+El control de la aplicación de las normas de calidad es un aspecto muy importante a tener en 
+cuenta en la carrera profesional de dirección de cocina.  Si bien ya sabemos qué es la calidad en 
+este sector y las normas que lo rigen, ahora debemos entrenarnos e n su aplicación y el control 
+de esta . Para ello , conoceremos una serie de  herramientas que nos servirán para llevar a cabo 
+ese control, pues será una parte muy necesaria en nuestro  trabajo habitual.  
+ 
+Para ello,  aprende remos  que existen una serie de herrami entas genéricas para evaluar la 
+calidad, con independencia del tipo de actividad . Algunas de dichas herramientas son el 
+diagrama de Is hikawa, causa -efecto (también llamado espina de pescado), diagrama de 
+dispersión, hojas de recogida de datos, diagrama de Pareto, histogramas , diagramas o gráfico 
+de control y análisis por estratificación.  Las herramientas de organización proporcionan una 
+imagen formal del establecimiento , facilitan el conocimiento de la estructura organizativa , así 
+como sus relaciones de jerarquía y coordinación.  También veremos  qué son  las herramientas 
+estadísticas , las cuales se utilizan  para el control de la calidad en el ámbito de la restauración . 
+ 
+La retroalimentación es la información que ayuda a los compo nentes de una organización a 
+entender si su trabajo cumple con las expectativas de la empresa.  Los modelos de calidad y 
+sistemas de gestión aplicado s al sector de la restauración son  las Normas ISO, Normas UNE 
+167000, Modelo EFQM de Excelencia y Buenas prá cticas del ICTE (Instituto de Calidad Turística 
+Española).  
+ 
+Las principales certificaciones de calidad en el sector de la restauración que encontraremos en 
+nuestro día a día  serán las Normas de calidad ISO 9000 y los Certificados de calidad turística.  
+Esto s aspectos serán de vital importancia en el desempeño de las funciones profesionales de la 
+ 
+4 dirección de cocina , ya que  garantizan la satisfacción del cliente, que es el objetivo principal de 
+nuestro trabajo.  
+ 
+CASO INTRODUCTORIO  
+ 
+Eres el dueño y director de  un catering, y tu negocio desarrolla menús para colegios, eventos y 
+ferias, que van desde un simple aperitivo a cócteles selectos ; contáis con una amplia carta de 
+primeros  y segundos platos, además de postres de fabricación propia , algunos con  recetas 
+tradicionales  y otros más creativ os. Actualmente en tu equipo cuentas con un cocinero, un 
+pinche de cocina y un auxiliar para el servicio de reparto.  Entre tus funciones diarias está 
+coordinar al equipo, realizar los pedidos a los proveedores, garantizar la calidad de los 
+productos y la conservación de estos , así como asegurar que los clientes quedan satisfechos.  
+Para ello, d ebes tener una visión del conjunto de las funciones muy clara para poder dar 
+órden es eficaces y sin contradicciones para que tu equipo desarrolle sus funciones con 
+efectividad.  
+ 
+Al finalizar la unidad , habrás adquirido  conocimientos sobre las herramientas de organización, 
+planificación y estadísticas , y serás capaz de aplicar una autoev aluación a un establecimiento 
+para conocer la calidad , así como  emplear la retroalimentación necesaria para resolver errores 
+y evitar que se produzcan  en futuras ocasiones . 
+  
+ 
+5 1. ANÁLISIS DE LAS HERRAMIENTAS Y TÉCNICAS DE LA 
+CALIDAD EN LAS EMPRESAS DE RESTAURACIÓN  
+ 
+Como dueño del catering y director de cocina, siempre buscas ofrecer la mejor calidad en todos 
+los servicios ofrecidos para garantizar que los clientes qued en satisfechos con vuestro trabajo. 
+Para ello, periódicamente reúnes al equipo que tra baja contigo para proponer mejoras, 
+cambios e ideas nuevas que aplicar en el catering: desde recetas nuevas, menús alternativos 
+para intolerantes y alérgicos, hasta formas de organizar al equipo utilizando diferentes 
+herramientas y softwares, promocionar l a empresa en las redes sociales y realizar encuestas de 
+satisfacción para conocer la opinión de los clientes.  
+ 
+En la última reunión, llegasteis a la conclusión de que era necesario cambiar de programa de 
+facturación y comenzar a utilizar un CRM debido al considerable aumento de clientes. De esta 
+manera, será mucho más fácil  controlar estos aspectos para hacer del catering  un negocio más 
+rentable y competitivo.  
+ 
+La calidad es el conjunto de actuaciones que llevan a conseguir un producto o servicio 
+eficiente , y estas son de vital importancia para conseguir los objetivos marcados en la 
+organización para  que el negocio prospere y cumpla con las normas d e calidad y seguridad 
+alimentaria.  
+ 
+Para ello, necesitamos las llamadas herramientas de calidad , un mecanismo organizativo que 
+necesita de unos recursos o herramientas para poner en práctica los objetivos, y estas serán 
+específicas para cada sector.  Nos se rvirán para identificar, analizar, seleccionar los problemas y 
+realizar un seguimiento de las acciones para evitar los reparos y evaluar los planes de mejora.  
+ 
+CITA  
+ 
+“La calidad nunca es un accidente. Es siempre el resultado de un esfuerzo inteligente ”. 
+ 
+John Ruskin . 
+ 
+ 
+ 
+ 
+ 
+
+ 
+6 VÍDEO DE INTERÉS  
+ 
+En este  vídeo podrás conocer la importancia de utilizar las herramientas de calidad  aplicadas al 
+ámbito de la restauración.  
+ 
+ 
+ 
+ 
+1.1 Introducción a las herramientas y técnicas de calidad. 
+Técnicas grupales  
+ 
+Las herramientas de calidad  garantizan una buena gestión del establecimiento de 
+restauración , son conocidas a nivel global y se aplican  para mejorar continuamente  la 
+empresa.  Estas herramientas se caracterizan por su sencillez y la descr ipción gráfica de los 
+problemas que se analizan con ellas.  
+ 
+Su finalidad  es identificar o detectar problemas que se producen a lo largo de las tareas 
+realizadas en la organización, analizar los problemas relacionados con la calidad que exigen 
+acciones prio ritarias y las causas de estos problemas . También se encargan de  seleccionar los 
+problemas entre los componentes de la organización en función de su importancia , establecer 
+los planes de mejora y realizar el seguimiento de los resultados de evaluación de l as acciones 
+de mejora.  
+ 
+Los indicadores de la calidad  son parámetros que indican  cuál es la situación interna y la 
+tendencia que siguen los procesos.  Por tanto, son una medida que permiten  evaluar una 
+característica determinada, disponiendo de un método qu e permita realizar la evaluación.  Los 
+indicadores de calidad deben servir para evaluar y analizar la situación actual, planificar 
+objetivos y alcanzarlos , y pueden ser generales o específicos para cada actividad.  
+ 
+En el ámbito de la restauración , tendremos en cuenta los siguientes  indicadores : 
+ 
+• APPCC (Análisis de peligros y puntos críticos de control) . 
+• GPCH (Guías de prácticas correctas de higiene) . 
+• Guías de prevención de riesgos laborales en hostelería y restauración . 
+• Guía de gestión medioambiental en hostelería y restauración . 
+ 
+
+ 
+7 Por otro lado, es importante señalar la existencia de una serie de herramientas genéricas para 
+evaluar la calidad, con inde pendencia del tipo de actividad.  Son las denominadas herramientas 
+básicas de calidad , entre las que destacamos : 
+ 
+• Diagrama de Is hikawa, causa -efecto (también llamado espina  de pescado) . 
+• Diagrama de dispersión . 
+• Hojas de recogida de datos . 
+• Diagrama de Pareto . 
+• Histogramas . 
+• Diagramas o gráfico de control . 
+• Análisis por estratificación . 
+ 
+VÍDEO DE INTERÉS  
+ 
+En este  vídeo podrás conocer  de una manera muy didáctica  para qué sirve el diagrama de Is hikawa, 
+los histogramas o el diagrama de Pareto, entre otras herramientas.  
+ 
+ 
+ 
+ 
+La puesta en marcha de  los planes de gestión de calidad se realiza mediante auditores 
+externos , y puede haber un equipo de trabajo dentro de la empresa dedicado a esta función.  
+Un plan de mejora o de gestión depende de la implicación de todo el persona l y, para eso , se 
+debe entender que se forma parte de este  y es necesaria la implicación personal d e todos y 
+cada uno  de los trabajadores . 
+ 
+En el proceso de mejora de la calidad distinguiremos las siguientes fases:  
+ 
+• Identificación y observación del problema . 
+• Análisis de las causas de los problemas . 
+• Planificación de soluciones y mejoras . 
+ 
+En la primera f ase de identificación de los problemas, nos resultará muy útil aplicar técnicas 
+grupales , las cuales consisten en la participación de todo el grupo de trabajo, donde todos se 
+implican y aportan aspectos específicos de cada puesto.  
+ 
+Las técnicas grupales más utilizadas son  las siguientes : 
+ 
+
+ 
+8 • La tormenta de ideas (brainstorming):  Esta técnica consiste en generar ideas útiles y 
+originales. Para ponerla en práctica, el grupo de trabajo se reúne y, en un ambiente 
+distendido, se plantean ideas , donde la primera idea que te venga a la cabeza puede 
+llegar a ser la mejor solución al problema.  Para llevar a cabo correctamente el 
+brainstorming, es  necesaria la figura de l moderador  para  que plantee un problema y 
+dé pie a la lluvia de ideas del grupo.  
+ 
+ 
+Grupo de trabajo en sesión de brainstorming  
+Fuente : https://lambdatres.com/2017/12/brainstorming -que-es-y-como -potenciarlo/  
+ 
+VÍDEO DE INTERÉS  
+ 
+En este vídeo podrás conocer algunas claves sobre cómo desarrollar una sesión de brainstorming  o 
+tormenta de ideas . 
+ 
+ 
+ 
+ 
+• La encuesta: Esta técnica puede realizarse tanto a trabajadores como a clientes.  Para 
+ello, s e elaboran cuestionarios sencillos para cumplimentar o realizar entrevistas 
+personales.  Se d eben abordar las fases de producción o consumo que afecten al 
+personal, al cliente o a l os proveedores.  
+ 
+La encuesta permite ampliar la visión interna y externa de la realidad del 
+establecimiento.  Debemos estar seguros de la fiabilidad de la encuesta , ya que no 
+siempre se es totalmente sincero , por lo que los datos obtenidos se  deben valorar con 
+
+ 
+9 precaución.  Los cuestionarios deben estar bien formulados  para evitar errores o malas 
+interpretaciones que nos complicarían la tarea.  
+ 
+EJEMPLO PRÁCTICO  
+ 
+Trabajas como jefe de servicios en un establecimiento de hostelería , y en la cocina de un local  de tu 
+ciudad te han pedido que les eches un a mano, ya que están preocupados y necesitan asesoramiento 
+profesional. El local ha perdido clientela de forma repentina en los últimos dos meses, y los dueños 
+no logran entender qué ha  ocurrido: siguen comprando productos en el mismo mercado de siempre, 
+la plantilla de trabajadores no ha cambiado, ni tampoco han realizado variaciones en la carta. 
+Quieren conocer la opinión de los clientes que se encuentran en el local para saber a qué p uede  
+deberse la disminución de clientela.  
+ 
+Para ello, l es propones desarrollar un cuestionario de satisfacción para los clientes , con el objetivo de 
+conocer los puntos fuertes y débile s del local. De este modo, podrás encontrar dónde radican los 
+problemas y plantear soluciones para superar el bache que atraviesa el negocio.  El cuestionario 
+recoge una serie de  preguntas que deberán responder  los clientes marcando con un check una de las 
+opciones planteadas; también se dejará un espacio para que la clientela pueda aportar otras 
+opiniones al respecto.  
+ 
+Las preguntas planteadas y el desarrollo del cuestionario será  el siguiente : 
+ 
+“Ante todo, les agradecemos por habernos elegido  en esta ocasión y poder acompañarlos  con 
+nuestro servicio en estos gratos momentos.  Como queremos mejorar, es para nosotros muy 
+importante su opinión , y les agradeceríamos su colaboración respondiendo a las siguientes 
+cuestiones acerca del servicio  recibido : 
+- ¿Les ha parecido adecuado el menú  ofrecido?  
+- ¿Consideran que la cantidad y calidad de lo degustado es la correcta?  
+- ¿Han sido atendidos con el debido respeto y rapidez?  
+- ¿Les ha resultado confortable el mobiliario y las instalaciones?  
+- ¿Aportarían algún aspecto más a nuestros servicios?  
+Les agradecemos su aportación , y esperamos mejorar y verlos  de nuevo”.  
+ 
+ 
+• La matriz de prioridades : Esta técnica se utiliza para solucionar problemas no 
+cuantificables.  Debemos conseguir un orden para resolver los problemas y no hacerlo 
+de manera aleatoria , y para ello es necesario un protocolo.  
+ 
+Si los problemas detectados son pocos, el orden de prioridades es sencillo, pero como 
+suelen ser muchos y variados, esta matriz nos ayudará a clasificarlos por su 
+importancia.  Empezamos elaborando una tabla que deben rellenar los miembros del 
+equipo de trabajo, enumerando los problemas identificados y comparándolos con los 
+demás.  
+ 
+
+ 
+10 Posteriormente, elaboramos una tabla, sumando el total de las valoraciones, por lo 
+que,  a mayor valoración, mayor importancia se le da  al problema.  
+ 
+PROBLEMA  VALORACIÓN DEL PROBLEMA CON RESPECTO A OTROS  
+ A B C D E Total  
+A       
+B       
+C       
+D       
+E       
+Valoración: puntuar de 0 a 3.  
+0 – Menos importante.  
+1 – Igual de importante.  
+2 – Más importante.  
+3 – Mucho más importante.  
+Tabla de recopilación de valores  
+Fuente: Gestión de la calidad y de la seguridad e higiene alimentarias (José Luis Armendáriz Sanz)  
+ 
+PROBLEMA  VALORACIÓN  POSICIÓN  
+A   
+B   
+C   
+D   
+E   
+Tabla de resultados de una matriz de prioridades  
+Fuente : Gestión de la calidad y de la seguridad e higiene alimentarias (José Luis Armendáriz Sanz)  
+ 
+1.2 Herramientas de organización  
+ 
+Las herramientas de organización proporcionan una imagen formal del establecimiento , 
+facilitan el conocimiento  de la estructura organizativa,  así como sus relaciones de jerarquía y 
+coordinación.  Su finalidad es ayudar a estructurar las funciones del establecimiento en cuanto 
+a su estructura interna, sus mecanismos de trabajo, la coordinación de las tareas y de la 
+plantilla y la proyección de la imagen en los clientes.  Estas herramientas abarcan muchos 
+métodos para su aplicación, desde cuñas de radio, campañas publicitarias, reuniones internas, 
+planning de trabajo, y aplicaciones informáticas.  
+ 
+Existen muchos softwares para estas funciones, como:  
+ 
+• CRM para gestión de clientes y proveedores : El CRM (Customer Relationship 
+Manageme nt) es un programa centrado en  la Gestión o Administración de Relaciones 
+con el Cliente. Se trata de un modelo de gestión de toda la organización, basada en la 
+satisfacción del cliente.  
+ 
+11 • Gestor de fichajes y recursos humanos : Son aplicaciones informáticas que permiten 
+dejar huella del momento de entrada y salida al lugar de trabajo.  Facilita n la visión 
+sobre la responsabilidad de los tra bajadores , y reflejan si es necesario realizar  ajustes 
+en los horarios.  
+• Gestor de notas : Son aplicaciones que tienen como objetivo registrar avisos, 
+incidencias y demás acontecimientos que suceden  en un establecimiento para tenerlos 
+ordenados y poderlos an alizar posteriormente con detalle.  
+• Programas de facturación : Son programas de cálculo que permiten generar facturas y 
+tablas de declaraciones trimestrales . Tienen otras  funcion alidades  para el stock de 
+almacenes y para registrar  las necesidades de compra.  
+ 
+Y funciones dentro de la organización, como:  
+ 
+• Administrador de redes sociales.  En la actualidad , es fundamental contar con redes 
+sociales, ya que son  la herramienta virtual  más potente del momento. Las páginas web 
+dan una visión sobre  cómo y qué objetivos  tiene un negocio , y las redes sociales 
+ayudan a difundirla.  
+• Programas de presentación, etc.  En la actualidad hay infinidad de aplicaciones, como 
+el PowerPoint  y Prezi para presentaciones, Canva para infografía s, que nos facilitan 
+una base para desarrollar nuestras exposiciones aclaratorias ante el grupo de trabajo.  
+ 
+Matriz de Eisenhower para la organización de tareas  
+Fuente : https://www.hablemosdemarcas.com/10 -herramientas -organizacion -trabajo/  
+  
+
+ 
+12 ARTÍCULO DE INTERÉS  
+ 
+En el siguiente enlace podrás encontrar un artículo muy interesante sobre algunas herramientas para 
+gestionar la organización en el trabajo, aplicable a cualquier ámbito laboral . 
+ 
+ 
+ 
+ 
+1.3 Herramientas de planificación  
+ 
+Las herramientas de planificación son metodologías usadas en los establecimientos y 
+organizaciones para planificar la forma de gestionar procesos o proyectos.  Cumplen con 
+diferentes funciones, como f acilitar y estandarizar la planificación de proyectos, actividades y 
+tareas , así como d iseñar p roductos, procesos y servicios según los requisitos y funciones 
+futuras.  
+ 
+Las herramientas más utilizadas son:  
+ 
+• AMFE : Análisis Modal de Fallos y Efectos. Esta h erramienta sirve para desarrollar  
+productos y servicios seguros.  
+• Diagrama de Gantt : Planificació n y seguimiento de actividades y proyectos.  
+ 
+VÍDEO DE INTERÉS  
+ 
+En este  vídeo podrás ver cómo se realiza un diagrama de Gantt para la optimización de los tiempos 
+en un lugar de trabajo . 
+ 
+ 
+ 
+ 
+
+ 
+13 • Análisis DAFO : Consiste en una matriz donde se analizan las Debilidades, Amenazas, 
+Fortalezas y Oportunidades de un proyecto o una idea de la cual queremos conocer su 
+viabilidad presente y futura.  
+ 
+ 
+Esquema de análisis DAFO  
+Fuente : https://dafo.ipyme.org/  
+ 
+EJEMPLO PRÁCTICO  
+ 
+En tu trabajo de director de cocina, debes aproximar  los datos para valorar la consecución de los 
+objetivos propuestos del Plan de negocio de tu establecimiento de restauración , destinado al 
+desarrollo de eventos con servicio de buffet libre.  
+ 
+Teniendo en cuenta los objetivos de la gestión de la calidad siguien tes: 
+ 
+• Identificar o detectar problemas que se producen a lo largo de las tareas realizadas en la 
+organización.  
+• Analizar los problemas relacionados con la calidad que exigen acciones prioritarias y las 
+causas de estos problemas.  
+• Seleccionar los problemas en tre los componentes de la organización, en función de su 
+importancia y establecer los planes de mejora.  
+• Realizar el seguimiento de los resultados de evaluación de las acciones de mejora.  
+ 
+Realiza s el siguiente esbozo del plan de negocio:  
+ 
+ 
+ 
+
+ 
+14 PLAN DE NEGOCIO  
+Servicios  Buffet para eventos . 
+Productos  Comida española/menaje/mobiliario . 
+Demanda del mercado  Sector muy competitivo con gran oferta. Mercado en expansión.  
+Recursos tecnológicos  Ordenador, impresora y software administrativo.  
+Clientes  Particulares y empresas.  
+Promoción y marketing  Redes sociales y reparto de  panfletos, folletos, flyers, tarjetas de 
+presentación en locales, parques, restaurantes, empresas, etc.  
+Volumen de ventas  Se realizan 4 servicios al mes con unos beneficios brutos de 
+12.000 €  
+Gestión del personal  Gerente (fijo) y 3 empleados eventuales (cocinero, pinche y 
+repartidor) . 
+Equipo y materiales  - Horno industrial.  
+- Congelador.  
+- Espacios para el almacenamiento de alimentos.  
+- Espacios para el almacenaje de aparatos o instrumentos de 
+cocina.  
+- Utensilios . 
+- Ollas . 
+- Cubiertos . 
+- Cuencos para mezclar.  
+- Procesadores de comida.  
+- Mesas y sillas  
+GASTOS  Seguridad social, proveedores.  
+ 
+Organizas los datos obtenidos en una matriz DAFO:  
+ 
+ 
+ FORTALEZAS  AMENAZAS  
+Precios competitivos.  
+Oferta variada.  
+Capacidad de crecimiento.  Disminución de empresas proveedoras.  
+Intromisión de empresas aledañas.  
+DEBILIDADES  OPORTUNIDADES  
+Una empresa poco conocida.  
+Recursos monetarios escasos.  
+Baja demanda.  Nuevas tecnologías de comunicación.  
+Contar con personal calificado.  
+Prestigio y calidad de la comida/servicio que se 
+presta.  
+ 
+• Análisis CAME : Corregir, Afrontar, Mantener y Explorar. Es una matriz complementaria 
+al DAFO y sirve para definir acciones acordes con la planificación estratégica de la 
+organización.  
+ 
+15 • Método de diseño intuitivo Poka -yoke: Diseño a prueba de errores.  
+• QDF : Despliegue de la función de calidad, con los pasos a seguir para realizar un 
+análisis de necesidades y expectativas para el diseño de un producto a servicio.  
+ 
+VÍDEO DE INTERÉS  
+ 
+Aquí podrás visualizar  un vídeo  muy interesante y completo sobre una masterclass  de la aplicación 
+del QDF a la calidad . 
+ 
+ 
+ 
+ 
+• Lienzo CANVAS  (Gestión de proyectos): Surge como una metodología de gestión de 
+proyectos, ayudando a la guía de estos y enfocado a un diseño creativo mediante la 
+creación de un lienzo del proyecto a trabajar.  
+ 
+ 
+Modelo de negocio de línea aérea con CANVAS  
+Fuente : https://rosanarosas.com/modelo -canvas -personal/  
+ 
+ 
+ 
+
+ 
+16 1.4 Herramientas estadísticas. Datos. Proceso y medición  
+ 
+En los siguientes apartados trataremos en profundidad l as principales herramientas 
+estadísticas utilizadas para el control de la calidad en el ámbito de la restauración . 
+ 
+ 
+ 
+1.4.1 Hoja de recogida de datos  
+ 
+Son unos impresos que se utilizan para recoger datos de manera sencilla y ordenada para 
+facilitar su posterior utilizac ión y análisis.  Los parámetros que recopilar  deben responder a algo 
+que se quiere conocer con exactitud y debe establecerse cuál es la manera más fiable de 
+recoger estos datos . Dichos parámetros son:  
+ 
+• Frecuencia con la que acontece un incidente . 
+• Tiempo de demora en un proceso . 
+• Coste de una actividad en un periodo de tiempo . 
+• Impacto de un error en un periodo de tiempo . 
+• Hora de entrega de un producto . 
+• Condiciones de la estiba . 
+  
+Herramientas estadísticas
+Hoja de recogida 
+de datos
+Histograma
+Diagrama de 
+Pareto
+Diagrama de 
+Ishikawa
+Diagrama de 
+dispersión
+Análisis por 
+estratificación
+Gráficos de 
+control
+Diagrama de 
+flujos
+ 
+17  
+HOJA DE ENTREGA DE MERCANCÍAS  
+Proveedor  LUNES  MARTES  MIÉRCOLES  JUEVES  VIERNES  
+Hora de 
+entrega  Estiba  Hora 
+de 
+entrega  Estiba  Hora 
+de 
+entrega  Estiba  Hora de 
+entrega  Estiba  Hora de 
+entrega  Estiba  
+Frutería 1  9:50  C   9:30 C   9:20  C 
+Carnicería 2  10:35  C   10:45  C   10:45  C 
+Pescadería 1    10:50  C     10:50  C 
+Frutería 2    10:15  C   10:15  C   
+Varios 1      13:05  C     
+Bodega 1    12:50  C     13:00  C 
+Estriba: correcto o incorrecto  
+ 
+Fecha : 
+ 
+Firma:  
+Hoja de recogida de datos  
+Fuente : Gestión de la calidad y de la seguridad e higiene alimentarias (José Luis Armendáriz Sanz)  
+ 
+A lo largo del tiempo, con este método podemos establecer un cuadro completo de las horas 
+aproximadas y los días en los que entran los pedidos.  Esto nos permitirá establecer:  
+ 
+• Día y hora de entrega de los pedidos al departamento de compras . 
+• Turno de descanso y de comida de los encargados de la recepción . 
+• Establecer criterios de elección de uno u otro proveedor con el fin de asegurarnos el 
+correcto abastecimiento a lo largo de la semana . 
+• Evitar hacer coincid ir a dos proveedores a la vez para poder comprobar correctamente 
+el pedido y evitar demoras en el almacenamiento, principalmente en productos 
+perecederos y que necesiten refrigeración.  
+• Establecer un criterio de selección de proveedores que puedan realizar la entrega en 
+un horario o fecha adecuada para su disponibilidad en cocina.  
+  
+ 
+18  
+EJEMPLO PRÁCTICO  
+ 
+Como jefe de cocina en un  catering , dispones de muchos proveedores y de poco espacio de 
+almacenamiento.  Se aproxima un evento y necesitas preparar una hoja de recogida de datos para 
+cuadrar al máximo la recepción del pedido con la elaboración y entrega en el punto del evento.  
+ 
+Preparas la s iguiente tabla:  
+ 
+HOJA DE ENTREGA DE MERCANCÍAS  
+Proveedor  LUNES  MARTES  MIÉRCOLES  JUEVES  VIERNES  
+Hora de 
+entrega  Estiba  Hora 
+de 
+entrega  Estiba  Hora 
+de 
+entrega  Estiba  
+ELABORACIÓN  PUESTA EN 
+SERVICIO EN EL 
+EVENTO  Carnicería      10:30  C 
+Pescadería      13:00  C 
+Bodega    11:30  C   
+Mobiliario  13:00  C     
+Decoración  16:00  C     
+Picoteo    16:00  C  C 
+Ropa de 
+servicio      18:00  C 
+ 
+Con esta tabla, compruebas que el primer día recibirás los productos no perecederos, que pueden 
+almacenarse sin cadena de frío.  Los alimentos de conservación a temperatura ambiente dentro del 
+envase los recibirás el martes.  Los productos perecederos los recibirás justo el día antes de su 
+elaboración para evitar posibles roturas de la cadena de  frío. La ropa del servicio para el evento la 
+recibirás a última hora para la recogida directa por los camareros del evento y evitar así el colapso en 
+el área de almacenamiento.  
+ 
+Como ves, este cuadro te ha permitido racionalizar las entregas y visibilizar  los posibles 
+solapamientos en la recepción de las mercancías o una sobresaturación del almacén.  
+ 
+ 
+1.4.2 Histograma  
+ 
+El histograma es una representación gráfica en las que se muestran las distribuciones de 
+frecuencia o la frecuencia en que se produce un valor diferente de un conjunto de datos.  Antes 
+de su elaboración , es necesari o recoger datos.  
+
+ 
+19  
+ 
+ 
+Ejemplo gráfico de histograma  
+Fuente : https://datavizcatalogue.com/  
+ 
+El proceso de construcción de un histograma consiste en:  
+ 
+• Se define el recorri do de estos datos:  R  = V máx. - Vmín. 
+• Se determina el número de clases o características de las que va a constar el 
+histograma y la amplitud del intervalo de cada clase o característica.  
+• Se trazan los ejes del diagrama que formarán el histograma. En el eje  vertical se sitúan 
+las clases y en el horizontal las frecuencias o número de veces que se repiten.  
+ 
+EJEMPLO PRÁCTICO  
+ 
+Trabajas en un restaurante como jefe segundo de cocina, y durante el desarrollo de un servicio de 
+cenas en el evento de una boda  te transmiten algunas quejas por parte de los comensales:  dos 
+camareros te comunican que  varios invitados han dicho que la comida ha tardado en  servirse, otros , 
+que la carne estaba poco hecha, mientras que por el contrario se han recibido más quejas diciendo 
+que la carne estaba demasiado hecha, tanto que estaba dura y era imposible cortarla.  En un servicio 
+realizado al día siguiente, el r estauran te también recibe quejas en el servicio de cenas.  La situación te 
+preocupa, pues tu objetivo es cumplir con los objetivos de calidad de tu organización.  
+ 
+Para poder valorar el origen de las quejas, anota s en la hoja de datos las reclamaciones  en el servici o 
+formalizadas en los dos eventos fallidos:  
+ 
+Primer evento:  
+- 7 demoras de más de 10 minutos . 
+- 2 reclamaciones por el estado de la comida . 
+- 5 quejas por las bebidas . 
+- 7 quejas por servir la comanda equivocada . 
+- 9 quejas por el amenizador del evento . 
+
+ 
+20 - 8 quejas por la incomodidad del mobiliario . 
+ 
+Segundo  evento:  
+- 8 demoras de más de 10 minutos . 
+- 7 reclamaciones por el estado de la comida . 
+- 5 quejas por las bebidas . 
+- 4 quejas por servir la comanda equivocada . 
+- 0 quejas por el amenizador del evento . 
+- 4 quejas por la incomodidad del mobiliario . 
+ 
+Con estos datos generamos el siguiente histograma:  
+ 
+ 
+ 
+Ahora puedes  analizar en qué puntos debe s mejorar:  
+• El amenizador de la velada no tuvo un buen primer día, mientras que en el segundo les gustó 
+a todos.  
+• El mobiliario y l a demora en el servicio son las cuestiones que más nos deben preocupar , 
+puesto que en ambos eventos han recogido muchas quejas.  
+• Debemos tomar medidas para resolver estos dos aspectos principales, como la presencia de 
+algún camarero más para evitar retrasos  y errores debidos al estrés.  
+ 
+ 
+1.4.3 Diagrama de Pareto  
+ 
+Se basa en el principio el cual establece que, en  un grupo de factores que contribuyen a un 
+mismo efecto, solo unos pocos son responsables de la mayor parte de dicho efecto . A través 
+de una presentación gráfica de los problemas y de las causas que los provocan, observaremos 
+que, corrigiendo un 20% de las causas , solucionaremos un 80% de los problemas importantes.  
+ 
+Y que un 80% de las causas triviales evitarían otro 20% de los problemas.  A la hora de priorizar 
+debemos plantear soluciones para evitar ese 20% de causas vitales que provocan el 80% de los 
+problemas.  
+ 
+
+ 
+21 1.4.4 Diagrama de Is hikawa  
+ 
+Se le conoce también como  diagrama de causa -efecto o de espina de pescado, al tener un 
+desarrollo que recuerda a la espina de un pez.  Se utiliza para identificar, clasificar y determinar 
+posibles causas, tanto de problemas específicos, como características de la calidad.  Muestra 
+gráficamente la relación entre los factores (causa) y los resultados (efecto).  
+ 
+ 
+Diagrama de cola de pescado  
+Fuente : https://www.doctum.cl/diagrama -de-ishikawa/  
+ 
+Se realiza siguiendo los siguientes pasos:  
+ 
+• Definir el resultado o efecto cuyas causas han de identificarse.  
+• Dibujar una flecha horizontal que apunte al efecto en cuestión.  
+• Utilizar otra herramienta, como la tormenta de ideas, para identificar las causas 
+principales.  
+• Unir las causas principales, mediante líneas diagonales, a la flecha central qu e señala el 
+efecto.  
+• Añadir causas secundarias a las principales.  
+• Descender de nivel hasta llegar a la fuente original del problema.  
+ 
+1.4.5 Diagrama de dispersión  
+ 
+Se trata de un diagrama en el que se realiza la expresión gráfica de datos numéricos con dos 
+variables, una en cada eje.  Es útil para detectar relaciones entre las causas y los efectos de un 
+proceso.  
+ 
+El proceso consiste en:  
+• Recopilar los pares de valores objeto de estudio.  
+
+ 
+22 • Analizar los valores extremos para incluirlos o no en el rango de valo ración de los 
+datos y evitar errores de interpretación.  
+• Plasmar los datos en una gráfica utilizando el eje de ordenadas para la clase de datos 
+que se considera dependiente y el de abscisas  para los independientes.  
+ 
+Una vez desarrollado el gráfico, debemos fijarnos en la relación gráfica entre los pares de 
+puntos.  Si los puntos del eje de ordenadas y de abscisas  siguen la misma tendencia, se 
+considera una relación fuerte y fácilmente se observará la causa -efecto.  Si, por el contrario, 
+están dispersos, no se podrá decir que exista relación causa -efecto.  
+ 
+Se pueden dar tres modelos de correlación:  
+ 
+• Correlación positiva -negativa:  
+ 
+ 
+Correlación positiva y negativa, respectivamente  
+Fuente : https://juancarloscastillo.github.io/jc -castillo/documents/doctorado -psicologia/1regsimple/1_regsimple.html#33  
+ 
+• Correlación no lineal:  
+ 
+ 
+Correlación no lineal  
+Fuente : https://ichi.pro/es/cuando -la-correlacion -si-implica -causalidad -271694295191708  
+  
+
+ 
+23 • No existe correlación:  
+ 
+ 
+Sin correlación  
+Fuente : https://www.rankia.com/blog/anfundeem/1156653 -malas -noticias -para -venta -vehiculos -europa  
+ 
+EJEMPLO PRÁCTICO  
+ 
+En tu bar-cafetería, dispones de un proveedor que te suministra fruta, y siempre encuentras alguna 
+pieza con alteraciones, como tamaño inadecuado, picaduras, magulladas o muy maduras.  Esta 
+situación repetida te genera muchos problemas, puesto que en el horario de des ayunos se concentra 
+la mayor afluencia de clientes de la jornada, y el servicio se desarrolla a primera hora de la mañana, 
+coincidiendo con la llegada de la materia prima.  
+ 
+El encargado de recepción hace una inspección visual de las partidas que recibes y se toman muestras 
+aleatorias.  Quieres averiguar si ya vienen con defectos o , por el contrario, estos se producen en el 
+almacenamiento.  Eliges un producto y hac es un análisis más exhaustivo a través de un diagrama de 
+dispersión:  
+ 
+ 
+Fuente : https://subocol.wordpress.com/2013/05/08/recuperacion -en-las-ventas -de-vehiculos -en-abril/  
+ 
+Una de las líneas representa el peso en kilos de la partida de fruta (línea naranja) y la otra el número 
+de piezas con alguna alteración  (línea azul) . En el gráfico  compr uebas  que existe una correlación 
+
+ 
+24 entre la cantidad de producto adquirido y el número de piezas alteradas que aparecen en cada 
+partida.  
+ 
+De este modo, puedes calcular el porcentaje de piezas alteradas que surgen en los pedidos y ver si 
+entra dentro de  nuestro margen de tolerancia aceptable por el precio que paga s, o bien exigir al 
+proveedor un nivel de calidad que se ajuste al precio que has negociado con él.  
+ 
+También  compruebas  que el proveedor aprovecha los grandes pedidos para colarte  más piezas 
+defectuosas.  Este gráfico también servirá para valorar las piezas que se estropean en el 
+almacenamiento, y que llegaban correctamente.  
+ 
+ 
+1.4.6 Análisis por estratificación  
+ 
+La estratificación se basa en la distribución de los datos en varios grupos en función de su 
+procedencia e intentando que la proporción de estos  sea coherente con el total.  El proceso 
+consiste en:  
+ 
+• Definir aquello que se va a estudiar.  
+• Identificar los factores objeto del estudio y en concordancia con lo que se quiere 
+analizar. Los más utilizados son:  
+o Mantener primas, en función de los proveedores . 
+o Periodos de tiempo: turnos, estacionalidad, etc.  
+o Equipos y maquinaria, tecnología, rendimie nto, etc.  
+o Personal, experiencia, formación, etc.  
+o Sistema de producción o explotación.  
+• Recopilar y representar los datos en un histograma, diagrama de dispersión  o 
+cualquier otra herramienta.  
+• Realizar una clasificación de los datos atendiendo a los factores  de estratificación 
+quedando los datos clasificados de forma homogénea.  
+• Representar gráficamente los grupos establecidos anteriormente.  
+• Comparar entre los distintos grupos para ver si existen diferencias significativas y 
+ratificar si la estratificación tie ne sentido.  
+ 
+Con ello , pretendemos facilitar la comprensión del problema  y, al estratificar los datos, 
+podemos aislarlos y encontrar el problema.  
+ 
+1.4.7 Gráficos de control  
+ 
+Se trata de representaciones lineales que tienen como objeto estudiar, gestionar y evaluar la 
+estabilidad de un proceso a lo largo del tiempo, teniendo en cuenta las variables que rigen 
+dicho proceso.  Determinan si el proceso está bajo control.  
+ 
+El proceso consiste en:  
+ 
+25  
+• Determinar  la característica de calidad a medir.  
+• Estable cer márgenes y mediciones sobre la característica de calidad elegida.  
+ 
+Estos gráficos permiten detectar tendencias para así tomar medidas correctivas.  Se debe 
+determinar el momento concreto para la toma de datos, la frecuencia, la cantidad y las 
+unidades de medición.  
+ 
+ 
+Gráfico de control anual  
+Fuente : https://i1.wp.com/www.diegocoquillat.com/wp -content/uploads/2021/02/comida -a-domicilio -delivery -comida -para -
+llevar -Explorar -Google -Trends.png?ssl=1  
+ 
+1.4.8 Diagrama de flujos  
+ 
+El diagrama de flujo se  utiliza para  establecer el alcance del proceso a estudiar, definiendo el 
+punto de inicio y final , así como para i dentificar los puntos de actividades, los puntos de 
+decisión y las relaciones entre ellos.  Para realizar el diagrama de flujos, es  necesario q ue todas 
+las actividades básicas de un proceso estén identificadas , y determinar si hay algún punto de 
+decisión entre actividades y comprobar que el flujo de material o servicio esté realmente 
+representado.  Por otro lado, es necesario es tablecer el camino a seguir, tanto si es un sí como 
+si es un no, indicando que puede tomar una dirección u otra dependiendo de la respuesta.  
+ 
+El diagrama de flujo se divide en tres etapas:  
+• Decidir el proceso o actividad a representar.  
+• Definir dónde comienza y acaba el proceso elegido.  
+• Representar los pasos del proceso de forma secuencial.  
+ 
+
+ 
+26  
+Desarrollo de los procesos, puntos clave y correlaciones en un diagrama de flujo  
+Fuente : Gestión de la calidad y de la seguridad e higiene alimentarias (José Luis Armendáriz Sanz)  
+ 
+ENLACE DE INTERÉS  
+ 
+En el siguiente enlace encontrarás información completa sobre los diagramas de flujo y sus 
+características:  
+ 
+ 
+ 
+ 
+1.5 La autoevaluación  
+ 
+La autoevaluación de la calidad de nuestro servicio comprende aquellas actividades realizadas 
+por la empresa para medir si esta está cumpliendo con su objetivo de satisfacer al cliente, 
+tanto en productos como en la propia organización.  
+
+ 
+27  
+Los objetivos que pretendemos con la autoevaluación son:  
+• Realizar un examen global y sistemático de l as formas de trabajar y de los resultados 
+alcanzados.  
+• Reflexionar en equipo sobre las actividades y resultados de la empresa.  
+• Descubrir en este examen nuestros puntos fuertes y áreas a mejorar.  
+• Priorizar las áreas de mejora y elaborar un plan de acción con creto que nos lleve a la 
+mejora continua.  
+• Ser autocríticos y evitar justificaciones.  
+ 
+ 
+Esquema de autoevaluación  
+Fuente : https://guiadelacalidad.com/sistema -de-gestion/autoevaluacion -gratuita/  
+ 
+RECUERDA  
+ 
+Los Criterios de Calidad se definen como aquella condición que debe cumplir una determinada 
+actividad, actuación o proceso para ser considerada de calidad. Es decir, cuál es el objetivo que 
+pretendemos teniendo en cuenta aquellas características que mejor representan lo que deseamos 
+lograr.  
+ 
+ 
+Antes de poner en marcha el proceso de autoevaluación es necesario realizar ciertas 
+actividades previa s: 
+• Conseguir el compromiso del equipo directivo.  
+• Seleccionar el modelo de autoevaluación.  
+• Planificar las tareas a realizar según el modelo seleccionado.  
+• Asignar un propietario a este proyecto.  
+• Comunicar a la organización el alcance, repercusión y fin del proyecto que vamo s a 
+iniciar.  
+
+ 
+28  
+Fase 1 : 
+• Formación.  
+• Reflexión por criterio.  
+• Recoger evidencias de cómo se desarrollan las actividades y qué resultados se 
+obtienen.  
+ 
+Fase 2 : 
+• Equipo evaluador.  
+• Criterio de puntuación.  
+ 
+Fase 3: 
+• Debate y priorización.  
+• Selección de mejora.  
+ 
+Fase 4: 
+• Plan de mejora.  
+• Planificar actuación.  
+• Asignar objetivos, responsables, fechas, recursos.  
+• Aprobarlo.  
+ 
+Fase 5: 
+• Revisión del plan y hacer un seguimiento para evaluar la eficacia.  
+• Comunicación mediante un informe.  
+ 
+Para el método de autoevaluación se h ace uso de elementos  como cuestionarios, formularios, 
+reunión o memoria, entre otros.  
+ 
+ 
+Valoración del rigor en el proceso de autoevaluación  
+Fuente : https://guiadelacalidad.com/sistema -de-gestion/autoevaluacion -gratuita/  
+
+ 
+29  
+ARTÍCULO DE INTERÉS  
+ 
+En el siguiente enlace encontrarás un artículo muy interesante sobre un modelo de autoevaluación 
+aplicado a una PYME (Pequeña Y Mediana Empresa) . 
+ 
+ 
+ 
+ 
+1.6 La retroalimentación. Acciones de mejora  
+ 
+Entendemos por retroalimentación aquella información que ayuda a los componentes de una 
+organización a entender si su trabajo cumple con las expectativas de la empresa.  Inicialmente 
+se realiza una evaluación formal a través de uno de los métodos anteriormente estudiados, y 
+se obtiene un resultado . 
+ 
+Ahora es el momento de realizar una entrevista con los empleados para la evaluación y 
+retroalimentación, esto conlleva una comunicación efectiva y dual en la que tanto el jefe como 
+el empleado exponen sus puntos de vista para llegar a un acercamiento y así poder buscar 
+soluciones conjuntamente.  Es muy importante que no se genere un ambiente hostil en este 
+proceso, por lo que ambas partes deberán pretender alcanzar el mismo objetivo: Desempeñar 
+una tarea óptima en las mejores condiciones posibles.  
+ 
+CITA   
+ 
+“En una entrevista de retroalimentación, es necesario que se logre tener una comunicación clara y 
+fluida con el empleado a fin de que se le pueda dar a conocer su evaluación provechosamente y se 
+logre conocer cuáles podrían ser las causas que afectan su  desempeño ”. 
+ 
+Mondy & Noe . 
+ 
+ 
+El evaluador debe analizar las causas y terminar la entrevista con conclusiones específicas cuya 
+finalidad sea la realización de acciones que permitan al empleado mejorar su desempeño, 
+
+ 
+30 alentarlo cuando éste es satisfactorio y ofreciendo soluciones positiva s en caso contrario.  
+ 
+La retroalimentación debe ser:  
+• Oportuna . 
+• Equilibrada . 
+• Específica . 
+• Objetiva . 
+• De intención positiva.  
+ 
+Beneficios de la retroalimentación  
+Fuente : https://docenciavirtual.ufro.cl/index.php/sabes -por-que-es-tan-importante -la-retroalimentacion/  
+ 
+La retroalimentación beneficia tanto al empleado como al gerente y, por tanto, a la 
+organización.  En el caso de los empleados, la retroalimentación les da confianza en su propio 
+trabajo y refuerza aquello que están haciendo bien. También los ayuda a saber qué necesitan 
+mejorar específicamente y cómo hacerlo.  
+ 
+Demuestra el interés y la preocupación del gerente por el empleado como per sona.  En el caso 
+de los gerentes y la empresa , la retroalimentación les abre una comunicación en las dos 
+direcciones sobre el desempeño.  Es muy importante que, para que el feedback suponga una 
+acción de mejora en la empresa, éste se haga de un modo adecuad o, aportando valor al 
+trabajo del equipo y dando ideas y rectificando de manera constructiva las iniciativas de los 
+demás para no frustrar su interés, sino impulsarlo y dar confianza.  
+  
+
+ 
+31 2. MODELOS DE SISTEMAS DE CALIDAD EN LAS 
+EMPRESAS DE RESTAURACIÓN  
+ 
+Como director de catering, y al trabajar con muchos clientes diversos, realizando servicios en 
+hoteles y fiestas privadas, te interesa contar con alguna  certificación  de calidad para tu 
+negocio . Sabes que será una carta de presentación muy im portante para tus clientes , así como  
+un estímulo para ti y tu equipo de trabajo , para realizar  siempre  un excelente servicio.  
+Investigas un poco y descubres que hay innumerables  certificaciones en el sector de la 
+Hostelería y la Restauración, por lo que decides aprender más sobre ellas para ver cuál es la 
+que se ajusta a tu tipo de establecimiento.  
+ 
+Los sistemas de calidad en las empresas son un mecanismo necesario para crear efi cacia y 
+eficiencia en las mismas.  Existen diversos  modelos para los diferentes ámbitos empresariales.  
+Los modelos de calidad y sistemas de gestión aplicado al sector de la restauración son:  
+ 
+• Normas ISO:  
+o ISO 9001:2000: Sistemas de Gestión de la calidad . 
+o ISO 14001:2004: Sistemas de Gestión medioambiental . 
+• Serie de Normas UNE 167000 . 
+• Modelo EFQM de Excelencia . 
+• Buenas prácticas del ICTE (Instituto de Calidad Turística Española) . 
+ 
+La norma ISO 9001:2000  es una norma internacional acerca del sistema de gestión de  calidad y 
+que se les atribuye a aquellas empresas que disponen de todos los elementos necesarios para 
+contar con una gestión de calidad que satisfaga 100% las necesidades y expectativas de sus 
+clientes.  
+ 
+Especifica los requisitos para un sistema de gestió n de calidad cuando una organización:  
+ 
+• Necesite demostrar su capacidad para proporcionar de forma coherente productos 
+que satisfagan los requisitos del cliente y los reglamentos aplicables.  
+• Aspira a aumentar la satisfacción del cliente a través de la aplicación eficaz del sistema, 
+incluyendo los procesos para la mejora continua del mismo  y el aseguramiento de la 
+conformación de los requisitos del cliente.  
+ 
+ 
+Logo Norma ISO 9001:2000  
+Fuente: http://calidadenlossi -norasolis.blogspot.com/  
+ 
+
+ 
+32 La certificación en la norma 9001 es un documento con validez legal, expedido por una entidad 
+acreditada que certifica que la empresa cumple con las más estrictas normas de excelencia en 
+la mejora de l a satisfacción del cliente.  
+ 
+Las certificaciones ISO  9001:2000 son un reconocimiento de que a la empresa realmente le 
+interesa el resultado de su trabajo y la aceptación y satisfacción que este genera al 
+consumidor.  Las certificaciones son concedidas por l a compañía de certificación.  
+ 
+ENLACE DE INTERÉS  
+ 
+En el siguiente enlace encontrarás información sobre cómo obtener la certificación ISO 9001 . 
+ 
+ 
+ 
+ 
+Dentro de la  Norma UNE 167000  encontramos a su vez varias  normas UNE de aplicación al 
+sector de la restauración:  
+ 
+• UNE 167001 Servicios de restauración: Requisitos de dirección . En esta norma se 
+recogen una serie de requisitos muy similares a los planteados por la ISO 9001 
+referentes a la responsabilidad de la Dirección. Además , expone requisitos 
+relacionados con la comercialización, satisfacción, quejas y sugerencias de los clientes, 
+seguridad alimentaria, riesgos laborales, buenas prácticas ambientales y accesibilidad y 
+seguridad de edifi cios e instalaciones.  
+ 
+• UNE 167002 Servicios de restauración: Requisitos del mantenimiento de las 
+instalaciones y equipos . Norma relativa a los requisitos de las labores propias del 
+mantenimiento del sistema eléctrico, emergencias y lucha contra incendios, cocinas, 
+almacenes, zonas exteriores, ascensores y montacargas . 
+ 
+• UNE 167003 Servicios de restauración: Requisitos de aprovisionamiento y almacenaje . 
+En esta norma se tratan los requisitos referentes a control de proveedores, compras, 
+recepción de mercancía s y almacenamiento.  
+ 
+ 
+
+ 
+33  
+Logotipo Normas UNE  
+Fuente: https://portal.aenormas.aenor.com/  
+ 
+• UNE 167004 Servicios de restauración: Requisitos de higiene . Se tratan requisitos 
+generales (higiene alimentaria, plan de limpieza y desinfección, desinsectación y 
+desratización y potabilidad del agua) e higiene de las diversas áreas  que componen los 
+establecimientos (muelles, almacenes, cocina, fregadero y office, zonas de tratamiento 
+de residuos, zonas para clientes, vestuarios y aseos y zonas de lavandería).  
+ 
+• UNE 167005 Servicios de restauración: Requisitos de sala. En esta norma se describen 
+requisitos relacionados con las instalaciones y equipos y los referentes  al servicio 
+además de los relativos a la recogida y cierre del espacio de servicio al cliente y la 
+gestión de los objetos perdidos.  
+ 
+• UNE 167007 Servicios de restauración: Requisitos de transporte . La norma marca los 
+requisitos aplicables a la prestación d el servicio de transporte de alimentos de forma 
+completa y detallada.  
+ 
+• UNE 167008 Servicios de restauración: Requisitos de bar. En esta norma se describen 
+requisitos relacionados con las instalaciones y equipos y los referentes al servicio.  
+ 
+• UNE 167009 Ser vicios de restauración: Requisitos de cocina . Se tratan requisitos 
+referentes a los sistemas de producción, tanto en frío como en caliente, además de 
+marcar los requisitos relativos al personal, instalaciones y equipos, compras y 
+almacenamiento y requisitos del proceso productivo de los alimentos y platos 
+preparados y de la oferta gastronómica.  
+ 
+• UNE 167010 Servicios de restauración: Requisitos de cocina central . Marca la 
+clasificación de las líneas de producción, los requisitos hig iénicos y sanitarios, además 
+de marcar los requisitos relativos al personal, instalaciones y equipos, compras y 
+almacenamiento y requisitos del proceso productivo de los alimentos y platos 
+preparados y del servicio de entrega y distribución de las comidas preparadas.  
+  
+
+ 
+34  
+ARTÍCULO DE INTERÉS  
+ 
+En el siguiente enlace encontrarás un artículo sobre la Q de Calidad en el Sector de la Restauración: 
+Familia de normas UNE 167000 . 
+ 
+ 
+ 
+ 
+Por otro lado, el  Modelo EFQM  es un marco de gestión, con reconocimiento a nivel mundial . 
+Es una  herramienta que permite  la transformación de la gestión de la calidad y el rendimiento 
+y rentabilidad de un establecimiento.  
+ 
+ 
+European Foundation for Quality Management  
+Fuente : https://biblioteca.uoc.edu/ca/biblioguies/index.html  
+ 
+El Modelo EFQM permite una visión de  la organización en su conjunto , y así poder adoptar 
+una perspectiva globalizada y entender la complejidad y diversidad de aspectos de los que 
+dispone una organizació n en cuanto a la gestión integral de la calidad.  Con esta herramienta se 
+crea  un valor sostenible, identificando los puntos críticos para, de este modo,  encontrar 
+soluciones y mejorar la calidad de la organización.  
+  
+
+ 
+35 VÍDEO DE INTERÉS  
+ 
+En este  vídeo podrás encontrar información sobre el funcionamiento del Modelo EFQM . 
+ 
+ 
+ 
+ 
+Los manuales de Buenas Prácticas del ICTE  son una certificación de Calidad Q , la cual  implica 
+una auditoría anual . En este caso, no es un servicio gratuito , ya que  el establecimiento turístico 
+debe costear la adhesión al Sistema de Calidad Turística Q, los derechos por uso de marca, los 
+costes de auditoría y la asistencia técnica.  El Instituto para la Calidad Turística E spañola (ICTE) 
+es la entidad que se encarga de esta  certificación de sistemas de calidad , creada 
+específicamente para empresas turísticas.  
+ 
+VÍDEO DE INTERÉS  
+ 
+En este  vídeo  podrás visualizar la presentación  del ICTE . 
+ 
+ 
+ 
+ 
+  
+
+ 
+36 3. PLAN DE CALIDAD EN LAS EMPRESAS DE 
+RESTAURACIÓN  
+ 
+Como director  de cocina  del catering y trabajando en una zona costera muy turística,  sabes que 
+la competencia en tu área de trabajo es muy grande.  Para estar al nivel  del resto de empresas  y 
+mantener el negocio a flote , necesitas las certificaciones de calidad para el sector de Hostelería 
+y Turismo.  Ya has investigado y sabes cuáles son las que encajan con tu negocio, pero ahora 
+necesitas saber cómo implementarlas , ya que cada una requiere de unos pasos concretos.  
+ 
+3.1 Establecimie nto de un Plan de calidad  
+ 
+El establecimiento de un plan de calidad  tiene como objetivo proporcionar a las 
+organizaciones una herramienta eficaz que permita aumentar la satisfacción del cliente 
+mediante la mejora continua de la gestión de los procesos inte rnos. Para ello, se definen una 
+serie de normas cuyo cumplimiento por parte de la empresa repercutirá en una mejora de la 
+calidad en los procesos , y ofrecerá productos y servicios de alto valor añadido para el cliente.  
+ 
+Los planes de calidad definen los requisitos mínimos a cumplir en las organizaciones 
+comprometidas con la calidad que quieran obtener la certificación de calidad, con el 
+correspondiente reconocimiento público por parte de los organismos competentes. Para esto , 
+es necesario adoptar  un plan de calidad que responda a una decisión estratégica de la 
+dirección para fomentar una cultura de calidad en la organización como elemento competitivo 
+y diferenciador. La implantación de un plan de calidad conlleva la implantación de sistemas de 
+gestión de l a calidad más completos, según la Norma Internacional UNE -EN ISO 9001:2000.  
+ 
+ENLACE DE INTERÉS  
+ 
+En el siguiente enlace podrás ver un plan de calidad completo para el sector de la restauración . 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+37 3.2 Fases para implementar un Plan de calidad  
+ 
+La aplicación del Plan de calidad en una empresa le da  eficiencia a la gestión, consiguiendo 
+mayor competitividad.  
+ 
+Recordamos que un Plan de calidad está compuesto por una serie ordenada de documentos 
+con el objetivo de analizar las características de nuestr o establecimiento y relacionar los 
+recursos que disponemos para cumplir con los objetivos de calidad y servicio al cliente.  
+ 
+¿SABÍAS QUE…?  
+ 
+La marca "Q" de Calidad Turística otorgada por el Instituto para la Calidad Turística Española (ICTE) 
+"empieza a s er reconocida por los turoperadores internacionales", que operan en los mercados 
+emisores más importantes para España.  
+Anualmente se entregan alrededor de 230 nuevas certificaciones de la marca "Q" de Calidad, siendo 
+ya muy considerable el número de establ ecimientos turísticos certificados en España.  
+ 
+ 
+La implementación de un Plan de calidad  deberá seguir el siguiente procedimiento:  
+ 
+• Diagnóstico de la situación actual:  Debemos analizar cómo funciona la organización 
+para poder valorar la correcta implementación de la norma ISO 9001 y definir , de este 
+modo,  los objetivos a alcanzar en el Sistema de Gestión de la Calidad.  
+ 
+• Definir el mapa de procesos:  Analizamos y realizamos un registro de los procesos que 
+actualmente se están realizando en la organi zación, para poder analizar las 
+interrelaciones entre los mismos.  Posteriormente , procederemos a su análisis para 
+detectar áreas a mejorar e incluir buenas prácticas.  
+ 
+• Documentar la política y el Plan de calidad:  Definimos  la política a seguir , así como  el 
+objetivo de calidad que perseguimos y el compromiso que tenemos con la satisfacción 
+de los clientes para detallar los procedimientos a realizar en los diferentes procesos y 
+los recursos a emplear, así como los responsables de su ejecución.  
+ 
+• Establecimient o de procedimientos : Detallaremos y documentaremos cómo realizar 
+los diferentes procesos y procedimientos de la organización, su alcance y los 
+responsables de cada una de las actividades señaladas.  
+ 
+• Elaborar el manual de calidad : Elaboraremos un manual que describirá cómo se aplica 
+el plan en los diferentes procesos que constituyen la organización.  
+ 
+
+ 
+38 • Capacitar : Instauramos la filosofía de la calidad en los miembros de la organización 
+para entender la importancia de contar con un Sis tema de Gestión de la Calidad y 
+saber la nueva forma de operar basada en normas y en procesos controlados.  
+ 
+• Implementar : La organización debe poner en práctica la herramienta diseñada.  
+ 
+• Auditoría interna : Cuando el Plan ha sido implementado en la organizac ión, se debe 
+pasar una auditoría interna para detectar  los posibles errores que se estén cometiendo 
+y resolverlos antes de la auditoría de certificación.  Se realizarán de manera periódica.  
+ 
+ 
+Fases para implementar un sistema de calidad  
+Fuente: https://www.youtube.com/watch?v=2H6FD5z1fuM  
+ 
+• Comprobación general : Se revisará el funcionamiento del Plan, identificando los 
+errores detectados en la etapa anterior y buscando soluciones que eviten su 
+repetición. Identificaremos las áreas que, tras la impl ementación del Plan, hayan 
+mejorado su funcionamiento para reforzarlas.  
+ 
+• Definir las acciones correctivas y acciones preventivas : Definiremos estas acciones 
+según los resultados encontrados tras las etapas de auditoría  interna y revisión general 
+para buscar tratamiento a las no conformidades detectadas.  
+ 
+• Análisis con el objetivo de mejora continua : Analizaremos los resultados de las 
+auditorías y los resultados logrados tras la aplicación de las acciones correctivas para 
+diferenciar  entre observaciones que son No conformidades y las que son 
+Oportunidades de mejora.  
+ 
+• Auditoría externa : Previamente pasa remos por una pre -auditoría, que detecte 
+aquellos aspectos a corregir antes de la Auditoría  de Certificación.  Si se detectan no 
+conformidades, el organismo certificador dará un plazo de 30 días para que la 
+organización las subsane.  Esta certificación se revisará anualmente.  
+ 
+
+ 
+39 VÍDEO DE INTERÉS  
+ 
+En este vídeo  podrás visualizar una explicación sobre la aplicación de la Norma ISO 9001 en los planes 
+de calidad de una empresa . 
+ 
+ 
+ 
+ 
+4. LAS CERTIFICACIONES. MARCAS Y SELLOS DE 
+CALIDAD. EJEMPLOS MÁS SIGNIFICATIVOS  
+ 
+Has dejado el catering para trabajar como jefe de sala de un restaurante muy emblemático de 
+tu ciudad, donde habitualmente recibís a personas importantes del mundo de la política y la 
+cultura.  Sabéis que eligen vuestro establec imiento por la calidad del servicio y la imagen 
+corporativa, de ser un lugar reconocido por vuestro “savoir f aire”. Para institucionalizar estas 
+cualidades , solo necesitáis  que los organismos públicos competentes en materia de calidad os 
+certifiquen con el  sello de calidad.  
+ 
+Por la materia con la que se trata y la naturaleza de servicio de este , el sector de la 
+restauración dispone de muchas normas reguladoras de los sellos y certificaciones de calidad.  
+Una norma sirve para definir una manera de actuar o un a estandarización frente a un 
+procedimiento o servicio , y la  adopción de unas normas consensuadas lleva a la creación de las 
+normas de calidad.  Las principales certificaciones de calidad en el sector de la restauración 
+son:  
+ 
+Las Normas de Calidad ISO 9000 . Las normas ISO 9000 datan de 1987 y están basadas en la 
+Norma Internacional de Aseguramiento de Calidad y en las del British Standard Institute.  Se 
+orientan hacia los procesos y se da un giro en favor de la gestión frente al control con  un 
+exceso de documentación.  Se introduce el concepto de mejora continua y destaca el enfoque 
+hacia el cliente y la medición de su satisfacción.  La familia ISO la conforman las siguientes 
+normas:  
+ 
+• ISO 9000: Fundamentos y vocabulario de calidad.  
+• ISO 9001 de 2015: Única certificable y guía con las exigencias de la norma y los 
+requisitos del modelo de gestión.  
+• ISO 9004: Incluye las directivas para la gestión y el éxito sostenido.  
+
+ 
+40  
+Los principios de la gestión de la calidad de estas normas  son:  
+• Enfoque a l cliente.  
+• Liderazgo.  
+• Participación del personal.  
+• Enfoque basado en los procesos.  
+• Gestión como un sistema.  
+• Mejora continua.  
+• Toma de decisiones basadas en datos.  
+• Relación mutuamente beneficiosa con el proveedor.  
+ 
+VÍDEO DE INTERÉS  
+ 
+En este  vídeo podrás vis ualizar los principios básicos de la ISO 9000 . 
+ 
+ 
+ 
+ 
+Los Certificados de Calidad Turística . Existen certificaciones de calidad más específicas que la 
+familia ISO 9000 para el sector de turismo y restauración, y estos son los promocionados por 
+organismos oficiales, como la Secretaría de Estado para  el Turismo, las Comunidades 
+Autónomas, el Institu to de Turismo de España y las Federaciones de Municipios y Provincias.  
+Estas son las llamadas “Q de calidad turística” y “El sistema Integral de Calidad Turística en 
+Destinos”.  
+ 
+La Q de Calidad Turística  es la marca que representa la calidad en el sector t urístico español.  
+Esta certificación de calidad surge como consecuencia de una necesidad de mejora de la 
+calidad de los productos y servicios turísticos como símbolo distintivo y diferenciador de los 
+mercados nacionales e internacionales.  La Q indica prest igio, diferenciación, rigurosidad y 
+promoción por parte de la Secretaría de Estado de Turismo y de las Comunidades Autónomas.  
+ 
+
+ 
+41  
+Logo calidad turística Q  
+Fuente: https://twitter.com/qcalidad  
+ 
+Su ámbito de aplicación es  muy variado, ya que puede aplicarse en a lojamientos rurales, 
+establecimientos balnearios, campings y ciudades de vacaciones, campos de golf, espacios 
+naturales protegidos, empresas de turismo activo, servicios de restauración, playas, entre 
+otros . 
+ 
+Los be neficios del distintivo son  un i ncremento de los clientes y logro de su fidelización, 
+optimización de los recursos, disminución de costes, promoción del establecimiento, garantía 
+de servicio turístico de calidad  y compromiso con la satisfacción.  
+ 
+La Q de c alidad se obtiene a través del Instituto para la Calidad Turística Española (ICTE), 
+entidad de certificación de los sistemas de calidad creada para las empresas turísticas.  Se trata 
+de un organismo privado, independiente y sin ánimo de lucro.  
+ 
+ENLACE DE INTERÉS  
+ 
+En el siguiente enlace podrás saber más sobre el Instituto de Calidad Turística dando un paseo por su 
+web . 
+ 
+ 
+ 
+ 
+El Sistema Integral de Calidad Turística en Destinos  (SICTED) es un proyecto de mejora de la 
+calidad de los destinos turísticos promovido por el Instituto de Turismo de España 
+
+ 
+42 (TURESPAÑA) y la Federación Española de Municipios y Provincias (FEMP), que trabajan con 
+empresas y servicios turísticos con el objet o de mejorar la experiencia y satisfacción del turista.  
+Engloba hasta 30 actividades diferentes, y lo más destacable es la integración de una serie de 
+servicios accesorios y complementarios a los meramente turísticos.  
+ 
+ 
+Logo compromiso de calidad turística  
+Fuente : https://www.gijon.es/es/turismo/compromiso -de-calidad -turistica  
+ 
+EJEMPLO PRÁCTICO  
+ 
+Como gerente y jefe de cocina de l bar-cafetería, tienes mucho interés en obtener el certificado Q de 
+calidad turística para tu empresa, ya que este es un sello que garantiza la calidad general que ofreces. 
+Decides investigar sobre las ge stiones que debes llevar a cabo para poder obtener dicho certificado , y 
+encuentras los siguientes pasos:  
+ 
+1. Necesitas , en primer lugar , la adhesión y apertura de expediente de la entidad turística. Esta se 
+solicita a través de https://www.calidadturistica.es/  cumplimentando un impreso de adhesión que se 
+envía al ICTE en la misma página.  
+2. Deberás cumplir con los requisitos exigidos:  
+- Implantación de Plan de calidad en tu establecimiento.  
+- Adhesión al sistema Q de Calidad Turística.  
+- Autoevaluación de la organización.  
+- Formación.  
+- Planes de mejora.  
+Una auditoría externa validará tus adaptaciones al Plan de calidad y te proporcionará el certificado, 
+que será revisable periódicamente.  
+ 
+ 
+  
+
+ 
+43 RESUMEN FINAL  
+ 
+La calidad es el conjunto de actuaciones que llevan a conseguir un producto o servicio 
+eficiente.  Todo mecanismo organizativo necesita de unos recursos o herramientas para poner 
+en práctica los objetivos de calidad, y estas serán específicas para cada sector.  A su vez, n os 
+servirán para identificar, analizar, seleccionar los problemas y realizar un seguimiento de las 
+acciones para evitar los reparos y evaluar los planes de mejora.  
+ 
+Las herramientas de calidad garantizan una buena gestión del establecimiento de restauración. 
+Son conocidas a nivel global y de aplicación para la mejora continua de la empresa.  Estas 
+herramientas se caracterizan por su sencillez y la descripción gráfica de los problemas que se 
+analizan con ellas.  
+ 
+Las herramientas de organización proporcionan una imagen formal del establecimiento. 
+Facilitan el conocimiento de la estructura organizativa,  así como sus relaciones de jerarquía y 
+coordinación.  Las principales herramientas estadísticas utilizadas para el control de la calidad 
+en el ámbito de la restauración son: hoja de recogida de datos, histograma, diagrama de 
+Pareto, diagrama de Is hikawa (causa -efecto), diagrama de dispersión, análisis por 
+estratificación, gráficos de control y diagrama de flujos.  
+ 
+Entendemos por retroalimentación a aquella información que ayuda a l os componentes de 
+una organización a entender si su trabajo cumple con las expectativas de la empresa.  Esta 
+retroalimentación debe cuidarse para que produzca en los miembros del equipo un efecto 
+positivo y constructivo, evitando críticas excesivamente dura s y sin opciones de mejora y 
+expectativas positivas.  
+ 
+Para el análisis y obtención de conclusiones de la aplicación de las herramientas de calidad, 
+inicialmente se realizará una evaluación formal a través de uno de los métodos vistos en la 
+unidad, y se obt endrá un resultado.  Ahora sí estamos en disposición de exponer y valorar las 
+propuestas de mejora que evitarán las incidencias observadas.  
+ 
+Los modelos de calidad y sistemas de gestión aplicado al sector de la restauración son: Normas 
+ISO, Serie de Normas UNE 167000, Modelo EFQM de Excelencia y Buenas prácticas del ICTE 
+(Instituto de Calidad Turística Española).  Las principales certificaciones de calidad en el sector 
+de la restauración son: Normas de calidad ISO 9000 y  Certificados de calidad turística.  

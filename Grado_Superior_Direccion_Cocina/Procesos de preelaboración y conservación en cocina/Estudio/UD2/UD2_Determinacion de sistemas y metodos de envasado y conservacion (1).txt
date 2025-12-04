@@ -1,0 +1,1576 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DETERMINACI ÓN DE SISTEMAS Y 
+MÉTODOS DE ENVASADO Y 
+CONSERVACI ÓN 
+ 
+ 
+ 
+ 
+ 
+MÓDULO PROFESIONAL:  
+PROCESOS DE PREELABORACIÓN Y 
+CONSERVACIÓN EN COCINA  
+  2 
+ 
+ 
+2 Índice  
+RESUMEN INTRODUCTORIO ................................ ................................ ................................ ..........  4 
+INTRODUCCIÓN  ................................ ................................ ................................ .............................  4 
+CASO INTRODUCTORIO  ................................ ................................ ................................ .................  4 
+1. DESCRIPCIÓN Y ANÁLISIS DE SISTEMAS Y MÉTODOS DE ENVASADO Y CONSERVACIÓN  .........  6 
+1.1 Métodos físicos de conservación  ................................ ................................ ........................  6 
+1.1.1 Conservación mediante la aplicación de calor  ................................ .............................  6 
+1.1.2 Conservación mediante la aplicación del frío  ................................ ............................  10 
+1.1.3 Radiación  ................................ ................................ ................................ ....................  12 
+1.1.4 Extracción de aire  ................................ ................................ ................................ .......  13 
+1.1.5 Deshidratación  ................................ ................................ ................................ ...........  14 
+1.1.6 Liofilización  ................................ ................................ ................................ .................  15 
+1.1.7 Deshidratación osmótica  ................................ ................................ ............................  15 
+1.2 Métodos químicos de conservación  ................................ ................................ .................  16 
+1.2.1 En medios líquidos  ................................ ................................ ................................ ..... 16 
+1.2.2 En medios secos  ................................ ................................ ................................ .........  19 
+1.2.3 Mediante aditivos  ................................ ................................ ................................ ...... 21 
+2. EL VACÍO COMO MÉTODO DE CONSERVACIÓN. TÉCNICA Y TIPOS  ................................ .........  22 
+2.1 Envasado al vacío  ................................ ................................ ................................ ..............  22 
+2.2 Envasado en atmosfera modificada  ................................ ................................ ..................  24 
+2.3 Envasado en atmosfera controlada  ................................ ................................ ..................  25 
+3. EQUIPOS, RECIPIENTES Y ENVASES ASOCIADOS A CADA MÉTODO  ................................ ........  26 
+3.1 Equipos de envasado  ................................ ................................ ................................ .........  26 
+3.2 Recipientes y envases ................................ ................................ ................................ ........  27 
+4. PROCEDIMIENTOS Y EJECUCIÓN DE TÉCNICAS DE ENVASADO Y CONSERVACIÓN  .................  32 
+4.1 Conservación de hortalizas  ................................ ................................ ...............................  32 
+4.2 Conservación de las setas  ................................ ................................ ................................ . 36 
+4.3 Conservación de las frutas  ................................ ................................ ................................  37 
+4.4 Conservación de las carnes  ................................ ................................ ...............................  39 
+4.5 Conservación de los pescados y los mariscos  ................................ ................................ ... 42 
+4.6 Conservación de las legumbres  ................................ ................................ .........................  44 
+4.7 Conservación de la pasta  ................................ ................................ ................................ ... 45 
+4.8 Conservación del arroz  ................................ ................................ ................................ ...... 47 
+4.9 Conservación de los huevos  ................................ ................................ ..............................  47 
+ 
+ 
+3 5. LA CADUCIDAD. CONCEPTO Y RELACIÓN CON EL ENVASADO  ................................ ................  49 
+5.1 Caducidad y vida útil de los alimentos  ................................ ................................ ..............  49 
+5.1.1 Microrganismos que deterioran los alimentos  ................................ ..........................  50 
+5.1.2 Caducidad del alimento  ................................ ................................ ..............................  51 
+5.2 Relación entre método de envasado, temperatura de conservación del producto y 
+caducidad  ................................ ................................ ................................ ................................  53 
+RESUMEN FINAL  ................................ ................................ ................................ ..........................  55 
+ 
+  
+ 
+ 
+4 RESUMEN INTRODUCTORIO  
+ 
+En esta unidad estudiaremos los diferentes métodos de envasado y conservación esenciales 
+para alarga la vida útil de los diferentes géneros , para  así aprovechar al máximo su 
+rendimiento. Conoceremos en profundidad el envasado al vacío, un método de conservación 
+que nos abre un abanico de posibilidades gastronómicas.  
+ 
+A continuación, veremos los equipos que necesitamos, los recipientes y los envases más 
+utilizados en la industria alimentaria. Analizando sus principales características y la variedad 
+que hoy podemos utilizar . 
+ 
+Por último , analizaremos los diferentes grupo s de alimentos con los que trabajamos, 
+conociendo los métodos de envasado y conservación más indicados para cada uno de ellos, 
+describiendo el desarrollo de cada uno de ellos para alargar su vida útil o mantener su calidad 
+el máximo tiempo posible . 
+ 
+INTROD UCCI ÓN 
+ 
+El envasado y la conservación idónea de los alimentos nos permite n un mayor tiempo de vida 
+útil de los alimentos, repercutiendo directamente en la calidad y en el aspecto económico de 
+estos. Por ello desde la antigüedad , los seres humanos nos aprov isionábamos de alimentos en 
+aquellas épocas en las que abundaban, para conservarlos y poder disfrutar de víveres en las 
+estaciones donde  eran más difícil  de encontrar ciertos alimentos , o en aquellas  zonas donde 
+directamente no se disponían de ellos.  
+ 
+Hoy en día  podemos disponer de una gran cantidad de alimentos prácticamente en cualquier 
+época d el año, tanto en nuestro entorno como en otros países . Esto es gracias en gran medida 
+a los métodos de conservación.  
+ 
+Por ello, es importante conocer y utilizar l as diferentes formas y técnicas de envasado y 
+conservación, así como las principales características y necesidades que requieren los 
+alimentos según los procedimientos a los que han sido sometidos para hacerlos más 
+duraderos.  
+ 
+CASO INTRODUCTORIO  
+ 
+En el ho tel donde trabajas hay previsto s para los próximos días  diferentes eventos . Dado que 
+no todo lo p uedes  preparar en el momento, es necesario que se lleven a cabo las labores de 
+preelaboración necesarias.  Entre las tareas a realizar se encuentra la preparaci ón de diferentes 
+elaboraciones que conllevan un proceso de conservación, tales como salmón ahumado, 
+codornices en escabeche y jamón de pato. Otras elaboraciones requerirán de tareas como las 
+ 
+ 
+5 cocciones a baja temperatura , las cuales debes conocer en profundidad para llevarlas a cabo . 
+Además, serás el encargado de revisar otros géneros que puedan ser aprovechados y que 
+estén qued ándose atrás en las cámaras , perdiendo así su calidad y deteriorándose por su falta 
+de uso . Para ello serán necesarias las té cnicas que alargue su vida útil.  
+ 
+De esta manera , te pones manos a la obra y empiezas a elaborar aquellos alimentos o 
+procesos iniciales para dejar para más adelante otras elaboraciones de productos que 
+dispongan de menor tiempo de mantenimiento como puede n ser los pescados y carnes que se 
+van a realizar a la plancha.  
+ 
+Al final de la unidad conocerás el uso de todas estas técnicas y como nos pueden ayudar a 
+distribuir nuestras labores , alargando el tiempo de vida de los diferentes géneros, además de 
+las car acterísticas organolépticas que aportan a nuestros platos . 
+  
+ 
+ 
+6  
+1. DESCRIPCI ÓN Y AN ÁLISIS DE SISTEMAS Y M ÉTODOS 
+DE ENVASADO Y CONSERVACI ÓN  
+ 
+Te encuentras trabajando y el jefe de cocina te encomienda qu e revises los géneros que hay en 
+las cámaras frigoríficas. Te percatas que hay hortalizas, pescados y carnes qu e van a perecer en 
+poco tiempo y decides buscar la forma de alargar la vida útil mediante algún método de 
+conservación. Para ello , revisas los materiales y maquinaria de las que se dispone y empiezas 
+con las elaboraciones, para cons eguir productos que pueden ser utilizados posteriormente a las 
+fechas iniciales.  
+ 
+Algunos alimentos son recolectados e inmediatamente se encuentran en su punto óptimo de 
+consumo en lo que a propiedades organolépticas se refiere. Otros, sin embargo, requieren de 
+un tiempo de reposo o maduración antes de ser elaborados. Pero una vez llegado a este punto 
+óptimo el ser humano ha intentado alargar en l a medida d e lo posible al máximo la vida útil de 
+los alimentos , tratando de mantener la calidad de estos.  
+ 
+A continuación, estudiaremos los diferentes métodos de conservación organizándolos en dos 
+grandes grupos principalmente:  
+ 
+• Métodos físicos  
+• Métodos químicos  
+ 
+1.1 Métodos físicos de conservación  
+ 
+Los métodos físicos de conservación son aquellos que principalmente utilizan la subida o 
+bajada de temperatura o humedad como método de conservación para evitar la proliferación 
+de microorganismos que puedan suponer un p eligro para la seguridad alimentaria.  
+ 
+A continuación, se exponen los más utilizados para ayudar a la conservación de los diferentes 
+alimentos en cocina, asegurando así su seguridad alimentaria y disponiendo de ellos durante 
+un mayor tiempo.  
+ 
+1.1.1 Conservación mediante la aplicación de calor  
+ 
+Este método se utiliza para impedir el crecimiento o destruir aquellos microrganismos 
+perjudiciales para nuestra salud. El tratamiento térmico que utilicemos depende de las 
+propiedades del alimento, ademá s, también influye el nivel de temperatura que empleemos, 
+es decir, a mayor temperatura, mayor será la destrucción de gérmenes. En cualquiera de los 
+ 
+ 
+7 casos deberemos de asegurar la seguridad alimentaria de la elaboración mediante la 
+destrucción de los micro rganismos perjudícales para nuestra salud.  
+ 
+• Pasteurización  
+Tratamiento térmico que usa temperaturas inferiores a los 100  °C, destruyendo una parte 
+importante de microrganismos, principalmente los gérmenes patógenos que alteran los 
+alimentos. Este tratamiento debe ser utilizado junto con otras  técnicas  como puede ser la 
+refrigeración, el envasado al vacío, adición de conservantes, etc.  
+ 
+En función de la relación temperatura y tiempo disponemos de dos tipos de pasteurización:  
+ 
+- Pasteurización alta: 71 .7 °C + >15 segundos  
+- Pasteurización baja: 62.8  °C + 30 minutos  
+ 
+Esta técnica de conservación se recomienda para aquellos alimentos que pierden cualidades 
+cuando se emplean temperaturas mayores.  
+ 
+ 
+Pasteurizadora  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+¿SABÍAS QUE…?  
+ 
+La pasteurización fue descubierta Louis Pasteur en 1865 tras varios experimentos para intentar 
+conservar el vino sin que fuese necesari a la ebullición, ya que este método cambiaba enormemente 
+el sabor y el resultado no tenía aceptación. En esta época había  muchas mermas de vino en Francia 
+como consecuencia de su deterioro en el traslado a otras regiones, ya que se real izaban muchas 
+exportaciones por su gran demanda.  
+ 
+Pasteur descubrió que calentado el vino a 55  °C no se variaba considerablemente el sabor y se 
+conseguía eliminar los microorganismos que deterioraban el producto. Este proceso ayud ó 
+
+ 
+ 
+8 enormemente a la industria del vino y rápidamente se extendió en el resto de industria alimentaria.  
+Hoy es un proceso muy  utilizado que recibe el nombre de pasteurización en honor a su descubridor.  
+ 
+ 
+• Esterilización y uperización (UHT ) 
+En la esterilización de alimentos se utiliza temperaturas superiores a los 100  °C (de 115  °C a 
+127 °C) variando el tiempo a emplear. Para pod er conseguir temperaturas tan elevadas en 
+cantidades industriales se emplean esterilizadores o autoclaves, que son m áquinas que 
+aportan vapor a presión.  
+ 
+Aunque este tipo de conservación es más agresivo que el anterior, se intenta respetar en lo 
+posible las cualidades organolépticas de los alimentos y minimizando la p érdida de estas con la 
+aplicación de altas temperaturas y tiempos prolongados.  
+ 
+Para esterilización de líquidos, en muchos casos, estos se introducen en recipientes 
+desinfectados y un a vez sellados se someten a temperaturas que rondan los 150  °C durante un 
+tiempo corto , de tan solo unos segundos, para a continuación, someterlos a un enfriamiento 
+rápido hasta conseguir los 4  °C. Este proceso en concreto recibe el nombre de uperización o  
+UHT, por sus siglas en ingl és Ultra High Temperature.  
+ 
+• Escaldado  
+El escaldado es una técnica que utiliza un líquido con una temperatura de 100  °C durante un 
+corto tiempo, sumergiendo el alimento en el líquido para a continuación enfriarlo 
+rápidamente.  
+ 
+Este método de conservación debe de ir acompañado de otros como la refrigeración, y con él 
+mayormente se esteriliza la superficie del alimento a tratar, que es la zona que entra en 
+contacto con el líquido en ebullición.  
+ 
+• Cocinado  
+Además de todos los método s anteriores, la cocción, es un método de conservación por sí 
+mismo, ya que mediante la temperatura que usamos para cocinar los diferentes alimentos 
+estamos destruyendo microorganismos perjudiciales para nuestra salud.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+9 EJEMPLO PRÁCTICO  
+ 
+Diana dispone de una elaboración la cual está prácticamente sin usar desde que la hizo . Ya han 
+pasado dos días desde su producción y le gustaría aprovecharla para el servicio de hoy, pero debe de 
+asegurar la seguridad alimentaria de este. ¿Cómo podría apor tarle un nivel más de seguridad?  
+ 
+Al igual que el cocinado, cuando se regenera una elaboración y se lleva a temperaturas superiores de 
+65 °C. se está eliminando la mayoría de los microrganismos que pueden perjudicar la elaboración y 
+suponer un peligro para  la salud.  
+ 
+ 
+Un aspecto para  tener en cuenta durante la cocción es la diferencia de temperatura que 
+podemos encontrar en algunas elaboraciones como a la plancha, ya que estas no llegan a ser 
+igual en el exterior o el interior, no llegando así a una elimin ación homogénea de los 
+microrganismos.  
+ 
+ 
+Cocinado de alimentos  
+Fuente: https://www.pexels.com/es -es/foto/comida -chef -cocina -cocinando -
+4253702/?utm_content=attributionCopyText&utm_medium=referral&utm_source=pexels  
+ 
+ 
+ 
+
+ 
+ 
+10 NOTA DE INTERÉS  
+ 
+La zona de peligro o temperaturas de riesgo en la que los microrganismos se multiplican con mayor 
+rapidez se encuentran entre 5  °C y 65  °C, por lo que todos aquellos alimentos que regeneremos por 
+aplicación de temperatura deben de superar los 65  °C en el centro del alimento, eliminando así la 
+mayoría de las bacterias  perjudiciales  para nuestra salud . 
+ 
+ 
+1.1.2 Conservación mediante la aplicación del fr ío 
+ 
+El frío como tal no es una técnica que se utilice para la destrucción de microrganismos, ya que 
+este método lo que provoca es una paralización o reducción en la reproducción de 
+microorganismos que se encuentran en los alimentos.  
+ 
+• Refrigeración  
+Esta técnica conserva los alimentos mediante temperaturas positivas, consiguiendo así una 
+disminución de reproducción de microrganismos y ralentización de los procesos de 
+descomposición de los diferentes géneros.  
+ 
+Cada g énero requiere de unas condiciones diferentes de temperatura para su conservación, así 
+pues, se debe de intentar disponer de diferentes cámaras que garanticen las mejores 
+condiciones de conservac ión. 
+ 
+• Alimentos cocinados: Entre 3  °C y 4 °C 
+• Hortalizas y frutas: Entre 6  °C y 8 °C 
+• Huevos, ovoproductos, lácteos y derivados: Entre 4 °C y 6 °C 
+• Carnes y aves: Entre 2  °C y 4 °C 
+• Pescados: Entre 0  °C y 3 °C 
+• Mariscos: Entre 2  °C y 3 °C 
+ 
+Todos estos alimentos , además de requerir unas condiciones de temperatura , también 
+necesitan unas condiciones de humedad, para evitar así la p érdida de humedad propia del 
+producto. También debemos de evitar una humedad excesiva ya que esta facilita la 
+proliferación de  microorganismos que adelantan la descomposición del alimento.  
+ 
+
+ 
+ 
+11  
+Conservación de alimentos  
+Fuente: https://www.pexels.com/es -es/foto/comida -sano -vegetales -apple -
+4443439/?utm_content=attributionCopyText&utm_medium=referral&utm_source=pexels  
+• Congelación  
+Este método consiste en someter al alimento a temperaturas negativas para que el agua que 
+contienen estos se transformen en hielo así se detengan las reacciones químicas. Dependiendo 
+del tiempo y la intensidad del fr ío aplicado se producirán un os cristales diferentes, por estos 
+diferenciamos dos tipos de congelación:  
+ 
+• Congelación lenta: se realiza mediante temperaturas de -15 °C a -18 °C y el tiempo es 
+variable dependiendo del tamaño de la pieza a congelar. Con este método se provocan 
+cristales mayores que deterioran a calidad del género, provocando rotura de fibras y 
+una perdida mayor de líquidos en la descongelación.  
+ 
+
+ 
+ 
+12  
+Congelación de alimentos  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+• Ultracongelación: este sistema emplea un tiempo no superior a 120 minutos y debe de 
+conseguir una temperatura de -40 °C en el interior del producto. Mediante este 
+sistema el tamaño de los cristales que se forman es menor, mejorando el resultado de 
+descongelación y mantenimiento de las propiedades organolépticas del producto.  
+ 
+RECUERDA  
+ 
+La congelación no provoca la destru cción bacteriana, solo la ralentiza el crecimiento.  
+La temperatura de almacenamiento de productos congelados debe de ser de al menos de -18 °C. 
+ 
+ 
+Gracias a la congelación podemos conservar los alimentos durante tiempos prolongados 
+manteniendo el producto en buenas condiciones. Sin embargo, no todos los productos son 
+aptos para la congelación, como es el caso de las hortalizas, las cuales tienen una gran pérdida 
+de calidad y propiedades organolépticas si se congelan en crudo.  
+ 
+1.1.3 Radiación  
+ 
+Este  método físico consiste en exponer al alimento ante radiaciones que buscan mejorar la 
+calidad higiénica, aumentado su duración y conservación.  
+
+ 
+ 
+13 Es un sistema utilizado en la industria con alimentos envasados o conservas como método 
+complementario a la conse rvación de estos. Algunos de los métodos de radiación que se 
+utilizan son:  
+ 
+• Luz ultravioleta: este sistema suele utilizarse sobre la superficie de los alimentos para 
+evitar así reacciones como la oxidación.  
+ 
+• Radiaciones ionizantes: mediante rayos gamma mejora la seguridad alimentaria 
+destruyendo microorganismos u otros peligros penetrando en gran profundidad del 
+alimento.  
+ 
+ 
+1.1.4 Extracción de aire  
+ 
+Mediante la utilización de un envase cerrado herméticamente se puede realizar la extracción 
+de aire reduciendo la cantidad de oxígeno que se encuentra en él, retrasando la oxidación del 
+alimento y los procesos metabólicos que se desarrollan en la descomposición.  
+ 
+La extracción de aire puede ser total o parcial, llegando incluso a poder sustituirlo por otros 
+gases inertes (atmosfera modificada).  Este sistema se puede aplicar tanto a alimento crudos 
+como cocinados, debiendo de ser mantenidos en fr ío posteriormente.  
+ 
+Más adelante trataremos en profundidad este sistema de conservación y anal izaremos sus 
+principales características .  
+ 
+ 
+Extracción de aire  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+
+ 
+ 
+14 EJEMPLO PRÁCTICO  
+ 
+Paco se encuentra trabajando en el hotel y recepciona ndo 25 pollos, los cuales deberá de limpiar 
+separando las pe chugas y las alas de los muslos y contramuslos. Las carcasas serán usadas para hacer 
+caldo blanco y una vez fr ío deberemos de conservarlo. Las pechugas se guardarán para un evento que 
+tendrá lugar 3 días después y los muslos y contramuslos se cocinar án a b aja temperatura.  
+ 
+Para todo ello, usaremos la técnica de extracción de aire o envasado al vacío, en la que la ausencia de 
+oxígeno facilitar á la conservación.  El fondo blanco de ave se envasará con atmosfera para evitar 
+derramar caldo de la bolsa en el proceso de vacío, los muslos y contramuslos los envasaremos con 
+aceite y especias dejándolos preparados para su cocción a baja temperatura cuando sea necesario y 
+las pechugas junto a las alas las envasaremos al máximo posible de vacío para conservarlas has ta su 
+uso en el día del evento.  
+ 
+Con todo lo anterior , Paco aprenderá las diferentes posibilidades que tiene el vacío como técnica de 
+conservación y como aplicarla dependiendo de las características del alimento.  
+ 
+ 
+1.1.5 Deshidratación  
+ 
+La deshidratación es un proceso de conservación por el cual se elimina la humedad del 
+producto mediante diferentes sistemas, reduciendo así la actividad microbiana en los 
+alimentos. Este resultado se puede conseguir mediante diferentes métodos:  
+ 
+• Secado al sol: productos como las uvas pasas que son secados por efectos del sol . 
+ 
+ 
+Pescados secado s al sol  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+
+ 
+ 
+15 • Secado por gases calientes: alimentos que son puestos al efecto de gases calientes que 
+provocan su deshidratación mediante maquinaria simple.  
+• Secado por contacto: este proceso se realiza por contacto directo del alimento 
+mediante paredes, rodillos o cintas que transmiten el calor y provocan su secado.  
+ 
+1.1.6 Liofilización  
+ 
+Procedimiento por el cual el alimento pasa por congelación, y a continua ción por sublimación, 
+es decir, paso directo de estado sólido a estado gaseoso. De esta manera manteniendo su 
+estructura y muchas de sus propiedades organolépticas. Este proceso pasa por diferentes 
+fases:  
+ 
+• Fase de congelación: el alimento es congelado y su  estado es completamente s ólido 
+estando a una temperatura negativa.  
+• Fase de sublimación: se elimina la mayor parte del agua.  
+• Fase de desorción: fase final en la que se elimina el agua restante mediante una 
+vaporización de esta, aplicando temperaturas suave s. 
+Este método mantiene muy bien las propiedades del alimento, forma, aroma, sabor, etc., pero 
+resulta un método con costes muy elevados que en muchos casos no es rentable su uso.  
+ 
+VÍDEO DE INTERÉS  
+ 
+En este v ídeo se puede conocer mejor el proceso de liofilización , recibiendo una explica ción  de todo 
+el proceso usando diferentes alimentos como ejemplo:  
+ 
+ 
+ 
+ 
+1.1.7 Deshidratación osmótica  
+ 
+Es un método muy utilizado en frutas y verduras frescas, las cuales se sumergen en soluciones 
+azucar adas o salinas, pasando al interior de este por osmosis , alargando de forma considerable 
+la vida útil de estos. Un ejemplo de ello son las frutas y hortalizas que posteriormente son 
+secadas . 
+
+ 
+ 
+16  
+1.2 Métodos químicos de conservación  
+ 
+Este grupo hace referencia a aquellos métodos que utilizan otras sustancias en los alimentos 
+modificándolos o provocando reacciones químicas para su conservación, como , por ejemplo , la 
+modificación del pH, entre otras opciones.  
+ 
+1.2.1 En medios líquidos  
+ 
+El alimento se cu bre con líquidos que favorecen su conservación retrasando la reproducción de 
+microrganismos que puedan deterior el producto. A continuación, mostramos aquellos más 
+utilizados.  
+ 
+• Encurtido  
+Este método es utilizado mayormente para la elaboración de hortalizas  como pepinos, 
+cebollas, entre otras. Para ello utiliza vinagre como elemento de conservación que elevando su 
+grado de acidez ayuda al mantenimiento de la elaboración.  
+ 
+ 
+Encurtidos  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+
+ 
+ 
+17 ENLACE DE INTERÉS  
+ 
+A través de este  enlace podrás conocer más en profundidad los encurtidos, qu é son y c ómo se 
+elaboran algunos de ellos . 
+ 
+ 
+ 
+ 
+• Adobo  
+Esta técnica más que conservar ayuda a alargar la vida útil del alimento, aportando un sabor 
+característico del vinagre empleado en la elaboración. Se realiza por inmersión del alimento en 
+el adobo con un nivel de espesor variante, que suele ser más líquid o para los pescados y más 
+espeso para las carnes.  
+ 
+Tras la adición del adobo al alimento este debe de conservarse en cámara frigorífica.  
+ 
+ 
+Adobo  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+
+ 
+ 
+18 PARA SABER MÁS  
+ 
+El adobo en origen se utilizaba con fines de  conserva ción  por su alto contenido en elementos ácidos 
+que variaban el pH de la elaboración, pero hoy en día  se elaboran recetas de infinidad de tipos de 
+adobos, tanto para carnes como pescados, cuya finalidad e s la conseguir ciertos sabores, más que la 
+de conservar, llegando a encontrar verdaderos referentes en la gastronomía de algunas zonas. El 
+cazón en adobo, variedad de fritura típica de la zona de Cádiz, es un ejemplo de ello.  
+ 
+ 
+• Marinada  
+Es un líquido que suele usarse para ablandar ciertos alimentos aportándoles el sabor de las 
+verduras, hortalizas y líquidos que se emplean en la marinada. En esta técnica suele utilizarse 
+aceite y líquidos como vinagres, vinos o cítricos que por su acidez ayudan a la conservación. 
+Toda esta mezcla por el efecto de la osmosis penetra en el alimento provocando los cambios 
+esperados en el proceso.  
+ 
+• Escabeche  
+Es un caldo elaborado previamente formado por verduras, aceite, vinagre y vino, que ayuda a 
+la conser vación del alimento que introducimos en su interior. Una vez introducido le damos un 
+tratamiento de cocinado para que el caldo penetre en el interior del alimento, acompañado 
+posteriormente por refrigeración , aumentando así su tiempo de vida.  
+ 
+ 
+Escabeches  
+Fuente: https://pixabay.com/es/?utm_source=link -
+attribution&amp;utm_medium=referral&amp;utm_campaign=image&amp;utm_con tent=3712506  
+ 
+
+ 
+ 
+19 EJEMPLO PRÁCTICO  
+ 
+Andrés  trabaja en un restaurante en el cual se han descongelado más codornices de las previstas para 
+un evento, así pues, el jefe de cocina le encomienda que elabore algún plato antes de que se echen a 
+perder y que se pueda vender como sugerencia.  
+ 
+Tras varias v ueltas , Andrés  decide realizarlas en escabeche, ya que es un método de cocción y 
+conservación, que tiene mucha aceptación entre los clientes de la zona.  
+ 
+De esta manera se ha conseguido un método de conservación que ayudar á en el mantenimiento de 
+las codornices y una el aboración muy conocida con mucha aceptación.  
+ 
+1.2.2 En medios secos  
+ 
+Mediante estos métodos se busca la deshidratación del producto en mayor o menor medida, 
+evitando así toda la humedad posible en el producto, ya que es la que favorece la 
+reproducción de  microorganismos y acelera la descomposición del alimento . 
+ 
+• Salazón  
+Método mediante el cual se añade sal al alimento reduciendo su humedad y, por tanto, el 
+crecimiento de microorganismos. Generalmente , se utiliza la salmuera seca con la que 
+cubrimos el al imento de sal, pudiéndose añadir especias u otros elementos aromáticos. 
+También se utiliza la salmuera liquida la cual se consigue mediante un baño de agua salada  que 
+actúa por osmosis,  suele emplear se en carnes, pescados y verduras.  
+ 
+
+ 
+ 
+20  
+Salazón  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+Además, es posible la combinación de ambos medios consiguiendo una penetración mayor de 
+la salmuera en el producto.  El proceso de salazón se produce por osmosis, es decir la salmuera  
+se va introduciendo en el alimento y este va expulsando el líquido de su interior provocando su 
+deshidratación . 
+ 
+VÍDEO DE INTERÉS  
+ 
+En el vídeo se muestra en profundidad la elaboración de uno de los productos insignias de nuestra 
+gastronomía nacional:  
+ 
+ 
+ 
+ 
+• Ahumado  
+Para esta técnica de conservación empleamos el humo de la combustión de virutas de madera, 
+ya sean de roble, haya u olivo  con bajos niveles de resina. Este humo tiene una serie de 
+componentes que favorecen la conservación y que a mayor penetración en el alimento mayor 
+poder de acción, al mismo tiempo que aporta mayor intensidad al sabor a humo en el 
+producto . 
+
+ 
+ 
+21  
+Existen dos tipos de ahumados que se diferencia según la temperatura empleada:  
+ 
+- Ahumado en frío: proceso que no debe de superar los 30  °C cuyo tiempo de  
+proceso va en función del alimento.  
+- Ahumado en caliente: proceso a emplear se encuentra entre los 60  °C y los 75  °C 
+cuyo tiempo de proceso depende del alimento a ahumar.  
+ 
+ 
+Ahumado  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+1.2.3 Mediante aditivos  
+ 
+Hoy en día  en la industria alimentaria se utilizan una serie de aditivos regulados por la Unión 
+Europea que permiten mantener en buen estado los alimento s durante más tiempo. Estos 
+aditivos tienen unos códigos de reconocimiento y que van precedidos por la letra E, seguidos 
+por el numero asignado a esa sustancia. A continuación, vamos a ver los conservantes y 
+antioxidantes:  
+ 
+• Conservantes (E2…): son sustancias que se aña den a los alimentos para evitar 
+alteraciones biológicas de estos, como la fermentación o putrefacción.  
+ 
+• Antioxidantes (E3…, E5…): son sustancias que se añaden a los productos para impedir 
+o retrasar la oxidación de estos. Estas oxidaciones suelen estar pr ovocadas por el aire, 
+la luz, etc.  
+ 
+ 
+
+ 
+ 
+22 2. EL VAC ÍO COMO M ÉTODO DE CONSERVACI ÓN. 
+TÉCNICA Y TIPOS  
+ 
+Al termino de  tu jornada laboral debes de envasar los productos obtenidos en la mice en place. 
+Dispones de productos con diferentes características entre ellos s ólidos semisólidos, otros 
+delicados y algún líquido. Investiga de qué formas debes de envasar estos productos.  
+ 
+El jefe de cocina este te explica qué debes de usar la envasadora al vacío teniendo en cuenta los 
+diferentes programas de envasado en función d e las características de los productos, así como 
+el porcentaje de envasado y el porcentaje de sellado.  
+ 
+En este apartado vamos a estudiar los diferentes métodos por los cuales se modifica la 
+atmosfera en la que se encuentra un alimento dentro un envase her mético, la cual se modifica 
+según las características del género.  
+ 
+2.1 Envasado al vacío  
+ 
+El vacío es un modo de conservación de alimentos pr áctico y sencillo, que requiere de una 
+maquinaria y unos envases específicos. Este método extrae el aire que se encuentra en el 
+envase del alimento, cuyo nivel de extracción de oxígeno puede llegar hasta el 99%, 
+reduciendo así la velocidad de reproducción d e microorganismos como las bacterias. Los 
+alimentos con los que se utiliza este método deben de ir acompañados de otr as técnicas  para 
+su conservación, como es la refrigeración.  
+ 
+ 
+Envasado al vacío  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+
+ 
+ 
+23 Los envases que generalmente se utilizan son las bolsas de vacío, las cuales se adaptan a la 
+forman del alimento cuando se extrae el aire que se encuentra en el interior. Estas bolsas 
+suelen variar en el g rosor de sus paredes dependiendo de la función que se le quieran dar, ya 
+que, si se utilizan para cocción a baja temperatura deben de ser más gruesas que si se utilizan 
+solo para envasar y conservar. Además de los envases específicos este método requiere d e una 
+maquinaria que realice la extracción de aire de la bolsa, cuyo coste  generalmente suele oscilar 
+según tamaño y calidad.  
+ 
+Este método se suele utilizar tanto en restauración como en la industria alimentaria, tanto 
+para cocinar a baja temperatura  como para  osmotizar alimentos en baños azucarados o 
+salinos, entre otras posibilidades.  
+ 
+ 
+Envasadora  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+Una posibilidad que tiene este método y de la que dispone normalmente la maquinaria usada, 
+es la regulación del porcentaje de extracción del aire, pudiéndose sustituir por otros gases 
+inertes, evitando así la deformación de alimentos delicados . 
+  
+
+ 
+ 
+24 PARA SABER MÁS  
+ 
+Aunque este tema trata principalmente los métodos de conservación y este apartado el envasado al 
+vacío, debemos de decir que una posibilidad del envasado al vacío es la cocción a baja temperatura o 
+cocción sous -vide, ya que este tipo de envasado es el primer paso y fundamental antes de realizar la 
+cocción, usando los mismos elementos y maquinaria. La cocción a baja temperatura ha creado un 
+campo de estudio y perfección sobre la cocción de los alimentos, en el cual se cuida al detalle 
+aquellos parámetros  para conseguir un producto con propiedades organolépticas casi inmejorables.  
+A continuación, hay un enlace con información muy interesante sobre esta técnica de cocción:  
+ 
+ 
+ 
+ 
+ 
+VÍDEO DE INTERÉS  
+ 
+En este vídeo se puede  conocer la manera en la que se realiza el envasado al vacío y qu é productos 
+son los menos indicados para esta técnica de conservación : 
+ 
+ 
+ 
+ 
+2.2 Envasado en atmosfera modificada  
+ 
+Hablamos de envasado en atmosfera modificada cuando un alimento e s conservado en un 
+recipiente hermético o bolsa de vacío, y el aire que hay en su interior ha sido sustituido 
+completa o parcialmente por otro gas o mezcla de ellos. El envasado en atmosfera modificada 
+se suele usar en aquellos productos que por su naturale za no son aptos para un vacío 
+completo, ya que se deforman o deterioran. Este método debe usarse acompañado de 
+refrigeración en cámaras frigoríficas.  
+ 
+
+ 
+ 
+25 EJEMPLO PRÁCTICO  
+ 
+Roberto debe de envasar diferentes alimentos como carrilleras  y frutas confitadas, los cuales se 
+deforman fácilmente cuando se les aporta el vacío. ¿De qué forma podría extraer el oxígeno de la 
+bolsa antes de sellarla sin perjudicar el alimento?  
+ 
+Para ello puede hacer uso de una envasadora, ya que muchas disponen de un sistema de envasado 
+en atmosfera modificada, con el que  inyectan un gas inerte que desplaza al oxígeno, pudiendo así 
+mantener la forma del alimento dentro de la bolsa, la cual si se extrajese todo el aire se vería 
+deformada por la presión de las paredes plásticas . 
+ 
+ 
+Este proceso tiene varias ventajas , como es la minimización d el uso de otras sustancias 
+conservantes u otros aditivos, no dejando residuos en el producto. También alarga la vida út il 
+del alimento en comparación a la atmosfera normal y reduc e la merma por peso. En 
+contrapartida debemos de decir que requiere de una mayor inversión por el uso de maquinaria 
+y envases, aspecto que hoy perjudica seriamente el medio ambiente por el uso de materiales 
+plásticos para su fabricación.  
+ 
+2.3 Envasado en atmosfera controlada  
+ 
+Este sistema de envasado es generalmente utilizado en la industria de frutas y verduras, las 
+cuales son recogidas en un punto temprano de maduración y que se conservan en envases en 
+los cuales se introduce nitrógeno, completamente o bien mezclado con dióxi do de carbono, 
+llevando los niveles de oxígeno a mínimos, retardando así el proceso de maduración del 
+producto. Estos niveles de oxígeno irán aumentando por el proceso de respiración del 
+producto.  
+ 
+Este método es muy utilizado en la industria de frutas y v erduras ya que alarga su maduración 
+consiguiendo un producto más duradero en condiciones óptimas de consumo.  
+ 
+ 
+Envasado de frutas  
+Fuente : https://unsplash.com/@wanderfleur?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText  
+
+ 
+ 
+26  
+Dependiendo del tipo de producto a envasar la mezcla de gases y la proporción de estos 
+variar á según las características del género. Este método de conservación y envasado 
+requieren del uso de unos materiales, maquinaria y gases, que encarecen su uso, pero que a 
+pesar de ellos reúnen una seri e de ventajas similares al envasado en atmosfera modificada que 
+hacen rentable su uso, s umándole aún mayor  calidad de mantenimiento del producto que el 
+método anterior.  
+ 
+3. EQUIPOS, RECIPIENTES Y ENVASES ASOCIADOS A 
+CADA M ÉTODO  
+ 
+En la preparación del día de hoy debes de cocinar y esterilizar solomillos de cerdo a baja 
+temperatura. En este cas o el material a usar no es simplemente para conservar , también 
+debemos de tener en cuenta que el alimento posteriormente será cocinado. Para ello, le 
+preguntas a tu jefe de cocina qu é bolsas de vacío son usadas en la cocción y cuáles de 
+envasado simple, ya que son más gruesas y el tiempo de sellado es superio r. 
+ 
+Para desarrollar un correcto método de conservación, en muchos casos, se necesita de 
+material específico. Así como maquinaria, envases o recipientes que deben reunir unas 
+características específicas de calidad y seguridad alimentaria para su uso . 
+ 
+3.1 Equipos de envasado  
+ 
+Según el tipo de envasado que se requiera en el mercado se dispone de diferente maquinaria 
+para ello. A continuación, se exponen las más utilizadas para el uso alimentario . 
+ 
+• Envasadora de vacío : es una máquina que dispone de un mecanismo que extrae el 
+99% del aire del interior de un envase, sellando el borde y manteniendo el producto al 
+vacío.  Otra opción que nos permite esta herramienta es la inyección de diferentes 
+gases inertes, evitando así el aplastamiento del producto . 
+ 
+ 
+ 
+27  
+Envasadora  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+• Termoselladora : es una máquina que se utiliza para  sellar envases termoplásticos 
+mediante el uso del calor y la presión.  El material del envase a sellar dependerá de 
+diferentes criterios, pero debe de ser apto para el termosellado.  
+ 
+ 
+Termoselladora  
+Fuente:  http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+3.2 Recip ientes y envases  
+ 
+En función del alimento a envasar se pueden utilizar diferentes tipos  de envases , variando su  
+material y forma. El material variar á dependiendo de las características del alimento a envasar 
+ya que unos son más indicados que otros por las cualidades de los materiales.  
+ 
+
+ 
+ 
+28 • Plástico : es un material relativamente barato de producir y muy válido para adaptarse 
+a infinidad de formas, siendo apto para el uso alimentari o, posiblemente es el más 
+usado. En la actualidad , el uso de este material está teniendo cada vez más limitación 
+por su repercusión en el medio ambiente y por nuevas normativas a lo que seguridad 
+alimentaria se refiere.  
+ 
+Este material es usado en diferentes etapas, desde el envasado inicial individual, hasta 
+el empaquetado final. Diferentes ejemplos de ello pueden ser los congelados, las 
+botellas de refrescos, las bandejas de frescos, los productos envasados al vacío, con 
+atmosfera modificada, etc.  
+ 
+ 
+Recipientes de plástico  
+Fuente: https://unsplash.com/@katetrifo?utm_source=unsplash&utm_medium=referral&utm_conte nt=creditCopyText  
+ 
+• Cartón : se trata de un material ligero y resistente, reciclable y que cada vez  se está 
+utilizando más . Su principal inconveniente es la prohibición de ser reutilizados, ya que 
+es un material poroso que facilita la acumulación de microorganismos y no es lavable. 
+Es de fácil producción y se pueden realizar inf inidad de formatos dependiendo de la 
+finalidad de este.  
+ 
+Este material se suele usar en envases de comida para llevar, bandejas para frutas y 
+verduras, etc.  
+ 
+
+ 
+ 
+29  
+Recipiente de cartón  
+Fuente: https://unsplash.com/@lukasbee?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText  
+ 
+• Metal : se suele utilizar en la fabricación de envases para conservas y gracias a su 
+opacidad evitan el contacto del alimento con la luz. Este material es más resistente 
+que los anteriores consiguien do una mejor protección ante posibles golpes. Ejemplos 
+de ello serían las latas de refrescos, conservas de pescado, verduras, pates, etc.  
+ 
+ 
+Envase de metal  
+Fuente:  https://unsplash.com/@callemac?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText  
+  
+
+ 
+ 
+30 NOTA DE INTERÉS  
+ 
+En el siglo XVIII Nicolas Appert invent ó las conservas, un alimento que se introducía dentro de un 
+bote de cristal, cerrado herméticamente y hervido para eliminar los microrganismos perjudiciales 
+para la salud, alargando la vida del alimento de su interior. Este producto tuvo un gran beneficio 
+entre las tropas de Napoleón, ya que se podía disponer de alimento durante más tiempo, 
+conservando su sabor en mejores condiciones.  
+ 
+ 
+• Vidrio: los envases de vidrio son muy higiénicos ya que no se oxidan y son 
+impermeables, no alteran el sabor, ni el olor de los alimentos envasados. Se presenta 
+en forma de botella  o tarro y el tipo de cierre puede variar, desde un tapón de corcho, 
+de rosca a tapadera hermética de vidrio o metal. Resiste altas temperaturas y es 
+reutilizable, además de ser reciclable. Ti ene un coste algo mayor que lo anteriores y en 
+muchos casos es sustituido por plástico. Es un material muy empleado para diferentes 
+tipos de conservas.  
+ 
+ 
+Envase de vidrio  
+Fuente: https://unsplash.com/@robertina?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText  
+ 
+ 
+
+ 
+ 
+31 EJEMPLO PRÁCTICO  
+ 
+Eugenio ha realizado diferentes compotas de frutas para aprovechar los excedentes que se 
+encontraban en la cámara y que podían haberse deteriorado si no los hubiese utilizado. Tras su 
+elaboración debe de introducir las compotas en botes de cristal y e sterizarlos para asegurar su 
+conservación en mejores condiciones y durante más tiempo. ¿Cuál es el método que debe de usar?  
+ 
+Para ello Eugenio debe de cerrar los botes con tapaderas herméticas, y tras ello, introducir estos en 
+agua hirviendo durante unos minuto s. Así, se eliminarán los microorganismos que se encuentren en 
+su interior manteniendo el producto seguro durante un largo periodo de tiempo.  
+ 
+ 
+• Madera: Aunque no es un material muy utilizado en formatos pequeños, si es cierto 
+que está muy extendido y tiene mucha tradición en la industria del vino, cerveza y 
+algunos licores.  
+ 
+ 
+Bota de madera  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+  
+
+ 
+ 
+32 COMPRUEBA LO QUE SABES  
+ 
+En muchas ocasiones cuando vamos al supermercado vemos que un formato muy habitual para 
+envasar aceite es en lata. ¿Sabrías decir por qué motivo se utiliza el metal para este alimento? 
+Comenta tu respuesta en el foro de la unidad  
+ 
+ 
+4. PROCEDIMIENTOS Y EJECUCI ÓN DE T ÉCNICAS DE 
+ENVASADO Y CONSERVACI ÓN 
+ 
+Revisando las cámaras frigoríficas te percatas que se encuentran varios cortes de cerdo ibérico, 
+el cual en principio no será empleado en ninguna elaboración de las previstas para los eventos 
+programados. Por ello, para evitar su pérdida o deterioro debes de aplicar alguna técnica que 
+alargue su vida útil.  
+ 
+Los avances tecnológicos y los diferentes estudios que se han hecho para conocer las 
+propiedades de los alimentos han permitido desarrollar una gran variedad de métodos de 
+conservación aplicándolos en f unción de las necesidades de estos.  
+ 
+A continuación, vamos a estudiar los diferentes tipos de géneros con los que vamos a trabajar 
+mayormente, desarrollando los diferentes métodos de conservación y envasado que se suelen 
+utilizar con cada uno de ellos para  preservar lo mejor posible sus propiedades organolépticas, 
+tratando sus diferentes fases y puntos clave durante su desarrollo.  
+ 
+4.1 Conservación de hortalizas  
+ 
+Para conservar las hortalizas debemos de mantener el máximo tiempo posible el grado óptimo 
+de frescor y calidad, procurando minimizar los procesos de alteración en los productos. 
+Durante la fase de conservación las hortalizas sufren un proceso de descompos ición y 
+deterioro de la calidad del producto. Esto se debe en gran medida al alto nivel de agua en su 
+composición, razón por lo que la mayoría de ellas no admiten la congelación. El método de 
+conservación que se elija debe de garantizar el aspecto higiénic o y de seguridad alimentaria. 
+Por ello , según las características de cada tipo de hortalizas se requ erirá  de unas circunstancias 
+de conservación especiales:  
+ 
+• Hoja: no se pueden conservar por mucho tiempo y siempre deben estar refrigeradas. 
+Se deben de reti rar las hojas externas que son las primeras en deteriorarse, y evitar un 
+
+ 
+ 
+33 lavado con mucho tiempo anterior al consumo, ya que el agua la deterio rará con 
+mayor velocidad. Su temperatura ideal de conservación es entre 8  y 12 °C. 
+ 
+ 
+Lechuga  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+• Bulbo: pueden almacenarse durante un mayor tiempo sin requerir de condiciones de 
+refrigeración, aunque si el tiempo es excesivo pueden llegar a germinar. Deben de 
+conservarse evitando la luz, en zonas con  poca humedad y con buena ventilación. Una 
+vez pelados deben de conservarse en refrigeración.  
+ 
+ 
+Cebollas  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+• Raíz: se deben de conservar en refrigeración a entre 6 y 8  °C, retirando las hojas ya que  
+por ese elemento evapora  el agua y se secan con mayor velocidad.  
+ 
+
+ 
+ 
+34  
+Zanahorias  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+• Tallo: producto que debe conservarse en refrigeración a entre 6 y 8  °C y tiene una vida 
+útil relativamente corta si la comparamos con otras hortalizas. Es aconsejable utilizar 
+un papel húmedo que ayude a mantener su humedad . 
+ 
+ 
+Apio  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+• Tubérculos: no requieren de refrigeración para su conservación, aunque si una zona 
+con buena ventilación, poca humedad y poca luz. Si se almacenan durante mucho 
+tiempo pueden germinar. Una vez pelados se oxidan rápidamente por lo que deben 
+conservarse sumergidos en agua y en refrigeración.  
+ 
+
+ 
+ 
+35  
+Patatas  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+• Frutos: tienen una vida útil corta y deben de conservarse en refrigeración con 
+temperaturas de entre 6 y 8  °C. Las cámaras deben de evitar un exceso de humedad 
+para no acelerar su deterioro.  
+ 
+ 
+Tomates  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+• Semillas: esta hortaliza permite la congelación manteniendo la calidad , su 
+conservación se realiza en refrigeración  que puede ser de varios días, aumentado este 
+tiempo si se mantiene dentro de su vaina.  
+ 
+
+ 
+ 
+36  
+Guisantes  
+Fuente: https://unsplash.com/@jean_mi_g?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText  
+ 
+• Inflor escencia: se deben de mantener en refrigeración a entre 6  y 8 °C y evita ndo 
+pelarlas antes de su uso ya que se oxidan rápidamente. Una vez cocidas aguantan la 
+congelación . 
+ 
+ 
+Alcachofa  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+4.2 Conservación de las setas  
+ 
+Las setas son un género que se degenera con mucha rapidez por su alto contenido en agua, 
+por este motivo deben de consumir se con rapidez si las adquirimos frescas. El mejor método 
+es conservarlas en refrigeración cubriéndolas con un papel húmedo. También se pueden 
+congelar, aunque el resultado tras su descongelación no será el mejor, ya que suelen perder 
+muchos líquidos y cualidades organolépticas.  
+ 
+
+ 
+ 
+37  
+Setas y Champiñones  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+También pueden encontrarse en conserva enlatadas y deshidratadas o liofilizadas, no 
+requiriendo de refrigeración en este formato . 
+ 
+4.3 Conservación de las frutas  
+ 
+Los métodos de conser vación de la fruta son muy similares a  los de las hortalizas, pero con una 
+característica muy especial, el proceso de maduración. Debido a esto , el momento de 
+recolección y el tiempo de conservación se verá muy condicionado.  
+ 
+• Frutas climatéricas: son aque llas frutas que sig uen madurando una vez han sido 
+recolectad as. Ejemplo  de ello son las manzanas, plátanos, peras, etc.  
+ 
+• Frutas no climatéricas: son aquellas que solo maduran en la planta, debiéndose 
+recolectar en su punto óptimo de maduración. Ejemplo de ello son las naranjas, las 
+fresa, las uvas, etc.  
+ 
+
+ 
+ 
+38  
+Manzana  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+En general , las frutas tienen poco tiempo de conservación por lo que  se debe  evitar 
+mantenerlas durante un largo periodo en nuestros refrigeradores, a excepción de algunos 
+tipos como las manzanas que si se mantienen durante más tiempo.  
+ 
+La temperatura de conservación es de entre 4 y 6  °C, evitando mezclar los diferentes tipos de 
+frutas, ya que la fruta madura acelera este proceso en las más verdes.  
+ 
+EJEMPLO PRÁCTICO  
+ 
+Paco está trabajando en un hotel y el jefe de cocina  le encomienda cubrir el puesto de jefe de partida 
+del cuarto frío, ya que el trabajador que cubre ese puesto ha empezado sus vacaciones hoy. Cu ando 
+Paco empieza a revisar la partida aprecia que hay una cantidad importante de fruta que se va a poner 
+en mal  estado en pocos días y el volumen de trabajo que hay no cubrirá ese consumo.  
+ 
+Paco debe de ingeniar la manera de conservar y poder aprovechar esa fruta durante el máximo  
+tiempo  posible . Por ello , Paco decide hacer algunas variedades en almíbar como el mel ocotón, otras 
+como las manzanas decide deshidratarlas y hacer crujientes con ellas, y con el resto elabora 
+compotas y mermeladas.  
+ 
+De esta forma , Paco ha conseguido conservar la fruta, mediante procesos de deshidratación o 
+añadiendo azúcar usándolo como el emento conservante, aprovechando y dando un futuro uso a la 
+materia prima que se estaba deteriorando.  
+ 
+ 
+
+ 
+ 
+39 ARTÍCULO DE INTERÉS  
+ 
+En el blog de Juvasa  podrás conocer las propiedades del azúcar como conservante natural, además de 
+aprender algunas recetas sobre elaboraciones básicas de conservación usando este elemento:  
+ 
+ 
+ 
+ 
+4.4 Conservación de las carnes  
+ 
+La finalidad de la conservación de la carne es el mantenimiento de la vida útil y del grado 
+máximo de calidad durante este proceso, tanto en seguridad alimentaria como en cualidades 
+organolépticas del producto. Los procesos de conservación se pueden dividi r en dos grupos 
+principales : bactericidas y bacteriostáticos.  
+ 
+ENLACE DE INTERÉS  
+ 
+Conoce  en profundidad la maduración de la carne, sus etapas , beneficios y lo que aporta al producto 
+tras este proceso , a través de este enlace : 
+ 
+ 
+ 
+ 
+• Bactericidas: son aquellos métodos de conservación que eliminan microrganismos, 
+como puede ser la esterilización.  
+• Bacteriostáticos: son aquellos métodos de conservación que reducen o evitan el 
+crecimiento de microorganismos como, por ejemplo, la refrigerac ión o congelación.  
+ 
+
+ 
+ 
+40 A continuación, vamos a estudiar aquellos métodos que se usan mayormente en la 
+conservación de la carne:  
+ 
+• Refrigeración o mantenimiento por frío: mediante el uso de bajas temperaturas se 
+intenta reducir al máximo el crecimiento de microorganismos que se encuentran en la 
+carne. La humedad que hay en el entorno del alimento es un elemento que se debe 
+controlar, ya que cuanto más haya , mayor facilidad d e reproducción de 
+microrganismos habrá, y en el caso contrario se puede provocar un resecamiento del 
+género. Las temperaturas más recomendadas son de entre 0  °C a 3 °C. 
+ 
+• Congelación: este método usa generalmente temperaturas negativas de -15 °C a -18 
+°C, ya que en estas circunstancias el desarrollo de microrganismos y la actividad 
+enzimática se detienen, pudiendo llegar a conservarse la carne durante varios meses 
+en circunstancias idóneas. La congelación de la carne va asociada a la formación de 
+cristales d e agua, que en caso de no realizarse correctamente pueden llegar a 
+deteriorar la calidad de la carne y hacer que pierda muchos líquidos en la 
+descongelación entre otras propiedades como nutrientes. Por ello lo más indicado es 
+ultracongelar la carne y usar las temperaturas antes mencionadas para el 
+mantenimiento del producto una vez congelado . 
+ 
+ 
+• Ultracongelación: este método usa temperaturas de -30 °C hasta -50 °C y garantiza una 
+formación de cristales mucho menores que en la congelación, mantenido así en 
+mejores condiciones la calidad del producto tras su descongelación.  
+ 
+ 
+• Pasteurización : método muy usado tras la elaboración de semiconservas que usa 
+temperaturas inferiores a 90  °C, garantizando la eliminación de la mayoría de 
+microrganismo perjudícales para la salud en el interior del envase.  
+ 
+ 
+• Esterilización: este método es mayormente usado en la elaboración de conservas, 
+como son las latas, usando temperaturas superiores a los 100  °C (entre 115  °C y 127  °C 
+aprox.), asegurando así con mayor efectividad la eliminación de microrganismos o 
+patógenos perjudiciales para la salud.  
+ 
+ 
+ 
+ 
+ 
+ 
+41 NOTA DE INTERÉS  
+ 
+Cuando hablamos de pasteurización o esterilización debemos tener en cuenta que la temperatura 
+que usemos debe d e llegar a todas las partes del producto o elaboración, ya que,  de lo contrario , solo 
+eliminaremos parte de las bacterias perjudiciales y no conseguiremos un alimento seguro para la 
+salud. Es muy importante valorar el grosor del producto y el tiempo necesa rio para que el calor 
+penetre en su interior.  
+ 
+ 
+• Envasado al vacío o en atmosfera modificada: extrayendo el oxígeno del interior del 
+envase evitamos el crecimiento de aquellos microrganismos que necesiten de este 
+elemento para su reproducción. Otra forma de conservación e s modificando la 
+atmosfera en la se encuentra el género mediante el uso de gases inertes que 
+sustituyan al oxigeno consiguiendo el mismo resultado que en el vacío sin llegar a 
+deformar el producto por efecto de la bolsa de vacío.  
+ 
+ 
+Carne envasada  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+• Deshidratación: mediante diferentes métodos se extrae la mayor parte de humedad 
+que contenga el género. La cantidad final de humedad variar á en función del género y 
+del resultado que se quiera conseguir.  
+ 
+• Salazón: mediante la acción de la sal, la cual  se usa para cubrir el género , y mediante 
+osmosis , se extrae la humedad del interior del producto que las células necesitan para 
+sus procesos vitales. Se pueden usar diferentes tipos de salazones, secas, como por 
+
+ 
+ 
+42 ejemplo las usadas en la elaboración de jam ones, o salmueras, mayormente utilizadas 
+en la elaboración de fiambres.  
+ 
+ 
+ 
+Jamones en salazón  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+• Azucarado: es un proceso muy similar a la salazón, pero con la diferencia del uso de 
+azúcar, ya que esta al igual que la sal también reduce la cantidad de humedad del 
+interior del género.  
+ 
+• Ahumado: método en el que se usa humo de madera con poca resina, y en el cual la 
+acción bactericida del humo y el efecto deshidratador se consigue un producto con 
+mejor capacidad conservadora.  
+ 
+ 
+• Acidificación ( escabeche y encurtidos): mediante la acción de ácidos que añadimos al 
+producto, como puede ser el vinagre o vino, se consig ue reducir el desarrollo de los 
+microorganismos. Este método modifica el pH del alimento, dificultando así el 
+desarrollo de bacterias u otros microorganismos.  
+ 
+ 
+4.5 Conservación de los pescados y los mariscos  
+ 
+Los pescados y mariscos son los alimentos más perecederos en circunstancias normales, es 
+decir, si no aplicamos ningún método de conservación, se deterioran rápidamente. A 
+continuación, vamos a estudiar los principales métodos de conservación que se usan con este 
+tipo de alimento:  
+
+ 
+ 
+43  
+• Refrigera ción : para la conservación del pescado fresco se le debe de cubrir con hielo 
+en escamas, sin que este se llegue a congelar, siendo mantenido en cámaras 
+frigoríficas con temperaturas de 0  °C a 3 °C. El envase o caja donde se encuentre el 
+pescado debe tener unos o rificios que expulsen el agua acumulada por la 
+descongelación del hielo, o una rejilla en altura que lo separe de esta agua.  
+ 
+ 
+Pescado sobre escamas de hielo  
+Fuente: https://unsplash.com/@samsolutt?utm_source=unsplash&utm_medium=referral&utm_content=credi tCopyText  
+ 
+• Congelación: el pescado ha sido sometido a temperaturas de -18 °C, las cuales se 
+deben de mantener en todo el proceso hasta su descongelación y uso.  
+ 
+• Salazón: Es uno de los métodos más antiguos usados por el ser humano para la 
+conservación del pescado. Se utiliza en piezas limpias y evisceradas que en algunos 
+casos necesitan de hidratación para su uso para bajar los niveles de sal que darán un 
+sabor exc esivamente salado al alimento.  
+ 
+
+ 
+ 
+44  
+ 
+Bacalao en salazón  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+• Ahumado: normalmente se emplea este método tras su salado, que por la acción del 
+humo conseguimos un producto deshidratado parcialmente y con  un olor, color y 
+textura modificada. El salmón es un producto con el que se emplea habitualmente esta 
+técnica y muy popular, que debe de mantenerse en refrigeración hasta su consumo.  
+ 
+• Deshidratado: proceso mediante el cual se extrae humedad al pescado me diante 
+diferentes métodos como puede ser el secado al sol o en cámaras de aire caliente.  
+ 
+• Escabeche: este método se realiza por la acción combinada de la sal y los ácidos que le 
+aportan el vinagre y el vino a la elaboración. Por ello se modifica el pH del alimento 
+dificultando la reproducción de microrganismos.  
+ 
+ 
+4.6 Conservación de las legumbres  
+ 
+Las leg umbres suelen adquirirse secas y son alimentos poco perecederos que mantienen sus 
+propiedades durante un largo periodo de tiempo, pudiendo llegar a ser de 18 meses. Una vez 
+transcurrido este tiempo siguen siendo seguras para su consumo, pero van perdiendo calidad y 
+cualidades organolépticas, requiriendo una cocción más larga en su preparación.  
+ 
+Las legumbres deben de conservarse en lugar seco, fresco, con buena ventilación y alejadas de 
+la luz. Se debe de tener especial cuidado con la aparición de insectos, por lo que se deberán de 
+mantener en envases cerrados. Otra forma de conservación es cocer las y mantenerlas en 
+refrigeración o congelarlas durante varios meses. También se pueden adquirir en conserva, no 
+requiriendo de refrigeración para su mantenimiento.  
+ 
+
+ 
+ 
+45  
+Sacos de legumbres  
+Fuente: https://unsplash.com/@v2osk?utm_source=unsplash&utm_medium= referral&utm_content=creditCopyText  
+PARA SABER MÁS  
+ 
+Hoy disponemos de una gran variedad de legumbres, cada una de ellas con diferentes características 
+y cualidades. Mediante el siguiente enlace podrás disponer de más información sobre una amplia 
+variedad:  
+ 
+ 
+ 
+ 
+4.7 Conservación de la pasta  
+ 
+La pasta la podemos encontrar en tres formatos diferentes, seca, fresca y cocida, y cada una de 
+ellas requieren de unas condiciones de conservación diferentes.  
+ 
+• Pasta seca: es un producto con una vida útil muy larga que no requiere de condiciones 
+de conse rvación muy especiales. Principalmente debe de almacenarse en lugar seco, 
+fresco, bien ventilado y con poca luz. Debemos de tener cuidado con las plagas de 
+insectos que puedan afectar al producto, debiéndose de guardar en envases cerrados . 
+
+ 
+ 
+46  
+ 
+Pasta seca  
+Fuente : https://unsplash.com/@heathergill?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText  
+ 
+• Pasta fresca: la pasta fresca debe de utilizarse en un corto periodo de tiempo desde su 
+producción, requiriendo de refrigeración y manteniénd ose durante varios días, aunque 
+si la elaboración es propia, lo más indicado es el uso en el mismo día. Si la pasta es 
+rellena tiende a ablandarse por la humedad del relleno, por lo que se puede congelar y 
+usar cuando sea necesario.  
+ 
+• Pasta cocida: una vez se ha cocido la pasta la podemos conservar durante un tiempo 
+no superior a tres días por motivos de seguridad alimentaria, aunque lo más indicado 
+es cocer lo necesario y usar en el momento. Una vez cocida si no se usa al instante, hay  
+que enfriarla y añadir le aceite para que no se pegue.  
+EJEMPLO PRÁCTICO  
+ 
+La elaboración de pasta fresca no es algo difícil, pero s í engorroso, ya que requiere de tiempo y 
+espacio para su producción, por lo que Carlos quiere saber de qué forma puede producir pasta fresca 
+y poder mantenerla en buenas condiciones durante un periodo prolongado y disponer de ella cuando 
+sea necesario. ¿Cuá l sería la mejor forma?  
+ 
+El ultracongelado con abatidor de temperatura es posiblemente la mejor forma, ya que congela con 
+gran rapidez y los cristales de agua son tan pequeños que no merma la calidad del producto. Así pues, 
+si se dispone de esta herramient a, sin duda podremos realizar diferentes elaboraciones, manteniendo 
+su calidad inicial y almacenán dolas  para su posterior uso.  
+ 
+
+ 
+ 
+47  
+4.8 Conservación del arroz  
+ 
+Dependiendo del tipo de arroz y su variedad, el tiempo de conservación puede variar. En 
+buenas condiciones puede llegar a durar hasta 18 y 24 meses, manteniéndolo en lugar fresco, 
+seco, con ventilación, sin humedad, lejos de posibles plagas de insectos y e n recipientes 
+cerrados.  
+ 
+Arroz  
+Fuente: https://unsplash.com/@lakelandimages?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText  
+ 
+ARTÍCULO DE INTERÉS  
+ 
+A continuación, se encuentra un enlace a un artículo sobre los gorgojos del arroz, un insecto que 
+puede aparecer si no se conserva en condiciones óptimas:  
+ 
+ 
+ 
+ 
+4.9 Conservación de los huevos  
+ 
+Los huevos deben de conservarse en un lugar fresco, seco y a una temperatura constante, por 
+ello el mejor lugar es en cámara frigorífica una vez sean recepcionados, a ser posible en la zona 
+menos fría. Deben de estar en una zona exclusiva para ellos y no mezclarse con otro tipo de 
+alimentos, p ara así evitar una posible contaminación cruzada.  
+
+ 
+ 
+48  
+Los cambios de temperatura no son recomendables porque se puede llegar a condensar 
+humedad en la cascara, siendo un peligro para la salud, ya que es ahí donde se encuentra la 
+salmonella.  
+ 
+Los huevos pueden conservarse durante al menos 3 semanas, aunque es recomendable 
+usarlos cuanto antes y almacenarlos el menor tiempo posible . Nunca se deben de lavar los 
+huevos antes de guardarlos, ya que así eliminamos la capa protectora del huevo, facilitando la 
+entrada de gérmenes u otros microrganismos al interior.  
+ 
+ 
+Huevos  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ENLACE DE INTERÉS  
+ 
+En este  enlace podrás conocer la normativa estatal que regula el etiquetado del huevo y el significado 
+de sus diferentes apartados:  
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+49 5. LA CADUCIDAD. CONCEPTO Y RELACIÓN CON EL 
+ENVASADO  
+ 
+Acabas de finalizar una elaboración en la que has empleado carne de ternera. Antes de meterl a 
+en la cámara frigorífica debes de colocarle su correspondiente etiqueta, y en ese momento te 
+surge la duda sobre  la fecha que debes de escribir, ya que la que aparece en el etiquetado 
+inicial de la carne es para dentro de 3 meses y será congelada.  
+ 
+Cualquier alimento tiene un tiempo de vida útil, ya sea por el mantenimiento de sus 
+propiedades organolépticas o por su seguridad alimentaria, además , en función de las 
+características de cada alimento, este se debe someter a un método d e conservación u otro. 
+Por ello , tras los estudios de duración de los alimentos y el desarrollo de microrganismos en su 
+interior, los alimentos deben ir etiquetados con una fecha de duración para su consumo, ya 
+sea por seguridad alimentaria o por el manten imiento de la calidad de sus propiedades.  
+ 
+5.1 Caducidad y vida útil de los alimentos  
+ 
+Todos los alimentos se alteran con mayor o menor rapidez dependiendo del tipo de alimento. 
+Estas alteraciones modifican las cualidades organolépticas, el valor nutricio nal y sus 
+propiedades sanitarias se deterioran llegando a ser un peligro para la salud.  
+ 
+EJEMPLO PRÁCTICO  
+ 
+María se dispone a elaborar unas alubias con almejas, pero cuando revisa el etiquetado del envase 
+observa que la fecha de consumo preferente ha pasado hace dos semanas. ¿Supondrán un peligro 
+sanitario si se consumen?  
+ 
+Las alubias se pueden consumir perfect amente, ya que la fecha a la que hace referencia el etiquetado 
+es la de consumo preferente, es decir, la cual a partir de ahí el alimento empieza a perder cualidades 
+organolépticas, pero no por ello suponen un peligro alimentario.   
+ 
+ 
+En el deterioro del alimento pueden aparecer diferentes elementos más o menos tóxicos para 
+las personas como bacterias, mohos, etc. En este apartado, veremos,  por un lado, estos 
+elementos, comprendiendo cómo funcionan, y por otro, la caducidad y su etiquetado.  
+ 
+
+ 
+ 
+50 5.1.1 Microrganismos que deterioran los alimentos  
+ 
+Los microrganismos que deterioran los alimentos son pequeños seres vivos que se alimentan y 
+producen desechos, multiplicándose con mayor o menor facilidad dependiendo de las 
+circunstancias de humedad y temperatu ra. Estos microorganismos pueden llegar a deteriorar 
+el alimento y ser un problema para la salud , dependiendo del tipo que sean:  
+ 
+• Bacterias: algunas como las que se utilizan para la elaboración del yogur son 
+inofensivas, sin embargo, otras como la salmonella, presentan un peligro para la salud.  
+ 
+• Mohos: estos microrganismos necesitan de mucha humedad y oxígeno para su 
+reproducción. Se pueden enc ontrar de diferentes tonos como azules, verdes, 
+blanquecinos, etc. y se encuentran con mayor facilidad sobre la superficie del 
+alimento. Algunos mohos son inoculados al alimento a propósito como puede ser el 
+caso de los quesos azules.  
+ 
+ 
+ 
+Manzana con moho  
+Fuente: http://recursostic.educacion.es/bancoimagenes/web/  
+ 
+• Levaduras: son organismos unicelulares que requieren de alimento y humedad para su 
+desarrollo. Proporcionan un entorno cálido y con oxígeno  y se desarrollan con rapidez 
+aportando alcohol o gas car bónico entre otros elementos. Estos microorganismos se 
+suelen utilizar en procesos de panadería para la fermentación de las masas o en la 
+elaboración de bebidas como la cerveza, aunque también pueden deteriorar el 
+alimento llegando a ser un riesgo para la salud.  
+ 
+
+ 
+ 
+51 • Virus: necesitan de otras células para reproducirse, por lo que no suelen reproducirse 
+en alimentos, pero s í pueden contaminar alimentos y transmitirse por elementos 
+como el agua.  
+ 
+ 
+5.1.2 Caducidad del alimento  
+ 
+La gran parte de los productos que se comercializan son perecederos , en función de las 
+características y elementos que se hayan usado para alargar su vida útil (conservantes, 
+envasado, etc.) tendrán una fecha de caducidad o periodo de tiempo en el que el alimento es 
+seguro y m antiene  la calidad , siempre que se conserve en los parámetros indicados para ello.  
+ 
+ 
+Etiqueta con fecha de caducidad  
+Fuente: Elaboración propia  
+ 
+Esta información sobre la duración de la vida útil del alimento debe de aparecer en el 
+etiquetado del producto, pudiendo encontrar en él la fecha de caducidad o fecha de consumo 
+preferente .  
+ 
+• Fecha de caducidad : hace referencia al periodo de tiempo en el q ue el alimento pasa 
+de ser seguro a ser un peligro para la salud de las personas si se ingiere tras esa fecha, 
+un ejemplo de ello pueden ser los lácteos entre otros. Una vez alcanzada la fecha de 
+caducidad no debemos de consumir el alimento ya que pasada e sa barrera temporal 
+su ingesta puede suponer un riesgo para nuestra salud.  
+ 
+• Fecha de consumo preferente : hace referencia a la calidad del producto y el tiempo 
+que el producto mantiene las propiedades organolépticas y nutricionales 
+recomendadas, como , por e jemplo , alimentos como legumbres, arroz, etc . Una vez 
+
+ 
+ 
+52 pasada la fecha de consumo preferente, el alimento no supone un peligro para la salud 
+de las personas, debiéndose de respetar las condiciones de conservación y envasado, 
+por lo que podemos consumirlo si n preocupación alguna.  
+ 
+RECUERDA  
+ 
+Ten presente la diferencia entre fecha de caducidad y fecha de consumo preferente, valorando las 
+consecuencias si se consumen estos alimentos una vez sobrepasados esas fechas.  
+ 
+ 
+• La fecha de caducidad secundaria  hace referencia a los alimentos que han sido 
+manipulados, elaborados, cocinados o  de los cuales se ha  abierto su envase. La 
+caducidad secundaria es el tiempo que suele darse a los alimentos que se emplean en 
+restauración una vez manipulados. El tiempo estimado para su consumo desde ese 
+momento es de tres días y debe de estar claramente reflejado en el etiquetado que 
+usemos para su información y trazabilidad en caso de ser necesario.  
+ 
+ 
+Etiquetado de producto  
+Fuente: Elaboración propia  
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+53 ENLA CE DE INTERÉS  
+ 
+En este enlace  dispones de información muy interesante sobre la fecha de caducidad secundaria. 
+Podrás conocer mejor la duración de aquellos alimentos una vez abiertos sus envases:  
+ 
+ 
+ 
+ 
+ 
+5.2 Relaci ón entre método de envasado , temperatura de 
+conservación del producto y c aducidad  
+ 
+Las condiciones de conservación  de los alimentos deben de aparecer en el etiquetado y serán 
+respetadas durante todo el periodo que se disponga de estos hasta su uso o manipulación. 
+Aquellos productos que requieran de congelación para su conservación deberán de 
+permanecer a una temperatu ra no superior de -18º C. hasta su uso o fecha de caducidad, 
+debiéndose de desechar aquellos alimentos o géneros que no se encuentren dentro de estos 
+parámetros.  
+ 
+Por otro lado, los alimentos que requieren de refrigeración también deberán de mantener las 
+condiciones de temperatura  y humedad requeridas por estos, teniendo en cuenta que algunos 
+alimentos envasados tienen un periodo de uso tras su apertura, generalment e especificado en 
+la etiqueta de su envase. Esta misma condición de uso por un determinado periodo de tiempo 
+tras la apertura del envase también es aplicada a muchos alimentos no perecederos que se 
+almacenan en economato a temperatura ambiente, como pueden  ser botes de conservas, 
+salsas, etc., los cuales deberán permanecer en refrigeración tras la apertura de su envase . 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+54 ENLACE DE INTERÉS  
+ 
+A través de este  enlace podrás conocer la normativa que se aplica al etiquetado de alimentos. Que 
+información de be de aparecer y como interpretarla son algunos de los aspectos que se detallan:  
+ 
+ 
+ 
+ 
+Se debe de tener muy en cuenta que una vez se elimine o modifique el sistema de envasado o 
+conservación al que han sido sometidos los diferentes alimentos, estos dispondrán de un 
+periodo determinado de uso, manteniéndose en condiciones de temperatura y tie mpo que 
+deberán de especificarse en su etiquetado .  
+ 
+  
+
+ 
+ 
+55 RESUMEN FINAL  
+ 
+La conservación de los diferentes géneros con los que trabajamos en cocina es un aspecto 
+fundamental, tanto en el campo de seguridad alimentaria, como en el campo económico o de 
+calidad del producto. Por todo ello debemos de entender que, si compramos un género de 
+primera calidad haciendo una inversión de producto, pero si no hacemos o sabemos realizar 
+una buena conservación de este producto, estamos haciendo una mala gestión de la cocina  y 
+un mal desempeño de nuestras funciones como jefe/a de cocina.  
+ 
+De ahí la importancia de estudiar los diferentes métodos de conservación que se utilizan 
+mayormente en la cocina o aquellos a los que han sido sometidos los productos que se 
+reciben, profund izando en algunos tan prácticos para nuestras elaboraciones como pueden ser 
+la pasteurización o uperización.  
+ 
+No podemos dejar atrás la importancia y versatilidad que tiene el envasado al vacío, pudiendo 
+ser usado como proceso en la cocción al vacío y form a de conservación posterior, 
+manteniendo muchas de sus propiedades organolépticas y otras incluso mejorándolas.  
+ 
+Además de la maquinaria que se emplea en los procesos de conservación hemos visto los 
+diferentes envases y materiales más usados para la conser vación de los alimentos, detallando 
+sus principales características.  
+ 
+Otro aspecto muy interesante son los diferentes microorganismos que afectan o deterioran la 
+calidad y seguridad alimentaria de las elaboraciones, como pueden ser los mohos o bacterias 
+entre otros microrganismos . 
+ 
+Un aspecto de gran importancia son aquellos apartados que deben de figurar en la etiqueta de 
+los alimentos, advirtiéndonos de la vida útil del género o qué periodo mantiene sus principales 
+propiedades organolépticas, mermando est as una vez pasada la fecha de consumo preferente.  
+ 

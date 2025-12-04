@@ -1,0 +1,1727 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+IDENTIFICACIÓN DE LOS 
+SISTEMAS DE GESTIÓN DE LA 
+CALIDAD  
+ 
+ 
+ 
+MÓDULO PROFESIONAL:  
+GESTIÓN DE LA CALIDAD Y DE LA SEGURIDAD E 
+HIGIENE ALIMENTARIA  
+ 
+ 
+  1 
+ 
+ 
+2 Índice  
+ 
+RESUMEN INTRODUCTORIO ................................ ................................ ................................ ..........  3 
+INTRODUCCIÓN  ................................ ................................ ................................ .............................  3 
+CASO INTRODUCTORIO  ................................ ................................ ................................ .................  4 
+1. INTRODUCCIÓN A LA CALIDAD  ................................ ................................ ................................ .. 4 
+1.1 De finición  ................................ ................................ ................................ ............................  5 
+1.2 Aproximación histórica ................................ ................................ ................................ ........  6 
+1.3 Nombres propios en materia de calidad  ................................ ................................ ...........  12 
+2. CARACTERÍSTICAS DE LA CALIDAD EN EL SECTOR SERVICIOS  ................................ .................  15 
+3. GESTIÓN DE LA CALIDAD  ................................ ................................ ................................ .........  22 
+3.1 Sistemas de calidad  ................................ ................................ ................................ ...........  32 
+3.2 La calidad total y los recursos humanos  ................................ ................................ ...........  34 
+3.2.1 Expectativas y percepciones del cliente  ................................ ................................ ..... 38 
+3.2.2 Determinación y fijación de objetivos  ................................ ................................ ........  39 
+3.2.3. Manuales de calidad  ................................ ................................ ................................ . 41 
+3.2.4 Acciones de difusión de la política de calidad en la empresa tanto al cliente externo 
+como al interno  ................................ ................................ ................................ ...................  44 
+RESUMEN FINAL  ................................ ................................ ................................ ..........................  46 
+ 
+  
+ 
+ 
+3 RESUMEN INTRODUCTORIO  
+ 
+En la presente unidad, aprenderemos qué es la gestión de la calidad, los pasos necesarios para 
+su diseño e implementación y, a su vez, conoceremos los conceptos y la etimología del término 
+calidad, a la vez que hacemos un recorrido histórico sobre la evolución de dicho concepto. Con 
+ello, adquiriremos habilidades para  la identificación de los sistemas de gestión de la calidad, sus 
+objetivos y los pasos para su diseño e implementación.   
+ 
+Veremos cómo c ada empresa dispone de unas particularidades que serán las que determinarán 
+el diseño del Plan de calidad, a través de la redacción de manuales y otra docu mentación 
+relacionada con el sistema de gestión de la calidad.  También desarrollaremos cómo identificar 
+las acciones de formación necesarias para el personal a cargo para implementar el sistema de 
+calidad determinado.  
+ 
+INTRODUCCIÓN  
+ 
+Cuando hablamos de cali dad nos referimos al conjunto de características de un producto que 
+satisfacen las necesidades de los clientes y, en consecuencia, hacen satisfactorio el producto o 
+servicio que prestamos.  En el ámbito de la restauración tiene especial importancia debido a  la 
+materia con la que tratamos : alimentarse es una necesidad básica, pero también un placer , y es 
+en esta segunda acepción como debemos enfocarlo en nuestro trabajo.  
+ 
+La calidad tiene una serie de características determinadas en el sector servicios , ya qu e 
+intervienen las subjetividades y los gustos particulares y el receptor de ello debe ser analizado 
+para que el objetivo de satisfacción se cumpla.  Para cada persona habrá un umbral de 
+satisfacción diferente, dependiendo de su morfología, idiosincrasia, cu ltura y tradiciones.  Visto 
+así parece imposible satisfacer a todos, pero será necesario encontrar unos parámetros de 
+calidad que satisfagan a la mayoría y que se basen en ese acercamiento al cliente.  
+ 
+Los sistemas de calidad son un conjunto de normas y acc iones enfocadas a alcanzar el objetivo 
+de satisfacción global del cliente y una de las herramientas que aprenderás en esta unidad para 
+conseguirlo son los manuales de calidad.  Estos manuales son normas específicas para cada 
+establecimiento, basadas en sus características y en el público al que van destinados.  
+ 
+Los contenidos que debe abordar son los de d eterminar las actividades afectadas por el sistema 
+de calidad, indicar las exclusiones y su justificación, incluir los procedimientos documentados 
+exponiend o cómo se llevarán a cabo y describir la interacción entre todos los procesos.  Estos 
+manuales son de vital importancia , puesto que serán la guía que nos determinarán en cada 
+momento de los procesos productivos, cuál va a ser nuestro protocolo de trabajo.  
+ 
+Al final de la unidad entenderemos que en nuestro futuro profesional será imprescindible 
+manejarnos con soltura en los conceptos de calidad y puesta en servicio de este si  esperamos 
+ 
+ 
+4 hacer de nuestro trabajo un camino agradable y lleno de éxitos para nosot ros y para aquellos a 
+los que vaya dirigido.  
+ 
+CASO INTRODUCTORIO  
+ 
+Desde hace algunos meses trabajas en la cocina de un famoso hotel de la ciudad, en el puesto 
+de jefe primero. Tus tareas son muy variadas, ya que no solo te encargas de los aspectos 
+relacionados directamente con el servicio al cliente, como elaborar el menú y realizar 
+modificaciones en el mismo, sino que también te encargas de garantizar la calidad ofrecida en 
+el restaurante. Alguna de esas funciones son supervisar las operaciones rel acionadas con el 
+restaurante, controlar las compras y garantizar que el restaurante cuida la calidad en todos los 
+servicios ofrecidos . 
+ 
+Una vez finalizada la unidad, sabrás identificar los distintos sistemas de calidad que existen, 
+conocerás las caracterís ticas de la calidad aplicadas en el sector servicios, así como elaborar 
+manuales de calidad adaptados al tipo de empresa.  
+ 
+1. INTRODUCCIÓN A LA CALIDAD  
+ 
+En tu puesto de trabajo como jefe primero de cocina, y como responsable de la gestión de la 
+calidad de  la empresa, sabes que es necesario tener en cuenta una serie de aspectos muy 
+variados para garantizar la calidad. Algunos amigos  tuyos que no trabajan en restauración  
+piensan que solo te encargas de revisar el estado de los alimentos y que los platos esté n al gusto 
+del cliente, pero tus funciones van mucho más allá. También te encargas de identificar las 
+necesidades del cliente para poder facilitarles un servicio adecuado, y para ello necesitas conocer 
+la relación histórica y cultural entre la alimentación  y el individuo y cómo esta ha ido 
+evolucionando a lo largo de la Historia y cómo ha intervenido la calidad en cada etapa hasta 
+llegar al concepto actual y su aplicación en la cocina.  
+ 
+La calidad  es uno de los objetivos que pretendemos en la sociedad actua l para satisfacer 
+nuestras necesidades alimentarias.  No solo consiste en limpieza e higiene, buenas maneras en 
+el servicio, seguridad alimentaria, sino también la fuente principal de salud.  Alimentarse es lo 
+que nos permite la supervivencia, pero el acto de comer en la sociedad se ha convertido en un 
+acto social y de disfrute . 
+ 
+Cuando comemos, estamos felices, sonreímos y nos comunicamos, además de por orígenes 
+culturales por la vinculación c on celebraciones, también es producido por la sensación de estar 
+vivo y hacer por seguir estándolo.  Con todo esto, ¿ cómo la alimentación no va a ser objeto de 
+estudio, profesión y arte?  
+ 
+ 
+ 
+5  
+Familia disfrutando alrededor de una comida  
+Fuente:  https://www.ram a.com.co/consejos -y-tips/disfruta -en-familia  
+ 
+El concepto de calidad ha evolucionado a lo largo de los años junto a la madurez de la sociedad, 
+desde el control de la calidad a un sistema de gestión de la calidad, donde lo principal es el 
+enfoque al cliente , la gestión de los procesos, el mejoramiento continuo y el bienestar 
+organizacional.  
+ 
+CITA  
+ 
+“No hay amor más sincero que el amor a la cocina”  
+ 
+George Bernard Shaw  
+ 
+ 
+1.1 Definición  
+ 
+Históricamente  el concepto de calidad ha ido ligado con el control de los errores en un proceso 
+de producción, pero este concepto ha ido evolucionando y ampliándose al requisito de 
+satisfacción del cliente.  
+ 
+Algunas definiciones actuales del concepto de calidad son:  
+ 
+“Constitución, con la cual la mercadería satisface el empleo previsto ” [Asociación Alemana para 
+la Calidad] . “Conjunto de propiedades y características de un producto o servicio, que confiere 
+su aptitud para satisfacer las necesidades dadas ”. [Instituto Alemán para la Normalización ] 
+ 
+
+ 
+ 
+6 “La totalidad de las características de una entidad que le confieren la aptitud para satisfacer las 
+necesidades establecidas y las implícitas “[ Instituto Centroamericano de Tecnología Industrial – 
+Comisión Panamer icana de Normas Técnicas – Organización Internacional de Normalización] . 
+ 
+“Calidad es el conjunto de características de un producto que satisfacen las necesidades de los 
+clientes y, en consecuencia, hacen satisfactorio el producto. Calidad consiste en no t ener 
+deficiencias ”. (Moreno, M., Hernández, I., Lengster, S., Moreno, O., y González, L.) . Por lo tanto, 
+la calidad  es un t érmino que se utiliza para evaluar y determinar las bondades y desventajas de 
+algo. Se trata de la suma de las propiedades y caracter ísticas que puede tener un elemento y 
+que nos permiten avaluarlo y medirlo de diferentes formas, tanto cuantitativa como 
+cualitativamente.  
+ 
+Comprobamos el grado de importancia que se le da a la satisfacción de las necesidades del 
+cliente y sus exigencias.  Por tanto, estas necesidades deben ser identificadas y definidas por el 
+proveedor del servicio.  Son tan diversas como: seguridad, mantenibilidad, utilidad, 
+compatibilidad con otros productos, viabilidad, versatilidad, confiabilidad, bajos costes, impacto 
+ambiental, etc.  
+ 
+Por ello, la  empresa debe satisfacer estas necesidades consiguiendo a la vez la realización de 
+procesos de forma eficiente, asegurando la rentabilidad sin menoscabo de la disminución de la 
+calidad.  
+ 
+¿SABÍAS QUE…?  
+ 
+Los controles de calidad de los contact centers en las redes sociales, implementados de forma 
+adecuada, no solo garantizan el cumplimiento con la norma UNE -ISO 9001, sino que contribuyen a 
+mejorar la percepción del cliente sobre la marca y lograr así su fi delización.  
+ 
+ 
+Los departamentos de producción y control de calidad deben funcionar de manera coordinada 
+para la detección de problemas, accidentes, gestión de materias y residuos, atención al cliente, 
+costes, imagen de empresa y optimización del tiempo e n los procesos para una solución 
+conjunta y global. Las certificaciones de calidad de las normas internacionales (ISO, UNE -EN) 
+involucran a todo el personal implicado, desde el operario de carga y descarga de material hasta 
+la dirección de la empresa, pasa ndo por cocineros, personal de limpieza y coordinación ; la 
+calidad no entiende de jerarquías.  
+ 
+1.2 Aproximación histórica  
+ 
+El interés por el buen hacer ha estado siempre presente en todas las culturas  y, para su 
+aplicación, se ha utilizado la planificación y el control del proceso.  Hasta la llegad a de la 
+
+ 
+ 
+7 Revolución Industrial, la producción en materia alimentaria era artesanal y el trabajo se evaluaba 
+atendiendo al “buen sabor” del producto basados en la pericia y el esmero del artesano.  
+ 
+ 
+Panaderos en el antiguo Egipto  
+Fuente: http://grupoharicana.com/beta15/historia -de-la-levadura/  
+ 
+Existen diferentes etapas de la evolución de los sistemas de calidad alimentaria. En la época 
+moderna (finales del S. XIX) se inician los sistemas de calidad en l a gestión de la alimentación.  La 
+primera etapa  se da a finales del siglo XIX y, con la Revolución Industrial, se va introduciendo la 
+mecanización en el trabajo manual.  A inicios del S. XX surge la figura del supervisor, que solía 
+ser el propietario del neg ocio.  
+ 
+ 
+Supervisor en empresa textil  
+Fuente: https://www.alamy.es/imagenes/empleo -de-principios -de-1900.html  
+ 
+En 1912 surge un movimiento llamado taylorismo , en honor a su precursor, Frederick Wilson 
+Taylor, quién elaboró un sistema de organización racional del proceso de trabajo (“Principios de 
+la organización científica”) para hacer más eficiente el uso de la maquinaria, las herramientas y 
+la mano de obra a  través de la planificación y división racional de las tareas, cronometrando el 
+
+ 
+ 
+8 tiempo empleado en cada una de ellas para analizarlo y aportar mejoras.  Introdujo el sistema 
+de primas para incentivar al trabajador que rendía activamente , y en este periodo t ambién 
+aparece  el concepto de que el operario ejecute sin pensar y produzca, según la planificación 
+orquestada por el supervisor.  
+ 
+ 
+Frederick Wilson Taylor  
+Fuente: https://es.wikipedia.org/wiki/Frederick_Winslow_Taylor  
+ 
+Con este sistema se consiguió dismi nuir los costes de producción, pues eran necesarios menos 
+operarios para obtener el mismo rendimiento, debido a la optimización de los recursos.  El 
+inconveniente fue que se disminuyó la calidad del producto, al pagar menos por pieza con el 
+objeto de que el  operario se diera más prisa para cobrar el salario, generando la rebelión de los 
+trabajadores y el movimiento social de las huelgas obreras.  Esto también obligó a crear un 
+departamento de inspección.  Se rediseñó la estrategia y surgió el llamado fordismo , un sistema 
+de producción en cadena iniciado por Henry Ford.  
+ 
+Ford plantea tres funciones: la planificación, la ejecución y la inspección.  Al contrario que el 
+planteamiento de Taylor, en este caso la optimización no es a costa del obrero, más bien es una 
+estrategia de expansión en el mercado.  Aparece la figura del obrero cualificado y surge la clase 
+media.  Este tipo de producción reducía los costes permitiendo producir grandes volúmenes a 
+bajo precio, dando lugar a mayor consumo.  Con la inspección se desarr ollaron técnicas de 
+muestreo evitando los riesgos del comprador y proveedor.  Aparecieron los departamentos de 
+control de calidad, que no evitaba n errores, solo retiraba n del mercado los productos 
+defectuosos.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+9 VÍDEO DE INTERÉS  
+ 
+En este enlace podrás visualizar un vídeo sobre el sistema productivo de Henry Ford:  
+ 
+ 
+ 
+ 
+La Segunda Etapa  va desde 1930 hasta 1949, el llamado período entre guerras.  En esta época , 
+la maquinaria y la tecnología sufren un gran avance, aunque aparecen problemas con la 
+productividad.  Water Sheward desarrolló unos métodos estadísticos a través de los gráficos de 
+control, con el objeto de medir y mejorar la producción especialmente en materiales de guerra, 
+dada la situación mundial.  Se apoyó en los avances de Edward Deming y  Joseph M. Juran, 
+basados en la inspección por muestreo y no del total, además de introducir medidas correctoras 
+en los procesos.  
+ 
+Se creó la herramienta “diagrama de causa -efecto” (Kaoru Ishikawa) para encontrar, seleccionar 
+y documentar el origen de las variaciones de calidad en el proceso productivo.  Esta herramienta 
+requería la implicación de todos los componentes de la empresa.  
+ 
+La Tercera Etapa  comprende el período entre 1950 y 1979.  En la década de los 50 aparece una 
+metodología llamada “Rueda de Deming” (desarrollada por Sheward) basada en el ciclo de 
+resolución de problemas y mejoras que se funda en cuatro puntos:  
+ 
+• Plan: Planificar . 
+• Do: Ejecutar . 
+• Check: Comprobar . 
+• Act: Actuar . 
+ 
+En esta época aparecen los primeros libros de Gestión de la calidad y se pasa de la inspección al 
+control de todos los factores de los procesos productivos.  Se empieza a producir en función del 
+mercado y de sus expectativas.  
+ 
+ 
+ 
+ 
+
+ 
+ 
+10 VÍDEO DE INTERÉS  
+ 
+En este en lace podrás visualizar un vídeo sobre el ciclo de Deming:  
+ 
+ 
+ 
+ 
+En los años 60, Shigeo Shingo desarrolla los Poka -yoye  (a prueba de errores) dentro de su 
+principio “Cero control de la calidad (ZQC)”.  También aparece el concepto “Cero defectos” 
+estructurado por Phillip Bill Crosby, detectando que la mayoría de fallos proceden de errores 
+humanos.  Crosby propone un programa de gestión de la calidad que consta de cuatro pilares:  
+ 
+• Definición de la calidad . 
+• Sistema de prevención . 
+• Cumplimiento estándar . 
+• Medición de la calidad . 
+ 
+¿SABÍAS QUE…?  
+ 
+En los años 70 y 80 se  inicia la legislación sobre la seguridad del producto y se crea el Departamento 
+de garantía de la calidad.  
+ 
+ 
+La Cuarta Etapa  corresponde a la década de los 80 , y aquí aparece la dirección estratégica  de la 
+calidad, consistente en la elaboración de una es trategia que busca el perfeccionamiento 
+continuo de los procesos productivos.  Se plantea el conocimiento de las necesidades y 
+expectativas del cliente para crear un producto a su medida. La alta dirección es vital, pues 
+asume la función de planificación de  la estrategia.  Las empresas pioneras en aplicar la calidad 
+como modelo de gestión fueron:  
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+11 EMPRESA  LOGO  
+Westinghouse  
+ 
+Fuente: https://www.pinterest.ch/pin/420523683935882937/  
+Kodak  
+ 
+Fuente: https://logos -marcas.com/kodak -logo/  
+3M 
+ 
+Fuente: https://www.smartgridsinfo.es/empresas/3m -iberia/3m -science -
+applied -to-life-logo -destacado  
+ 
+Finalizando con la Quinta Epata,  va desde 1990 hasta la actualidad, y se distingue por el “servicio 
+de calidad total”, desaparece la distinción entre producto y servicio, buscando el valor total para 
+el cliente.  La Fundación Europea para la Gestión de la Calidad (EFQM), crea en 1991 el Premio 
+Europeo de la Calidad.  
+ 
+ 
+Premio Europeo de la Calidad  
+Fuente: https://www.laregion.es/articulo/economia/radonalfa -premio -europeo -calidad -
+empresarial/20200220152852926953.html  
+ 
+
+ 
+ 
+12 En esta etapa aparecen tres objetivos principales:  
+ 
+• La calidad es la satisfacción de las expectativas del cliente.  No tenemos un patrón de 
+referencia, sino que el cliente obtenga lo que espera.  
+• Cliente externo y cliente interno.  El cliente externo es quién recibe el bien o servicio y el 
+cliente interno es la persona o grupos de personas que forman parte del proceso de 
+producción. Se  pretende que cada actividad del proceso vaya encaminada a la 
+satisfacción del cliente y del productor material.  
+• El menor coste posible.  Se pretende la eficiencia máxima en los procesos y la 
+optimización de los recursos materiales y humanos.  
+ 
+1.3 Nombres p ropios en materia de calidad  
+ 
+En el apartado anterior hemos realizado un recorrido histórico por las etapas del sistema 
+productivo mundial, y hemos referido algunos personajes que han sido relevantes en la 
+consolidación de lo que hoy entendemos por Gestión  de la calidad.  Pasamos a recordar sus 
+aportaciones más relevantes por medio de un esquema:  
+ 
+FREDERICK WILSON 
+TAYLOR (1856 -1915)  Desarrolla la escuela de administración científica. Pretende 
+aumentar la eficiencia de la producción industrial mediante la 
+racionalización del trabajo de los operarios.  
+ 
+Principios:  
+- Principio de planeamiento: Planificación de tareas con 
+secuenciación para optimizar tiempo.  
+- Principio de preparación/planeación: Selección de los 
+trabajadores en función de sus capacidades para producir 
+más y mejor.  
+- Principio del control: Surgen los departamentos de 
+inspección.  
+- Principio de la ejecución: Diferenciación de atribuciones y 
+responsabilidades.  
+HENRY FORD (1863 -
+1947)  Creó la línea de montaje y la producción en serie.  
+Principios:  
+- Principio de intensificación: Disminuir el tiempo de 
+producción al utilizar de inmediato los recursos para poner 
+rápidamente el producto en el mercado.  
+- Principio de la economicidad: Reducir las necesidades de 
+materias primas en la producción.  
+- Principio de la productividad: Especialización de los 
+operarios para aumentar la producción.  
+ 
+ 
+13 WALTER SHEWART 
+(1891 -1967)  Creador del control estadístico de la productividad por medio 
+de gráficos de control, herramienta para la “formulación de la 
+base cient ífica para asegurar el control económico”.  
+Aumentar productividad, disminuyendo los errores, analizando 
+el origen del error para mejorar productividad y calidad.  
+ARMAD 
+FEIGENBAUM (1922 -
+1944)  Fundador y director de la Academia Internacional de Calidad.  
+Su trabajo se define por:  
+1. Pasos hacia la calidad:  
+- Liderazgo en calidad . 
+- Técnicas de calidad modernas . 
+- Compromiso de la Organización . 
+2. Cuatro pecados capitales:  
+- Calidad de invernadero . 
+- Actitud anhelante . 
+- La producción en el exterior . 
+- Confinar la calidad a la fábrica . 
+3. Aportaciones a la calidad:  
+- Concepto de Total Quality Control  (TQC) . 
+- Promoción internacional de la ética en la calidad . 
+- Clasificación de los costes de la calidad . 
+EDWARD DEMING 
+(1900 -1993)  En Japón es considerado como “el padre de la tercera 
+revolución industrial” por la nueva filosofía sobre la calidad que 
+lleva al éxito.  
+La metodología de la “rueda de Deming” (ciclo de resolución de 
+problemas y de mejora) consta de:  
+- P (Plan): Planificar . 
+- D (Do): Ejecutar . 
+- C (Check): Compr obar . 
+- A (Act): Actuar . 
+Algunos de sus puntos básicos:  
+- Adoptar una nueva filosofía . 
+- Dejar de depender de la inspección . 
+- Dejar de premiar las compras solo basadas en el precio . 
+- Eliminar los temores . 
+- Eliminar barreras entre empleados y su satisfacción por el 
+trabajo, etc.  
+Algunos de sus pecados mortales:  
+- Énfasis en los beneficios a corto plazo . 
+- Movilidad de la dirección . 
+- Evaluación del personal por alguien de dirección, etc.  
+JOSEPH M. JURAN 
+(1904 -2008)  Desarrolla la trilogía de la calidad, como una unión de tres 
+procesos esenciales: la planificación, el control y la mejora 
+continua.  
+ 
+ 
+14 Aplica el principio de Pareto a la gestión de la calidad (el 80% 
+de los problemas es causado por el 20% de las causas).  
+KAORU ISHIKAWA 
+(1915 -1989)  Es considerado como el padre de los círculos de calidad.  
+Se fundamentan en la participación de todos los empleados de 
+la empresa organizados en grupos de voluntarios buscando la 
+mejora y el control constante de su entorno.  
+La calidad se convierte en un asunto de todos.  
+Aplicó los diagramas de Pareto y de causa -efecto.  
+SHIGEO SHINGO 
+(1909 -1990)  Fue uno de los creadores de la revolución industrial con el 
+sistema Just in Time (justo a tiempo).  
+Desarrolló el sistema Zero Quality Control (ZQC) buscando 
+producir con  cero defectos, desarrollando  el Poka -yoye (a 
+prueba de errores) e inspecciones en la fuente.  
+También creó el sistema SMED (Single Minute Exchange of 
+Dies) para reducir  los tiempos de preparación de las máquinas 
+para cambiar la fabricación de un producto a otro.  
+PHILLIP BILL CROSBY 
+(1926 -2001)  
+ Su máxima era “prevenir problemas es más fácil que 
+solucionarlos”. Creó el concepto de “cero defectos” para 
+centrar los esfuerzos en el trabajador.  
+Sus calidades absolutas:  
+- Definición de calidades - Sistema de prevención de las 
+calidades . 
+- Cumplimiento estándar . 
+- Medición de las calidades . 
+Sus cinco pasos para la solución de problemas:  
+- Definir la situación . 
+- Remediar temporalm ente . 
+- Identificar la causa raíz . 
+- Tomar una acción correctiva . 
+- Evaluar y dar seguimiento . 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+15 2. CARACTERÍSTICAS DE LA CALIDAD EN EL SECTOR 
+SERVICIOS  
+ 
+Como jefe primero de cocina, gran parte de tu trabajo va enfocado a garantizar que el cliente 
+quede satisfecho con el servicio recibido por los trabajadores del hotel, con la buena comida que 
+ha pedido, con la rapidez en recibir el plato… Siempre te centra s en dar la mejor impresión y 
+trato, y el equipo del restaurante trabaja duro para garantizar que los clientes han recibido el 
+mejor trato posible.  
+ 
+En el sector servicios, a diferencia del sector industrial, cada cliente es diferente y su percepción 
+del servicio es subjetiva por lo que resulta más difícil de valorar.  Llamamos servicio al conjunto 
+de prestaciones y/o productos que el cliente recibe por un precio acordado.  En la hostelería, 
+intervienen cuatro elementos: el cliente, los empleados, el soporte  físico del servicio y la 
+interacción de todo lo anterior con el cliente.   
+ 
+Un cliente que va a un restaurante consume un menú de platos elaborados en ese 
+establecimiento, y este menú será servido por empleados del establecimiento de acuerdo a un 
+protocolo de servicio.  El Restaurante dispone de unas instalaciones con elementos accesorios, 
+como wifi, TV, aparcacoches, acceso a minusválidos, decoración, etc., que se repercuten en el 
+precio final de la prestación del servicio y del que el cliente es y  debe ser conocedor.  
+ 
+ 
+Servicio de restauración  
+Fuente: https://www.freepik.es/foto -gratis/gente -que-trabaja -cafe_2033534.htm  
+ 
+ 
+ 
+
+ 
+ 
+16 ARTÍCULO DE INTERÉS  
+ 
+Por nuestra gastronomía, clima y carácter extrovertido, España es uno de los referentes mundiales en 
+cuanto a turismo de Restauración. En el siguiente enlace podrás leer una noticia del día 12 de agosto 
+de 2021 sobre la posición de los restaurantes españoles en el ranking mundial:  
+ 
+ 
+ 
+ 
+Si el cliente muestra satisfacción con el servicio, el producto, el precio y el trato recibido, 
+podremos afirmar que el establecimiento en cuestión ofrece calidad.  El diseño del sistema de 
+calidad está relacionado con las particularidades de la empresa  donde se aplica, por tanto,  será 
+un factor a tener en cuenta a la hora del diseño y puesta en marcha de nuestro programa de 
+calidad.  
+ 
+Debemos  tener en cuenta el producto o servicio que ofrecemos, a quién lo dirigimos y de qué 
+recursos y herramientas disponemos para ello.  Esto se desarrolla a través de los manuales de 
+calidad específicos de cada establecimiento, bajo la normativa aplicable a cada caso.  
+ 
+PARA SABER MÁS  
+ 
+La calidad es la interpretación subjetiva de los productos o servicios que nos ofrecen teniendo en 
+cuenta la información que recibimos, los valores que tenemos, la influencia del entorno, nuestra 
+cultura y formación y el precio que estamos dispuestos a pagar.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+17 EJEMPLO PRÁCTICO  
+ 
+En tu trabajo de jefe primero de cocina, te gusta visitar restaurantes de diferentes tipos para localizar 
+mejoras y defectos en el servicio:  
+ 
+Visitas un asador de carne a 20 km de tu población, en el que te sirven una excelente carrillada de 
+ternera a un precio considerable.  Las instalaciones y el servicio son correctos.  A la semana siguiente 
+llamas a  un restaurante que hace repartos a domicilio y pides una pizza ; además de ser económica, el 
+servicio ha sido rápido y la calidad de la comida es buena. ¿En cuál de los dos establecimientos podemos 
+afirmar que hemos recibido calidad?  
+ 
+Si a priori podríamos pensar que el asador, por el tipo de producto ofrecido, si lo analizamos 
+entenderemos que en ambos.  El asador nos ofrece calidad por la materia prima ofrecida, las 
+instalaciones, el servicio y el precio, si hemos decidido pa garlo.  La comida a domicilio nos ofrece 
+rapidez, economía, comodidad y materia prima correcta.  La respuesta correcta sería en ambos casos 
+puesto que, tanto en uno como en el otro, hemos sentido satisfacción por el servicio.  
+ 
+ 
+La calidad no solo se aplica a los alimentos, sino también a los procesos  mediante los cuales se 
+elabora la comida. Los errores en los procesos pueden ser debidos por varias razones , como por 
+ejemplo una ma la elección de las materias primas , fallos debido a los proveedores , errores 
+humanos  o un mal diseño de los  procesos .  
+ 
+Para evitar estos defectos, se establecen unos ámbitos de trabajo en los que se definen los 
+estándares de calidad:  
+ 
+• Las materias primas  responderán a la presentación, el calibre y la calidad comercial que 
+determinem os en función del proceso, necesidades de conservación y política comercial 
+de nuestra empresa.  En el lugar de recepción, dispondremos de una ficha de compra 
+por producto en la que se indica el estándar de calidad.  
+ 
+
+ 
+ 
+18  
+Materias primas para restauración  
+Fuente: https://www.freepik.es/foto -gratis/canasta -llena -comida -sana_12374523.htm  
+ 
+• El cliente externo  es un aspecto fundamental, ya que la función del proveedor, al poder 
+negociar precios, manteniendo el estándar de calidad en los suministros y la 
+continuación eficaz del mismo para abastecer nuestras necesidades de 
+aprovisionamiento.  
+ 
+ 
+Cliente siendo atendida en un restaurante  
+Fuente: https://www.freepik.es/foto -gratis/guapo -camarero -restaurante -sirve -comida -joven_6449809.htm  
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+19 ¿SABÍAS QUE…?  
+ 
+Por sus condiciones y actitud frente al producto, existen muchos tipos de clientes: Clientes evangelis, 
+fieles, indiferentes, rehenes, mercenarios, desertores, agresivos, impacientes, indecisos, objetivos, 
+reservados.  
+ 
+ 
+• El cliente interno  son los trabajadores y propietarios del establecimiento.  Un error 
+habitual es que nuestro equipo no sea conocedor de lo que esperamos de su trabajo. El 
+trabajador debe implicarse en el trabajo, para ello deberemos diseñar un protocolo de 
+la relació n de funciones a realizar, apoyado de herramientas, equipos e instalaciones 
+para realizar un buen trabajo.  
+ 
+ 
+Equipo de trabajadores de un Restaurante  
+Fuente: https://www.freepik.es/foto -gratis/grupo -cocineros -trabajando -cocina_3222561.htm  
+ 
+• El proceso  de p roducción en la cocina de un servicio de restauración va desde la solicitud 
+de materias primas a los proveedores hasta el emplatado final.  Por lo que, dependiendo 
+del proceso, estableceremos las etapas y con ellas, los estándares de calidad que 
+deseamos cumplir.  El diseño de los puestos de trabajo debe estar basado en análisis 
+ergonómicos y de eficacia.  En cuanto a las cuestiones de seguridad e higiene, deberemos 
+establecer los llamados APPCC (Análisis de peligros y puntos de control crítico).  Esto lo 
+conoceremos  en unidades posteriores.  
+ 
+
+ 
+ 
+20  
+El proceso de producción afecta a la calidad del producto final.  
+Fuente: https://www.freepik.es/foto -gratis/chef -plato -cocina -delantal -cocina_11228868.htm  
+ 
+VÍDEO DE INTERÉS  
+ 
+En e ste vídeo  podrás visualizar la planificación en un restaurante de alta cocina:  
+ 
+ 
+ 
+ 
+Además de los elementos anteriores, encontramos otros símbolos que son importantes y que 
+afectan a la calidad de lo s servicios.  La imagen de la empresa es de vital importancia para  la 
+percepción que reciban nuestros clientes sobre nosotros.  Esta imagen no solo supone el logo y 
+la fachada del negocio, también implica a todos los agentes que prestan el servicio, las 
+instalaciones, el producto, la presencia de los camareros en sala y l a presentación de los platos.  
+ 
+Estos caracteres distintivos conformarán el concepto de “ marca ” que es muy explotado por las 
+franquicias para diferenciarse y así buscar un target de usuarios específico.  Para el cliente, esto 
+proporciona una seguridad subjetiva, pues reconocerá el servicio en cualquier lugar del mundo.  
+Reconocemos la marca, reconocemos la iconografía, el uniforme de los camareros y lo 
+identificamos como algo conocido y seguro que nos ofrece confianza.  
+ 
+
+ 
+ 
+21  
+Trabajadora de Starbucks  
+Fuente: https://ar -ar.facebook.com/UneteAlsea/photos/en -%EF%B8%8F -starbucks -coffee -celaya -campestre -y-galer%C3%ADas -
+en-celaya -%EF%B8%8Fsolicitamos -barista/1950178865031712/  
+ 
+Por otro lado, también afecta la proporcionalidad directa entre la influ encia de los aspectos 
+tangibles de un servicio y la intangibilidad de este . En las empresas de servicios, el producto 
+ofrecido no es necesariamente material.  Por tanto, lo que se valora son los elementos necesarios 
+para que la prestación de este  se realice  con éxito, como es el servicio personal y el soporte 
+físico a través del cual se realiza.  En una Cafetería, el camarero sería quién nos presta el servicio 
+y el propio establecimiento sería su soporte.  
+ 
+Con independencia de la calidad, cantidad y precio de l café servido, la atención del camarero y 
+la comodidad de la silla se pondrán en valor de inmediato.  El servicio prestado es servir un café, 
+pero lo que se valora es todo lo que rodea a ese acto, la pulcritud, amabilidad, ambientación, 
+comodidad, etc.  
+ 
+ENLACE DE INTERÉS  
+ 
+En el siguiente enlace podrás ver un post interesante sobre las técnicas de venta y percepción del 
+cliente en productos intangibles:  
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+22  
+3. GESTIÓN DE LA CALIDAD  
+ 
+En tu trabajo de jefe primero de cocina, se te plantea por la dirección una próxima reunión con 
+el equipo para valorar la puesta en marcha  de un Plan de Gestión de la calidad. Como profesional, 
+sabes que el plan es muy amplio y que abarca aspectos muy diversos: aunque principalmente el 
+objetivo es la satisfacción del  cliente, también se busca diferenciar al hotel de la competencia, 
+reducir costes sin que afecte a la calidad, y mejorar todos los procesos que afectan al servicio de 
+restauración.  
+ 
+La gestión de calidad se define como el conjunto de acciones y herramientas que tienen como 
+objetivo el evitar errores o desviaciones en el proceso de producción y en los productos y 
+servicios obtenidos mediante el mismo.  Los errores se deben evitar antes de que ocurran, de ahí 
+su importancia en la gestión de una orga nización.  La gestión de calidad reúne una mezcla de 
+acciones y procedimientos para garantizar la calidad, no del producto, sino del proceso por el 
+cual es obtenido.  
+ 
+ARTÍCULO DE INTERÉS  
+ 
+En este enlace po drás conocer más sobre qué es la gestión de calidad total:  
+ 
+ 
+ 
+ 
+Para llevar a cabo la gestión de calidad en un establecimiento tendremos que implantar un 
+sistema de gestión  con el rigor suficiente para poder avaluar de forma continua el proceso 
+productivo., para poder adelantarnos a las desviaciones que se puedan prese ntar.  Lo 
+conseguiremos a través de auditorías periódicas que nos permitirán testar la efectividad de 
+nuestra gestión.  
+ 
+Este proceso conlleva una importante gestión documental y la implicación de todo el personal 
+por lo que la comunicación interna será vita l durante todo el proceso, para ello se suele hacer 
+tanto manualmente, como a través de softwares de gestión.  Nos llevará al resultado que 
+pretendemos, mantener la calidad reduciendo costes económicos y de tiempo.  
+ 
+ 
+ 
+
+ 
+ 
+23 Podemos distinguir entre:  
+ 
+• Control de ca lidad : A través de evaluaciones se verifican las propiedades del producto 
+para que sea satisfactorio.  
+• Gestión de la calidad : Defin e las directrices a seguir en cuanto a política de calidad con 
+competencias de planificación, recursos y procesos.  
+ 
+La norma I SO 9001 establece los requisitos para certificar que una organización cuenta con un 
+sistema de calidad según los estándares que se contemplan a través de la estructura 
+organizativa, procedimientos y recursos.  
+ 
+NORMATIVA DE INTERÉS  
+ 
+En este enlace puedes consultar el contenido de la norma ISO 9001 sobre certificación de calidad:  
+ 
+ 
+ 
+ 
+Un sistema de gestión de calidad busca  satisfacer al cliente y atraer a clientes nuevos, mejorar 
+la organización de los procesos de la empresa , diferenciar la empresa de la competencia, reducir 
+costes sin que estos afecten a la calidad, cumplimentar los requisitos de la Administración 
+Pública  y las exigencias derivadas de la pertenencia a un grupo . 
+ 
+Para poder valorar las medidas correctoras en un establecimiento y aplic ar la Gestión de calidad, 
+disponemos de un protocolo de actuación que nos servirá para la toma de decisiones, vamos a 
+analizar un ejemplo con datos concretos aplicado a restauración:  
+ 
+1. Identificación de los Procesos que se llevan a cabo en la Organización.  
+ 
+El restaurante cuenta con facilidades indispensables de confort, como: servicios sanitarios, 
+ambientación, climatización, iluminación, etc. El mobiliario, equipamiento, vajillas, cristalería, 
+mantelería y vestuario de los trabajadores son lo s adecuados, conformando un conjunto 
+armonioso y coherente.  El ciclo del servicio del proceso de prestación comienza en el momento 
+que el cliente entra en contacto con la instalación, hasta que se retira de la misma, y está 
+compuesto por los diferentes momentos:  
+ 
+• El cliente llega al restaurante.  
+• El cliente es recibido y se le indica la mesa.  
+
+ 
+ 
+24 • El cliente recibe la carta.  
+• El cliente pide la bebida.  
+• El cliente recibe la bebida y se le habla de la oferta que se le brinda.  
+• El cliente emite el p edido.  
+• El cliente recibe el pedido.  
+• El cliente pide la cuenta.  
+• El cliente recibe la cuenta y agradece el servicio.  
+• El cliente paga y se retira.  
+ 
+Con el fin de evaluar la calidad del servicio y la satisfacción de los clientes que asisten al 
+restaurante , se utiliza el método del sistema de encuestas a clientes para, a partir de los 
+resultados que éstas arrojen, aumentar la oportunidad de tomar mejores decisiones para la 
+gestión. Además, facilita establecer medidas que permitan cumplir con las expectativa s de los 
+clientes, logrando con ello que sean más leales y, también, fortalecer la posición competitiva en 
+el mercado .  
+ 
+La población de clientes con que cuenta el restaurante no es conocida, por lo cual se puede 
+plantear que el método para determinar las encuestas  a aplicar es no probabilístico. Como se 
+cuenta con datos históricos, se realizará una aproximación a un método probabilístico para 
+buscar la muestra a encuestar a través de la ecuación:  
+ 
+ 
+ 
+Donde:  
+ 
+- n: tamaño de la muestra . 
+- N: tamaño de la población.  
+- P y Q: valores de probabilidad relacionada con la ocurrencia o no del fenómeno 
+estudiado.  
+- Los valores de P=Q=0,5 como supuesto de igualdad de probabilidad . 
+- K - constante que depende del nivel de confianza . 
+- (K=2), siempre que se  trabaje con un nivel de confianza de un 95 %.  
+ 
+Las encuestas realizadas nos aportan  los siguientes  datos : 
+ 
+TÉCNICA  INVESTIGACIÓN COMERCIAL RESTAURANTE ESPECIALIZADO  
+Procedimiento 
+metodológico  Encuestas a través de cuestionarios con preguntas cerradas.  
+Universo  Todos los clientes que asistan al restaurante.  
+Ámbito  Todas las áreas del restaurante.  
+
+ 
+ 
+25 Tamaño muestral  Noviembre= 294 encuestas ; diciembre = 307 encuestas ; 
+enero = 330 encuestas.  
+Error muestral  De un 5%.  
+Nivel de confianza  De un 95%; K=2; P=1 =0,5  
+Diseño muestral  Aleatorio simple.  
+Fecha del trabajo de 
+campo  Desde noviembre de 2009 hasta enero de 2010.  
+Forma de contacto  Personal.  
+Punto de muestreo  Restaurante especializado en comida internacional.  
+Ficha de investigación comercial  
+Fuente:  https://dialnet.unirioja.es/descarga/articulo/4095250.pdf  
+ 
+ RESTAURANTE  
+ITEMS  Noviembre  Diciembre  Enero  Promedio  
+Local      
+1. Higiene y 
+limpieza  3,6 3,8 3,9 9,8 
+2. Ambientación 
+y confort  3,3 3,6 4 3,6 
+Alimentos      
+3. Variedad de la 
+oferta  2,7 2,9 3,0 2,9 
+4. Calidad de la 
+elaboración  3,3 3,6 4,0 3,6 
+Bebidas      
+5. Variedad de la 
+oferta  2,9 3,4 3,8 3,4 
+6. Calidad  3,4 3,7 3,9 3,7 
+Servicio      
+7. Amabilidad y 
+cortesía  3,1 3,5 4 3,5 
+8. Relación 
+calidad/precio  2,8 3,3 3,9 3,3 
+Promedio  3,1 3,5 3,8 3,5 
+Calidad del 
+servicio (PC)  2,8 3,3 3,9 3,3 
+Resultados promedios de las encuestas aplicadas en el restaurante.  
+Fuente:  https://dialnet.unirioja.es/descarga/articulo/4095250.pdf  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+26 Quejas  Noviembre  Diciembre  Enero  Total  
+Poca variedad en la oferta 
+gastronómica  30 20 24 74 
+Demora en el servicio  25 22 20 67 
+Escasez de oferta de postres y 
+helados  23 34 22 79 
+No se pone música en vivo  20 12 10 42 
+No hay buena relación entre la 
+calidad de los platos y el precio.  14 5 9 28 
+Relación de quejas o sugerencias recibidas en el restaurante.  
+Fuente:  https://dialnet.unirioja.es/descarga/articulo/4095250.pdf  
+ 
+2. Identificación de los clientes . 
+ 
+Se trata de un restaurante internacional, puesto que,  al estar ubicado en la costa, la afluencia 
+de turistas es la principal fuente de ingresos, siendo principalmente de Reino Unido, Alemania, 
+Francia e Italia.  El restaurante dispone de una oferta de menú variada, disponiendo de un plato 
+típico de cada uno d e los países  anteriores.  Como resultado de la aplicación del método (Método 
+Delphi) se obtuvo que las características reales que buscan los clientes son:  
+ 
+• Calidad en la oferta gastronómica.  
+• Ubicado en un lugar céntrico . 
+• Variedad en la oferta.  
+• Ambiente a cogedor . 
+• Precios Moderados.  
+• Personal preparado y profesional . 
+ 
+De manera que se puede concluir que las quejas recogidas son coherentes con las características 
+reales dadas por los clientes y a los ítems que, según el análisis de las encuestas, presentan 
+mayores problemas.  
+ 
+Por lo que se debe trabajar en base a dar solución a dichas quejas y buscar para ello indicadores 
+que permitan a los restaurantes evaluarlas; ellas son las que más están afectando la eficacia 
+del restaurante , pues los clientes no se encu entran totalmente satisfechos y podrían optar por 
+otros restaurantes o productos sustitutivos y, con ello, se vería considerablemente afectada la 
+eficiencia de este , pues disminuirían las ventas considerablemente.  Toda esta información 
+permite identificar dentro de los momentos de la verdad cuales son los momentos críticos:  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+27 Características 
+reales  Encuesta  Quejas  Momento crítico  
+Variedad en la oferta  Variedad de la oferta 
+de los alimentos 
+(2,9)*  Poca variedad de la 
+oferta gastronómica 
+(74)▵ 
+Escasez de oferta de 
+postres y helados 
+(79)▵ El cliente recibe la 
+carta.  
+Precios moderados  Relación 
+calidad/precio (3,3)*  No hay buena 
+relación entre la 
+calidad de los platos 
+y el precio (28) ▵ El cliente recibe el 
+pedido.  
+Personal preparado 
+y profesional  Calidad del servicio 
+(3,3)*  Demora en el 
+servicio (67) ▵ El cliente recibe el 
+pedido.  
+Identificaci ón de momentos críticos de la verdad  
+Fuente:  https://dialnet.unirioja.es/descarga/articulo/4095250.pdf  
+(*) Valor promedio de los ítems de la encuesta de satisfacción en una escala de 1 a 5.  
+(▵) Número de quejas.  
+ 
+3. Identificación y análisis de la cartera de productos.  
+ 
+Los recogemos en la siguiente tabla:  
+ 
+ 
+Líneas de productos del restaurante y productos de la línea 9 . 
+Fuente:  https://dialnet.unirioja.es/descarga/articulo/4095250.pdf  
+:  
+ 
+ 
+Diagrama de Paretto.  
+Fuente:  https://dialnet.unirioja.es/descarga/articulo/4095250.pdf  
+
+ 
+ 
+28  
+ 
+Matriz BCG.  
+Fuente:  https://dialnet.unirioja.es/descarga/articulo/4095250.pdf  
+ 
+ 
+4. Determinar la orientación de la gestión de la empresa  
+ 
+Para determinar la orientación de la gestión del restaurante, se toman los principales 
+indicadores que se gestionan en el mismo:  
+ 
+Indicadores  Eficacia  Eficiencia  Proceso  Resultado  
+Ingresos   X  X 
+Ventas   X  X 
+Costos 
+Gastronómicos   X  X 
+Gastos 
+Operacionales   X  X 
+Otros Gastos   X  X 
+Gastos por Comb, 
+Energía y Agua"   X  X 
+Salarios y 
+Seguridad Social   X  X 
+Cantidad de 
+Clientes  X   X 
+Per Cápita 
+(Promedio)   X  X 
+Aprovechamiento 
+de la capacidad 
+instalada 
+(Promedio)   X  X 
+Mermas   X  X 
+Satisfacción del 
+cliente  X   X 
+Cantidad de 
+platos mensual   X  X 
+
+ 
+ 
+29 Cantidad de 
+platos diarios   X X  
+Clasificación de los indicadores que se miden en el restaurante.  
+Fuente:  https://dialnet.unirioja.es/descarga/articulo/4095250.pdf  
+ 
+ 
+5. Análisis de la eficacia  
+ 
+Características Reales  Propuesta de 
+indicadores de procesos  Formato de evaluación  
+Calidad de la oferta  Gramaje de los platos  
+Temperatura de los 
+platos  
+Tiempo de servicio  Se mide siguiendo los 
+criterios de la ficha de 
+costo, normas del sector 
+y procedimientos 
+normativos de la 
+instalación.  
+Variedad de la oferta  Cantidad de platos en 
+venta.  
+Número de platos por 
+línea de productos.  Ofertas a la venta, 
+superior al 60% del total 
+establecido para este 
+tipo de restaurantes.  
+Ambiente acogedor  Indicadores ergonómicos 
+(temperatura del local, 
+iluminación)  
+Limpieza y decoración  Debe ser evaluado por la 
+administración siguiendo 
+procedimientos 
+específicos de la 
+instalación y las normas.  
+Análisis de la eficacia  
+Fuente:  https://dialnet.unirioja.es/descarga/articulo/4095250.pdf  
+ 
+ 
+Variación de la cantidad de clientes  
+Fuente:  https://dialnet.unirioja.es/descarga/articulo/4095250.pdf  
+ 
+ 
+ 
+ 
+ 
+ 
+Por cie nto de clientes satisfechos.  
+Fuente:  https://dialnet.unirioja.es/descarga/articulo/4095250.pdf  
+  Períodos  
+Indicador  ∆2007 -2008  ∆2008 -2009  
+Cantidad de clientes  961 283 
+ Meses  
+Por cie nto de 
+clientes 
+satisfechos  Nov.09  Dic.09  Ene.09  
+92%  96%  99%  
+ 
+ 
+30  
+6. Análisis de la Eficiencia  
+ 
+ 
+Variación de indicadores de eficiencia  
+Fuente:  https://dialnet.unirioja.es/descarga/articulo/4095250.pdf  
+ 
+La eficiencia es buena, pues ha crecido en menor medida en la cantidad de clientes atendidos y 
+de forma más visible en la satisfacción expresada por los clientes.  
+ 
+ENLACE DE INTERÉS  
+ 
+En el siguiente enlace podrás encontrar algunas claves sobre cómo optimizar los servicios de un 
+restaurante:  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+31 EJEMPLO PRÁCTICO  
+Trabajas como jefe primero de cocina en un restaurante. La misma dirección dispone de otro 
+restaurante internacional de la costa española al que se solicita tu presencia para continuar con la línea 
+de calidad ya implantada de la empresa. El restaurante con sta de un pequeño stock para las mercancías 
+y un administrador, que solo realiza las funciones de recoger las informaciones y dirigir los procesos 
+claves.  
+ 
+Se clasifica como un tipo de restaurante especializado en carne de res, con parrilla, plancha y serv icio 
+a la americana o plateado, además de brindar comida internacional. La instalación cuenta con una 
+amplia terraza techada, un salón cerrado, así como un salón reservado. Disponen de  diez mesas, con 
+una capacidad de 60 plazas, aprovechando al máximo los espacios disponibles. Cuenta con un bar, 
+cocina y parrilla, como se muestra en el diagrama.  
+ 
+ 
+Diagrama de la planta del restaurante  
+ 
+El dueño del local nos encarga la redacción de un informe que evalúe la situación actual del 
+establecimiento en cuanto a recursos y calidad para plantear seguir con la estrategia o iniciar un 
+proceso de ajuste. Este informe desprenderá los siguientes datos:  
+ 
+1- Identificación de procesos:  
+• Recepción clientes - Recogida pedido . 
+• Entrega pedido . 
+• Atenci ón a las peticiones del cliente . 
+• Entrega factura . 
+• Despedida del cliente . 
+ 
+2- Identificación de clientes : 
+• Particulares nacionales e internacionales . 
+• Empresas y colectivos . 
+ 
+3- Cartera de productos : 
+• Aperitivos . 
+• Primeros y segundos platos . 
+
+ 
+ 
+32 • Vinos . 
+• Refrescos y aguas . 
+• Postres . 
+ 
+4- Orientación de la gestión de la empresa : 
+• Ingresos medios mensuales: 25.000 €  
+• Gastos medios mensuales. 18.000 €  
+ 
+5- Análisis eficacia : 
+• Calidad y variedad oferta: Correcta . 
+• Ambiente: Acogedor . 
+ 
+6- Análisis eficiencia: 60 % de clientes satisfechos . 
+ 
+7- Conclusiones:  
+El establecimiento cuenta con un servicio correcto, con rentabilidad económica y buena afluencia de 
+clientes. Se detecta un bajo porcentaje de satisfacción de los clientes.  
+ 
+8- Propuestas de mejora:  
+Dado que la debil idad del establecimiento es el bajo índice de satisfacción de los clientes se considera 
+que se deben proponer las siguientes medidas correctoras:  
+• Mejora y personalización en el trato y la atención al cliente . 
+• Aumentar la oferta gastronómica . 
+• Proponer ofert as y descuentos a grupos y colectivos.  
+• Establecer un método de consulta directa al cliente para conocer los puntos débiles del 
+servicio.  
+ 
+ 
+3.1 Sistemas de calidad  
+ 
+Un sistema de calidad es el resultado de las acciones conjuntas que una empresa pone en 
+marcha para la mejora de sus procesos. o es algo aislado ni externo, sino que obedece a un 
+modelo estratégico e integrado en todas sus etapas. Existen diferentes tipos:  
+ 
+• Enfoque al cliente.  
+• Liderazgo.  
+• Participación del personal.  
+• Enfoque basado en procesos.  
+• Enfoque de sistema para la gestión.  
+• Mejora continua.  
+• Enfoque basado en hechos para la toma de decisión.  
+• Relaciones mutuamente beneficiosas con el proveedor.  
+ 
+ 
+ 
+33  
+Esquema de un sistema de calidad  
+Fuente: https://www.gestiopolis.com/sistemas -gestion -calidad/  
+ 
+Cuando hablamos de sistema de calidad, nos podemos referir a diferentes tipos de calidad:  
+ 
+• Calidad que se espera.  
+• Calidad que satisface.  
+• Calidad sorprendente.   
+• Calidad externa.  
+• Calidad de diseño.  
+• Calidad de conformidad.  
+• Calidad de disponibilidad.  
+• Calidad de servicio postventa.  
+ 
+VÍDEO DE INTERÉS  
+ 
+En este vídeo podrás conocer los documentos necesarios para implantar  un sistema de calidad:  
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+34 3.2 La calidad total y los recursos humanos  
+ 
+En la actualidad el cliente es más exigente y experimentado, por lo que demanda calidad. Para 
+ofrecerlo, la empresa debe contar con un equipo de trabajo formado y motivado.  
+ 
+Acciones de formación necesarias para implementar un sistema de calidad.  Para la 
+implementación de un sistema de calidad, no solo es necesario formar a los trabajadores en sus 
+puestos específicos, también la empresa deberá recibir formación sobre los sistemas de calidad 
+y cómo implementarlos.  Para ello, se dispone de normas, como la ISO 21000 que nos ofrecen 
+las pautas a seguir para  adquirir competencias específicas.  
+ 
+Seguiremos un protocolo para planificar el tipo de formación que necesitamos:  
+ 
+1. Aplicación de métodos para revisar la competencia (entrevistas, cuestionarios, 
+discusiones de grupo, aportaciones de expertos, etc.) . 
+2. Compre nder qué habilidades se requieren en el momento del estudio y en previsiones 
+futuras de crecimiento, por cada puesto de trabajo.  
+3. Garantizar que las formaciones que contratemos para estos fines reflejen las 
+necesidades identificadas, y estén alineadas con l os objetivos y competencias.  
+4. Definir los medios para que los trabajadores demuestren su dominio en los temas sobre 
+los que han recibido formación.  
+5. Establecer los criterios para evaluar la efectividad de la capacitación adquirida.  
+6. Definir los controles a ap licar para garantizar que se cubren nuevas necesidades 
+formativas.  
+7. Comprobación del valor añadido a nuestro producto o servicio gracias a la formación . 
+ 
+ENLACE DE INTERÉS  
+ 
+En el siguiente enlace podrás ver un estudio sobre la formación aplicada a la Rest auración y la 
+importancia de ésta en la optimización de recursos del autor Pablo  Rodríguez Fernández:  
+ 
+ 
+ 
+ 
+Acciones de formación necesarias de los equipos de trabajo.  Esta tarea corresponde al 
+departamento de recursos humanos de la empresa. Se deberán valorar las necesidades del 
+personal de la empresa y elegir a los trabajadores que mejor se ajusten a las distintas tareas que 
+
+ 
+ 
+35 deben desarrollar en su trabajo.  Para ello s e utilizan los procedimientos de reclutamiento y 
+selección.  
+ 
+ 
+La formación es necesaria para todo el equipo de trabajo.  
+Fuente: https://www.freepik.es/foto -gratis/chef -masculino -utensilios -cocina -brazos -cruzados -
+uniforme_9384352.htm#page=1&query=chef%20&p osition=1  
+ 
+Procesos de reclutamiento y selección de personal . En los procesos de reclutamiento y 
+selección de personal, manejaremos los siguientes conceptos:  
+ 
+• Reclutamiento: Proceso por el cual se crea una reserva de candidatos para un 
+determinado puesto de trabajo.  
+• Herramientas para el reclutamiento: El reclutamiento se realiza mediante 
+recomendaciones de empleados, antiguos empleados, agencias de empleo, clientes, 
+anuncios de ofertas de empleo, etc.  
+• Selección: Es el proceso por el que se determina qué personas se van o no a contratar 
+de entre los candidatos presentados a la oferta laboral.  
+• Herramientas de selección: La selección se realiza mediante entrevistas, cartas de 
+recomendación, programas de evaluación y también con impresos de s olicitud al puesto 
+requerido.  
+ 
+El trabajador debe adaptarse a los requerimientos específicos del puesto de trabajo.  Mediante 
+la formación  se les dotará de habilidades concretas o se les proporcionará ayuda para corregir 
+deficiencias en su rendimiento.  
+ 
+Creación de un ambiente de trabajo . Los factores físicos y humanos del entorno de trabajo han 
+de ser identificados y gestionados de manera adecuada para lograr la conformidad del producto 
+o servicio.  La metodología se recoge en la norma ISO 9001 con el obj eto de la creación de un 
+buen ambiente en el que se desarrollen las funciones laborales con motivación del personal.  Los 
+factores que afectan al entorno de trabajo son:  
+ 
+
+ 
+ 
+36 • Factores humanos: Métodos de trabajo creativos que impliquen al personal, planes de 
+seguridad y protección laboral y ergonomía.  
+• Factores físicos: Condiciones ambientales del lugar de trabajo.  
+ 
+Evaluación del rendimiento. En un sistema de gestión de recursos humanos es necesario 
+verificar la eficiencia del trabajo realizado a fin de evaluar su rendimiento, efectividad en los 
+procesos y subsanar fallos en la gestión del personal y los recursos.  El procedimiento consiste 
+en: 
+ 
+• Identificación de los puntos a evaluarlas . 
+• Medición . 
+• Gestión . 
+• Desarrollo de la carrera profesional en la empresa . 
+ 
+ 
+Cóm o hacer un test para evaluar el  rendimiento  
+Fuente: https://iveconsultores.com/  
+ 
+Equipos de trabajo. Cuando pretendemos aplicar un sistema de gestión de calidad, uno de los 
+aspectos más importantes es el del trabajo en equipo.  Formar un equipo es uno de los pilares 
+fundamentales en que se asienta una empresa, de lo contrario nos encontraríamos con un grupo 
+de profesionales sin objetivo ni programa común.  
+ 
+Los equipos de trabajo se caracterizan por:  
+ 
+• La existencia de un objetivo común . 
+• Un elevado nivel de coordinación y cohesión . 
+
+ 
+ 
+37 • Un número de miembros con funciones bien definidas y con tareas claras y 
+determinadas.  
+ 
+Clases de equipos:  
+ 
+• Grupos de trabajo . 
+• Equipos de mejora de procesos . 
+• Equipos para el diseño de nuevos productos y servicios . 
+• Equipos para el rediseño de procesos . 
+• Equipos autogestionados o dirigidos . 
+ 
+Etapas de desarrollo de un equipo de trabajo.  Los equipos de trabajo deben tener claro lo que 
+son, sus metas, liderazgo y metodología de trabajo.  
+ 
+• Formación del equipo: Se crea el equipo, definien do sus tareas, objetivos, metodología 
+y recopilación de datos para desarrollar el proceso.  
+• Discusión: Aparecen los primeros conflictos, es cuando se debe potenciar la 
+colaboración para mantener la cohesión y no cesar en la consecución de objetivos.  
+• Normali zación: El equipo empieza a funcionar bien, asumiendo cada miembro su rol 
+dentro del equipo y aparece la comunicación positiva.  
+• Realización: El equipo lleva a cabo sus tareas alcanzando las metas propuestas y se 
+trabaja para mejorar los procesos.  
+ 
+EJEMPLO  PRÁCTICO  
+ 
+En tu trabajo en el restaurante internacional como jefe de cocina, el propietario del establecimiento te 
+pide un informe sobre la etapa en la que se encuentra vuestro equipo de trabajo, para poder valorar si 
+está motivado y está haciendo bien su trabajo.  Para ello, les pasas el siguiente test:   
+ 
+1- ¿Estás satisfecho con tu trabajo actual?  
+2- ¿Consideras tu salario justo y adecuado?  
+3- ¿Cómo definirías tu relación con tus compañeros?  
+4- ¿Consideras que la empresa dispone de una pla nificación y objetivos claros?  
+5- ¿Ves necesario que se te ofrezca formación específica para tu puesto de trabajo?  
+ 
+Del test anterior, se desprenden las siguientes respuestas:  
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+38 N.º DE PREGUNTA 
+DEL TEST  MEDIA DE LA RESPUESTA 
+OFRECIDA  
+1 Generalmente sí  
+2 Se podría mejorar  
+3 Estresante  
+4 No siempre  
+5 Sería conveniente  
+ 
+De los anteriores datos, realizamos el siguiente informe:  
+ 
+Los trabajadores de la empresa, por regla general están satisfechos con su trabajo, pero muestran 
+reparos en el salario, la comunicación, y la relación entre compañeros.  Podríamos situar la etapa del 
+grupo como en fase de DISCUSIÓN.  Proponemos las siguientes soluciones:  
+ 
+- Valorar la carga laboral de cada trabajador y la posibilidad de nuevas incorporaci ones, para así 
+evitar la sensación de estrés que manifiestan.  
+- Ofrecer cursos de formación específicos a cada puesto laboral, para favorecer la realización 
+personal.  
+- Mejorar la comunicación entre los propietarios del negocio y sus empleados, para sí tener t odos 
+claro los objetivos de la empresa y trabajar alineados y de manera grupal.  
+- Ofrecer incentivos económicos cuando algún puesto de trabajo puntual disponga de sobrecarga.  
+- Realizar auditorías internas  cada cierto tiempo para poder valorar si se están mejo rando los 
+aspectos indicados y testar la motivación de los trabajadores.  
+ 
+ 
+3.2.1 Expectativas y percepciones del cliente  
+ 
+En las expectativas y percepciones del cliente encontramos  la calidad subjetiva , aquello que no 
+gusta independientemente  de su precio, aspecto, presentación, etc ; es decir, es el instinto el 
+que toma el protagonismo y hace que queramos disfrutarlo.  Por otro lado, está la calidad en 
+función de la información recibida , y aquí si nos guiamos por lo que sabemo s de ese servicio o 
+producto, mostraremos predisposición o rechazo sin haber probado el producto.  
+ 
+Por otro lado, la  calidad en función de los valores, el entorno , la cultura y formación , es cuando 
+cada persona, según su entorno y creencias, tiene  unos val ores que harán que acepte o rechace 
+ciertas cosas a priori.  Por ejemplo, el rechazo que sentimos en la cultura occidental por lo 
+desconocido, por la imposición religiosa, o la dieta fundada mayoritariamente en carne en 
+América del Sur.  
+ 
+Por último, está la calidad en función del precio . El concepto que tenemos de calidad está 
+condicionado por lo que estamos dispuestos a pagar por el producto o servicio.  Los productos y 
+servicios existirán siempre que haya quién los pague, pues algo con precio muy elevado puede 
+ofrecerle al comprador la sensación de pertenecer a una clase social elevada, mientras que 
+comprar a bajo precio da la sensación de que estamos rentabilizando nuestro dinero.  
+ 
+ 
+39 3.2.2 Determinación y fijación de objetivos  
+ 
+La organización de una empresa  parte de la elaboración de un plan que defina lo que se espera 
+conseguir en el futuro.  Una planificación es una guía que dirige a los integrantes de la 
+organización en el cumplimiento del plan que conduzca a la empresa.  La planificación se inicia 
+con la e laboración de una memoria donde se expone el qué, el cómo y el quién de la empresa:  
+ 
+• El qué: Es lo que debe hacerse a partir del momento en que se decide la creación de la 
+empresa.  
+• El cómo: Indica los procedimientos y procesos a seguir para conseguir los o bjetivos.  
+• El quién: Señala a las personas que tienen la responsabilidad de realizar cada uno de los 
+pasos.  
+ 
+Tipos de planificación según su naturaleza. En el desarrollo de un plan distinguimos:  
+ 
+• Propósitos: Metas fundamentales en las que se fundamenta la e mpresa. Por ejemplo, la 
+creación de un restaurante.  
+• Objetivos: Fines que se desean conseguir. Por ejemplo, restaurante con servicio de barra 
+y catering y priorizar en base a los beneficios y necesidades.  
+• Estrategias: Sirven para determinar los propósitos f undamentales a largo plazo de los 
+objetivos de la empresa, determinar pues, las líneas de acción.  
+• Políticas: Principios generales sobre los que se basan las acciones  concretas, por 
+ejemplo, política de precios, política de valores gastronómicos, etc.  
+• Proce dimientos: Determinan la forma concreta que se debe aplicar para realizar una 
+actividad determinada, con una secuenciación por pasos y acciones.  
+• Reglas: Normas necesarias que indican qué y cómo se realiza una acción concreta.  
+• Programas: Planes que persigue n un objetivo concreto.  
+• Presupuestos: Cuantificación de un plan en términos económicos, financiación, 
+previsiones de ingresos y gastos, etc.  
+ 
+Productividad. Este sistema está basado en conseguir una mayor producción en el mínimo 
+tiempo y con el menor coste posible.  Este concepto ha ido evolucionando hacia una mejora de 
+las condiciones del trabajador y su reconocimiento y valoración frente a sus superiores.  
+ 
+Por tanto, producir se basa en optimizar la producción y servicios de calidad basándose en el 
+mejor aprovechamiento de los recursos.  Se trata de hacer las cosas bien y con ello, mejorar la 
+satisfacción del cliente que proporcionará estabilidad al negocio.  
+ 
+ 
+ 
+ 
+ 
+40 VÍDEO DE INTERÉS  
+ 
+En este enlace  podrás visualizar un vídeo muy interesante sobre cómo cuantificar la productividad:  
+ 
+ 
+ 
+ 
+Organización para la calidad. Cada empresa es diferente. Esas diferencias son lo que llamamos 
+cultura organizativa o cultura de empresa.  Esta cultura viene dada por una serie de factores 
+internos y externos que modelan a esa organización:  
+ 
+FACTORES INTERNOS : 
+ 
+- La historia de la empresas - Tipo de liderazgo . 
+- Estructura de la organización . 
+- Papel de los sindicatos . 
+- Tamaño de la empresa . 
+- Actividad a la que se dedica . 
+- Grado de tecnificación . 
+ 
+FACTORES EXTERNOS : 
+ 
+- Mercado  al que van dirigidos . 
+- Ámbito socioeconómico en el que se mueve el negocio . 
+- Los clientes a los que va dirigido el producto o servicio . 
+- La situación económica de los mercados . 
+- La competencia . 
+ 
+Las líneas de actuación anteriores  marcarán la misión y visión d e la empresa.  La misión consiste 
+en el papel que cumple o debe cumplir la organización en su entorno para justificar su existencia.  
+Viene integrada por tres aspectos:  
+ 
+• Tipo de negocio . 
+• Objetivos de la empresa . 
+• Valores y principios éticos . 
+ 
+ 
+
+ 
+ 
+41 La visión se refiere a las expectativas de futuro de la organización.  Para llevar a cabo  de manera 
+planificada esta misión, visión y aplicación de valores, se utilizan los organigramas, que son 
+esquemas estructurados que recogen los miembros de una empresa, con indicac ión de su cargo 
+y jerarquía, viendo gráficamente cómo se relacionan entre sí y así poder mejorar la eficacia.  
+ 
+ 
+Organigrama de un restaurante  
+Fuente: https://organigrama.rocks/  
+ 
+Las estructuras organizativas más comunes son:  
+ 
+• Organización funcional : Tiene forma piramidal, siendo ocupado el pico por el jefe 
+superior de la organización.  
+• Organización matricial : Se utiliza mucho en multinacionales, se trabaja por 
+departamentos que será el máximo responsable del proyecto encomendado, 
+trabajando en colaboración con el resto de departamentos.  
+• Estructura por procesos : Lo que determina en este caso es el propio proceso. El proceso 
+marcará las actividades a realizar y con ello, a los responsables superiores.  
+ 
+3.2.3 Manuales de calidad  
+ 
+Un manual de ca lidad es un documento donde se determina la misión de la empresa, la 
+estructura y el organigrama, la política de actuación, los objetivos marcados, el sistema de 
+procedimientos de actuación y la estructura del sistema de gestión de calidad.  Estos manuales 
+deben ser específicos para cada actividad y adaptados a la empresa, debiendo ser conocido por 
+todos los trabajadores de esta  con el compromiso de su aplicación.  
+ 
+Los manuales de calidad incluyen una serie de capítulos en los que se hace una presentación de  
+la empresa y de su política de calidad, se indica el ámbito de aplicación y un glosario de términos.  
+En una segunda parte aparecen los procedimientos operativos y su gestión.  
+ 
+ 
+ 
+
+ 
+ 
+42 Según la Norma ISO 9001, se deben:  
+ 
+• Determinar las actividades afectadas por el sistema de calidad . 
+• Indicar las exclusiones y su justificación. Por ejemplo, el área administrativa.  
+• Incluir los procedimientos documentados exponiendo cómo se llevarán a cabo.  
+• Describir la interacción entre todos los procesos.  
+ 
+Un manual de calidad debe contener los siguientes apartados:  
+ 
+1. POLÍTICA DE CALIDAD Y PAUTAS DE ORGANIZACIÓN : 
+ 
+• Presentación de la organización . 
+• Política de la organización . 
+• Objetivos de calidad . 
+• Estructura de la organización y organigrama . 
+• Funciones y responsabilidades de las áreas de la empresa . 
+ 
+2. ÁMBITO DE APLICACIÓN DEL SISTEMA . 
+ 
+3. DESCRIPCIÓN DEL SISTEMA. PROCEDIMIENTOS.  
+ 
+PROCESOS DE DIRECCIÓN:  
+ 
+• Compromiso y responsabilidades de la organización.  
+• Identificación y secuenciación de los procesos.  
+• Diagrama de flujo del proceso.  
+ 
+PROCESOS OPERATIVOS:  
+ 
+• Planificación de la prestación del servicio.  
+• Requisitos.  
+• Diseño, desarrollo y prestación del servicio.  
+• Compras y homologación de proveedores.  
+ 
+PROCESOS DE APOYO (RECURSOS E INFRAESTRUCTURAS):  
+ 
+• Dotación de recursos.  
+• Política de recursos humanos.  
+• Relaciones internas y externas.  
+• Instalaciones, equipamiento y recursos tecnológicos.  
+ 
+ 
+ 
+ 
+ 
+ 
+43 PROCESOS DE GESTIÓN:  
+ 
+• Documentación y registros.  
+• Medición y control de los procesos.  
+• Evaluación  de la satisfacción del cliente.  
+• Control de reclamaciones y acciones de mejora, correctivas y preventivas.  
+ 
+4. AUDITORÍAS INTERNAS . 
+ 
+PARA SABER MÁS  
+ 
+En el siguiente enlace podrás ver un detallado manual de calidad de un Restaurante:  
+ 
+ 
+ 
+ 
+ 
+EJEMPLO PRÁCTICO  
+El propietario del restaurante donde trabajas como jefe de cocina, te encarga la redacción de un 
+manual de calidad.  Para ello , recopilas los apartados  que debe contener dicho manual y su contenido 
+básico:  
+ 
+1- ALCANCE Y EXCLUSIONES  
+El Manual de Calidad traza las políticas, alcance, objetivos, indicadores y requisitos del Sistema de 
+Gestión de la Calidad del restaurante analizado, el cual está estructurado de  tal forma que cumpla con 
+las condiciones establecidas en la Norma Internacional ISO 9001:2008 2.2  
+Exclusiones: Debido a la naturaleza de los servicios que presta la organización a su cliente, no es 
+aplicable el concepto relacionado con la propiedad del c liente, ni los servicios administrativos y 
+jurídicos del establecimiento.  
+ 
+2- REQUISITOS GENERALES  
+El restaurante analizado ha documentado un Sistema Gestión de Calidad (SGC), adaptado de acuerdo 
+a los requisitos de la Norma ISO 9001:2008. Para ello, la or ganización ha identificado los procesos 
+necesarios para la documentación del SGC de acuerdo al alcance definido en este Manual, 
+determinando la secuencia y la interacción entre ellos. Además, ha definido criterios y métodos de 
+control e indicadores para as egurar la eficaz ejecución de los procesos.  
+
+ 
+ 
+44  
+3- RESPONSABILIDAD DE LA DIRECCIÓN  
+El restaurante analizado ha desarrollado el SGC que incluye:  
+- Declaraciones documentadas de la política y Catálogo de Objetivos.  
+- Manual del SGC .  
+- Procedimientos documentados requeridos por la norma . 
+- Documentos necesarios para asegurar la planeación, operación y control efectivo de los procesos.  
+- Registros requeridos por la norma.  
+ 
+El compromiso de la Dirección provee evidencia de su compromiso con el Sistema de Gestión de la 
+Calidad y mejora continua mediante:  
+- Una comunicación permanentemente a la organización de la importancia de cumplir con los 
+requerimientos del cliente, requeri mientos legales aplicables al giro de la organización, así como 
+los requerimientos de la Norma ISO 9001:2008.  
+- Estableciendo y asegurando el cumplimiento de la Política de la Calidad.  
+- Estableciendo y asegurando el cumplimiento de los Objetivos de la Calid ad.  
+- Realizando revisiones gerenciales, con una frecuencia determinada y asegurando la disponibilidad 
+de recursos.  
+ 
+El cuanto,  al enfoque al cliente, la Dirección asegura que las expectativas y los requisitos de sus clientes 
+son identificados, analizados y  atendidos adecuadamente.  Además, el restaurante realiza encuestas 
+directas a sus clientes para captar su percepción del servicio y mejorar sus procesos, con el propósito 
+de crear vínculos permanentes y mutuamente beneficiosos con ellos. El enfoque al cli ente está cubierto 
+por el procedimiento de atención especial para el cliente. En cuanto a la Política de Calidad, la Dirección 
+del Restaurante ha generado una política adecuada al propósito de la organización, junto con la 
+estrategia.  
+ 
+4- GESTIÓN DE LOS RE CURSOS  
+La Dirección del restaurante determina dentro de las revisiones gerenciales, la asignación de recursos 
+necesarios para implantar y mantener el SGC, mejorar continuamente su eficacia y aumentar la 
+satisfacción del cliente en el cumplimiento de sus re quisitos.  
+ 
+5- MEDICIÓN, ANÁLISIS Y MEJORA  
+El restaurante analizado ha planeado documentado procesos de seguimiento, medición, análisis y 
+mejora óptimos para:  
+- Demostrar la conformidad del producto .  
+- Asegurar la conformidad del SGC .  
+- Mejorar continuamente la efectividad del SGC .  
+ 
+ 
+3.2.4 Acciones de difusión de la política de calidad en la empresa tanto 
+al cliente externo como al interno  
+ 
+La empresa debe hacer de la implicación de los trabajadores en el sistema de gestión de la 
+calidad uno de los objetivos más importantes a cumplir, haciéndoles partícipes de este , 
+ofreciéndoles la formación y los medios adecuados, señalando su posición en l a organización y 
+mostrándoles las vías de comunicación que hay en la empresa.  Sin comunicación no hay equipo 
+ 
+ 
+45 y este es uno de los soportes vitales de la empresa, en el flujo de relaciones laborales como en 
+la gestión de la calidad.  
+ 
+ENLACE DE INTERÉS  
+ 
+En el siguiente enlace podrás leer unas medidas muy útiles para poner en práctica las acciones de 
+difusión de la política de calidad de una empresa a nivel de clientes externos:  
+ 
+ 
+ 
+ 
+EJEMPLO PRÁCTICO  
+El propietario del restaurante donde trabajas quiere realizar una cuña de radio donde se publicite su 
+negocio. Para ello te encarga, como jefe de cocina, que le redactes un texto donde expliques las 
+cualidades del Restaurante, haciendo mención a:  
+ 
+- Ventajas de la ubicación del restaurante (zon a de tránsito para turistas, buenos accesos, zona de 
+aparcamiento, etc.)  
+- Oferta gastronómica (especialización en platos internacionales)  
+- Limpieza de las instalaciones  
+- Control de calidad implementado  
+ 
+Elaboras un texto para la cuña publicitaria en el que re copilas los aspectos más destacables del 
+restaurante, animando a los clientes que acudan al local:  
+ 
+“Visita el restaurante “Laurel” en la playa de “Las Palomas”, el lugar que hará de tu visita una sinfonía 
+gastronómica de un sinfín de sabores nacionales e internacionales, con atención personalizada y 
+ambiente único. Relájate y disfruta en restaurante “Laurel” en Carretera del mar, s/n Playa “Las 
+Palomas”. ¡Te esperamos!  
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+46 RESUMEN FINAL  
+ 
+La calidad es uno de los objetivos que pretendemos en la sociedad actual para satisfacer 
+nuestras necesidades alimentarias.  No solo consiste en limpieza e higiene, buenas maneras en 
+el servicio, seguridad alimentaria, sino también la fuente principal de salud.  En la actualidad, la 
+calidad se entiende como l a tot alidad de las características de una entidad que le confieren la 
+aptitud para satisfacer las necesidades establecidas y las implícitas.  
+ 
+Se definen cinco etapas en la evolución histórica de la calidad, teniendo figuras representativas 
+como: Frederick W. Ta ylor, Henry Ford, Walter Sheward, Armand Feigenbaum, Edward Deming, 
+Joseph M. Juran, Kaoru Ishikawa, Shigeo Shingo, Phillip Bill Crosby.  
+ 
+En el sector servicios, a diferencia del sector industrial, cada cliente es diferente y su percepción 
+del servicio es subjetiva por lo que resulta más difícil de valorar.  En la hostelería, intervienen 
+cuatro elementos: el cliente, los empleados, el soporte físico del servicio y la interacción de todo 
+lo anterior con el cliente.  Si el cliente muestra satisfacción con el se rvicio, el producto, el precio 
+y el trato recibido, podremos afirmar que el establecimiento en cuestión ofrece calidad.  
+ 
+La imagen de la empresa es de vital importancia para la percepción que reciban nuestros clientes 
+sobre nosotros.  Esta imagen no solo supone el logotipo y la fachada del negocio, también implica 
+a todos los agentes que prestan el servicio, las instalaciones, el producto, la presencia de los 
+camareros en sala y la presentación de los platos.   
+ 
+La gestión de calidad se define como el conjunt o de acciones y herramientas que tienen como 
+objetivo el evitar errores o desviaciones en el proceso de producción y en los productos y 
+servicios obtenidos mediante el mismo.  Los errores se deben evitar antes de que ocurran, de ahí 
+su importancia en la ges tión de una organización.  La gestión de calidad reúne una mezcla de 
+acciones y procedimientos para garantizar la calidad, no del producto, sino del proceso por el 
+cual es obtenido.  
+ 
+Un sistema de gestión de calidad busca la satisfacción del cliente, la obt ención de nuevos 
+clientes, la mejora en la organización de los procesos de la empresa, la diferenciación de la 
+competencia, la reducción de costes sin que afecten a la calidad, el cumplimiento de los 
+requisitos de la Administración Pública y el cumplimient o de exigencias derivadas de la 
+pertenencia a un grupo.  
+ 
+Un manual de calidad es un documento donde se determina la misión de la empresa, la 
+estructura y el organigrama, la política de actuación, los objetivos marcados, el sistema de 
+procedimientos de actuación y la estructura del sistema de gestión de calidad.  Estos manuales 
+deben ser específicos para cada actividad y adaptados a la empresa, debiendo ser conocido por 
+todos los trabajadores de la misma con el compromiso de su aplicació n. 
