@@ -2,14 +2,13 @@ import os
 import subprocess
 import shutil
 
-# Función para convertir PDF a TXT iuytgiuyg
+# Función para convertir PDF a TXT
 def convertir_pdf_a_txt(pdf_path, txt_path):
     try:
         subprocess.run(['python', 'pdf_to_text.py', pdf_path, txt_path], check=True)
         print(f"Convertido {pdf_path} a {txt_path}")
     except subprocess.CalledProcessError as e:
         print(f"Error convirtiendo {pdf_path}: {e}")
-
 
 # Función para convertir DOCX a TXT
 def convertir_docx_a_txt(docx_path, txt_path):
