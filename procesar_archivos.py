@@ -9,7 +9,7 @@ def convertir_pdf_a_txt(pdf_path, txt_path):
         print(f"Convertido {pdf_path} a {txt_path}")
     except subprocess.CalledProcessError as e:
         print(f"Error convirtiendo {pdf_path}: {e}")
-
+        
 # Función para convertir DOCX a TXT
 def convertir_docx_a_txt(docx_path, txt_path):
     try:
